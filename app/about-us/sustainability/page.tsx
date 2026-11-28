@@ -3,7 +3,7 @@ import ImpactViz from '@/components/about-us/ImpactViz';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
-	title: 'Sustainability | InfinityBox',
+	title: 'Sustainability',
 	description: 'Action-Led Impact. We measure what matters.',
 };
 

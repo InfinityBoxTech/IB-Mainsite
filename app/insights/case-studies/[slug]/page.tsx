@@ -9,12 +9,23 @@ export function generateStaticParams() {
   }));
 }
 
-export default function CaseStudyDetail({
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const study = getCaseStudyBySlug(slug);
+  if (!study) return {};
+  return {
+    title: `${study.title} Case Study`,
+    description: study.description,
+    alternates: { canonical: `https://getinfinitybox.com/insights/case-studies/${study.slug}` },
+  };
+}
+
+export default async function CaseStudyDetail({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const slug = params.slug;
+  const { slug } = await params;
   const study = getCaseStudyBySlug(slug);
 
   if (!study) {

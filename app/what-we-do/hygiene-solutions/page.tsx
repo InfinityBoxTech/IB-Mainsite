@@ -236,9 +236,9 @@ export default function HygieneSolutions() {
 						className='max-w-4xl mx-auto'
 					>
 						<h1 className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight'>
-							<span className='block'>Hygiene Solutions</span>
+							<span className='block'>Dishwashing as a Service</span>
 							<span className='block bg-gradient-to-r from-cyan-400 via-blue-400 to-teal-400 bg-clip-text text-transparent'>
-								Built for Scale
+								Offsite and Onsite
 							</span>
 						</h1>
 

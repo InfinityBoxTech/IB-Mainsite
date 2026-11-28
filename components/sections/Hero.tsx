@@ -79,7 +79,7 @@ export default function Hero({
 							<Badge
 								showDot={true}
 								leftText='Pan India'
-								rightText='Hygiene and sustainability partner'
+								rightText='Dishwashing as a service'
 								separator='·'
 								variant='dark'
 								size='md'
@@ -87,35 +87,16 @@ export default function Hero({
 						</motion.div>
 
 						{/* Headline with Split Animation */}
-						<motion.h1
-							initial={{ opacity: 0 }}
-							animate={{ opacity: 1 }}
-							transition={{ duration: 0.8, delay: 0.2 }}
+						<h1
 							className='text-[28px] sm:text-3xl md:text-5xl lg:text-7xl xl:text-8xl font-bold mb-6 lg:mb-8 leading-[1.15] tracking-tight px-2 sm:px-3 md:px-0'
 						>
-							<motion.span
-								initial={{ opacity: 0, x: -30 }}
-								animate={{ opacity: 1, x: 0 }}
-								transition={{ duration: 0.6, delay: 0.3 }}
-								className='block text-white'
-							>
-								<span className='sm:whitespace-nowrap'>Hygiene Made </span>
-								<span className='sm:whitespace-nowrap lg:block bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent'>
-									Sustainable.
+							<span className='block text-white'>{headline.split(',')[0]}{headline.includes(',') ? ',' : ''}</span>
+							{headline.includes(',') && (
+								<span className='block mt-2 bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent'>
+									{headline.split(',').slice(1).join(',').trim()}
 								</span>
-							</motion.span>
-							<motion.span
-								initial={{ opacity: 0, x: -30 }}
-								animate={{ opacity: 1, x: 0 }}
-								transition={{ duration: 0.6, delay: 0.5 }}
-								className='block text-white mt-2'
-							>
-								<span className='sm:whitespace-nowrap'>Operations Made </span>
-								<span className='sm:whitespace-nowrap lg:block bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent'>
-									Simple.
-								</span>
-							</motion.span>
-						</motion.h1>
+							)}
+						</h1>
 
 						{/* Subheading */}
 						<motion.p
@@ -164,7 +145,7 @@ export default function Hero({
 							<div className='flex items-center gap-2'>
 								<div className='w-2 h-2 rounded-full bg-emerald-400 animate-pulse' />
 								<span className='text-sm text-neutral-400'>
-									Trusted by 1000+ facilities
+									Trusted by 100+ client facilities
 								</span>
 							</div>
 							<div className='flex items-center gap-2'>
@@ -209,7 +190,7 @@ export default function Hero({
 									<div className='group'>
 										<div className='flex items-baseline gap-2 mb-2'>
 											<div className='text-5xl sm:text-6xl font-bold bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent'>
-												5+
+												6
 											</div>
 											<div className='text-sm text-emerald-400 font-semibold'>
 												Cities

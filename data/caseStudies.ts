@@ -184,7 +184,7 @@ export const caseStudies: CaseStudy[] = [
     solution: 'Integrated Solutions',
     description: 'Deployed integrated solutions across 2M sq ft, reducing waste by 35% and achieving LEED certification support.',
     challenge: 'Complex 2M sq ft facility requiring comprehensive waste management and sustainability compliance.',
-    approach: 'Implemented integrated hygiene, packaging, and waste management systems with circular economy principles.',
+    approach: 'Implemented integrated hygiene, reusable serviceware and waste management systems with circular economy principles.',
     impact: 'Transformed facility operations to achieve sustainability goals while maintaining operational excellence.',
     primaryMetrics: [
       { metric: '35%', label: 'Waste Reduction', icon: TrendingUp } as any,

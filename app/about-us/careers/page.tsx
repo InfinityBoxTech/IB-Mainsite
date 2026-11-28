@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { CareersHero, JobListings } from '@/components/careers';
 
 export const metadata: Metadata = {
-	title: 'Careers | InfinityBox',
+	title: 'Careers',
 	description:
 		'Join the movement. Build the infrastructure of tomorrow. Explore open positions at InfinityBox.',
 };

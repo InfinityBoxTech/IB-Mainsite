@@ -12,40 +12,40 @@ const publicSans = Public_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "InfinityBox | Hygiene Made Sustainable",
+    default: "Dishwashing as a Service in India | InfinityBox",
     template: "%s | InfinityBox",
   },
   description:
-    "Pan-India operator delivering integrated ecosystem across sustainable hygiene solutions, eco-friendly packaging, commercial kitchens, and workforce enablement.",
+    "InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.",
   keywords: [
-    "sustainable hygiene",
-    "eco-friendly packaging",
-    "commercial kitchen solutions",
-    "workforce enablement",
-    "hygiene solutions India",
-    "sustainability compliance",
+    "dishwashing as a service",
+    "outsourced dishwashing",
+    "commercial dishwashing service",
+    "plate and cutlery washing",
+    "glassware washing",
+    "crate washing",
+    "bottle washing",
+    "kitchen stewarding",
+    "warewashing India",
   ],
   authors: [{ name: "InfinityBox" }],
   creator: "InfinityBox",
   publisher: "InfinityBox",
   metadataBase: new URL("https://getinfinitybox.com"),
-  alternates: {
-    canonical: "https://getinfinitybox.com",
-  },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://getinfinitybox.com",
     siteName: "InfinityBox",
-    title: "InfinityBox | Hygiene Made Sustainable",
+    title: "Dishwashing as a Service in India | InfinityBox",
     description:
-      "Integrated ecosystem for sustainable hygiene, packaging, kitchens, and workforce solutions across India.",
+      "InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "InfinityBox | Hygiene Made Sustainable",
+    title: "Dishwashing as a Service in India | InfinityBox",
     description:
-      "Integrated ecosystem for sustainable hygiene, packaging, kitchens, and workforce solutions.",
+      "InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.",
   },
   robots: {
     index: true,
@@ -74,16 +74,40 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
+              "@id": "https://getinfinitybox.com/#organization",
               name: "InfinityBox",
+              legalName: "InfinityBox Private Limited",
               url: "https://getinfinitybox.com",
-              logo: "https://getinfinitybox.com/logo.png",
+              logo: "https://getinfinitybox.com/IBlogo.jpeg",
+              foundingDate: "2019",
+              email: "admin@getinfinitybox.com",
               description:
-                "Pan-India operator delivering integrated ecosystem across sustainable hygiene solutions, eco-friendly packaging, commercial kitchens, and workforce enablement.",
+                "InfinityBox provides dishwashing as a service, offsite and onsite. We wash plates and cutlery, glassware, crates and Cambros, and bottles for corporate cafeterias, tech parks, hospitals, campuses, catering companies and beverage companies, washing 4 lakh+ items a day across six cities in India.",
               address: {
                 "@type": "PostalAddress",
+                streetAddress:
+                  "2010, 1st Building, 3rd Floor, Hustlehub Tech Park, PWD Quarters, 1st Sector, HSR Layout",
+                addressLocality: "Bengaluru",
+                addressRegion: "Karnataka",
+                postalCode: "560102",
                 addressCountry: "IN",
               },
-              sameAs: [],
+              areaServed: ["Bengaluru", "Hyderabad", "Mumbai", "Delhi NCR", "Chennai", "Pune"].map(
+                (name) => ({ "@type": "City", name })
+              ),
+              knowsAbout: [
+                "Dishwashing as a service",
+                "Outsourced dishwashing",
+                "Plate and cutlery washing",
+                "Glassware washing",
+                "Crate and Cambro washing",
+                "Bottle washing and palletization",
+              ],
+              sameAs: [
+                "https://www.linkedin.com/company/infinitybox/",
+                "https://instagram.com/getinfinitybox",
+                "https://www.crunchbase.com/organization/infinitybox-fdeb",
+              ],
             }),
           }}
         />

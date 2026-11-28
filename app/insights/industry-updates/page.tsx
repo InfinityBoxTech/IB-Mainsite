@@ -6,18 +6,6 @@ import Link from "next/link";
 
 const updates = [
   {
-    title: "New Packaging Regulations: What You Need to Know",
-    excerpt:
-      "Overview of recent regulatory changes and their implications for operations infrastructure.",
-    content: "Comprehensive analysis of the latest packaging compliance requirements and actionable steps for implementation across your facilities.",
-    href: "/insights/industry-updates/packaging-regulations-2024",
-    date: "2024-01-20",
-    category: "Regulatory",
-    priority: "high",
-    icon: AlertCircle,
-    gradient: "from-red-500 to-orange-500",
-  },
-  {
     title: "Sustainability Reporting Requirements: A Guide",
     excerpt:
       "Understanding ESG reporting requirements and how to prepare your operations data.",

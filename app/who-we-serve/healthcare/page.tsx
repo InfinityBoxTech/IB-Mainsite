@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-	title: 'Healthcare & Institutions | InfinityBox',
+	title: 'Healthcare & Institutions',
 	description:
 		'Enhanced patient safety, healthcare standards compliance, and reliable execution for healthcare facilities and institutions.',
 };
@@ -94,14 +94,14 @@ export default function Healthcare() {
 							Hospital-grade disinfection protocols, specialized chemicals, and trained staff for infectious disease control.
 						</BentoCard>
 
-						{/* Solution 2: Packaging */}
+						{/* Solution 2: Dishwashing */}
 						<BentoCard
 							title='Safe Food Service'
 							subtitle='Solution'
 							icon={<Activity size={24} />}
 							delay={4}
 						>
-							Hygienic, sealed packaging solutions for patient meals that prevent contamination during transport.
+							Plates, cutlery and glassware for patient and staff meals, washed and sanitised by us, with no washing staff for you to manage.
 						</BentoCard>
 
 						<BentoCard

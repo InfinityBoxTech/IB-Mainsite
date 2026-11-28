@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-	title: 'Education Campuses | InfinityBox',
+	title: 'Education Campuses',
 	description:
 		'Safe learning environments, cost-effective solutions, and sustainability integration for schools, colleges, and educational institutions.',
 };
@@ -95,14 +95,14 @@ export default function Education() {
 							Hygienic, efficient kitchen layouts ensuring nutritious meals are prepared safely for thousands of students daily.
 						</BentoCard>
 
-						{/* Solution 2: Packaging */}
+						{/* Solution 2: Reusable ware */}
 						<BentoCard
 							title='Eco-Friendly Campus'
 							subtitle='Solution'
 							icon={<Recycle size={24} />}
 							delay={4}
 						>
-							Sustainable packaging for cafeterias to reduce campus plastic footprint and teach sustainability by example.
+							Reusable plates and glasses, washed by us, replace single-use ware in campus cafeterias and cut the plastic footprint.
 						</BentoCard>
 
 						<BentoCard

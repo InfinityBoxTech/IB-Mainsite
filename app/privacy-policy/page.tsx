@@ -1,3 +1,5 @@
+export const metadata = { title: 'Privacy Policy' };
+
 export default function PrivacyPolicy() {
   return (
     <main className="bg-white pt-20 pb-20">

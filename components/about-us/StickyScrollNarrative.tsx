@@ -10,7 +10,7 @@ const content = [
        <>
         Before InfinityBox, facility management was a chaos of isolated vendors.
         <br /><br />
-        <span className="text-neutral-900 font-semibold">Hygiene was disconnected from packaging.</span> Kitchens operated in silos. Workforce management was an afterthought. The result? Waste, inefficiency, and compromised safety.
+        <span className="text-neutral-900 font-semibold">Hygiene was disconnected from serviceware.</span> Kitchens operated in silos. Workforce management was an afterthought. The result? Waste, inefficiency, and compromised safety.
        </>
     ),
     year: "The Problem",
@@ -22,7 +22,7 @@ const content = [
       <>
         We saw the gap and built the bridge.
         <br /><br />
-        We created a <span className="text-emerald-600 font-semibold">Unified Operations Platform</span>. One partner accountable for the entire lifecycle—from the chemical inputs in your cleaning closet to the compostable packaging in your cafeteria.
+        We created a <span className="text-emerald-600 font-semibold">Unified Operations Platform</span>. One partner accountable for the entire lifecycle—from the chemical inputs in your cleaning closet to the plates and glasses in your cafeteria.
       </>
     ),
     year: "The Solution",

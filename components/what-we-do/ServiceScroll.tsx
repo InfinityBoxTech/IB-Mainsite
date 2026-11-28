@@ -2,14 +2,14 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
-import { Droplets, Package, ChefHat, Users } from 'lucide-react';
+import { Droplets, Recycle, ChefHat, Users } from 'lucide-react';
 import VisualPanel from './VisualPanel';
 import ServiceCard from './ServiceCard';
 
 const services = [
 	{
 		id: 'hygiene',
-		title: 'Hygiene Solutions',
+		title: 'Dishwashing as a Service',
 		color: '#059669', // Emerald 600
 		icon: Droplets,
 		href: '/what-we-do/hygiene-solutions',
@@ -28,23 +28,23 @@ const services = [
 		],
 	},
 	{
-		id: 'packaging',
-		title: 'Packaging Solutions',
+		id: 'bottles',
+		title: 'Bottle Washing and Palletization',
 		color: '#0d9488', // Teal 600
-		icon: Package,
-		href: '/what-we-do/packaging-solutions',
-		problem: 'Single-use plastic dependency, compliance challenges, and lack of scalable sustainable alternatives.',
+		icon: Recycle,
+		href: '/bottle-washing-and-palletization',
+		problem: 'Breweries and beverage companies need clean returnable bottles at volume, every shift, with low breakage.',
 		deliver: [
-			'Compostable and recyclable alternatives',
-			'Institutional-scale deployment',
-			'Compliance-focused solutions',
-			'Durability for operational needs',
+			'Bottles of all sizes, mainly beer bottles',
+			'Up to 7 lakh bottles a day',
+			'Breakage and hygiene checks',
+			'Palletized, line-ready bottles',
 		],
 		value: [
-			'Zero Plastic',
-			'Eco Compliant',
-			'Cost Neutral',
-			'Brand Value',
+			'Full Shifts',
+			'No Manual Feeding',
+			'Fewer Breakages',
+			'Reuse at Scale',
 		],
 	},
 	{

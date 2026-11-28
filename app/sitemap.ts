@@ -1,15 +1,30 @@
 import { MetadataRoute } from "next";
+import { caseStudies } from "@/data/caseStudies";
+import { cities, services } from "@/data/dishwashing";
 
 export const dynamic = "force-static";
+
+const LAST_UPDATED = new Date("2026-11-28");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://getinfinitybox.com";
 
+  const priority: Record<string, number> = { "": 1 };
+  for (const s of services) priority[`/${s.slug}`] = 0.9;
+  for (const c of cities) priority[`/dishwashing/${c.slug}`] = 0.9;
+  priority["/faq"] = 0.9;
+  priority["/in-house-vs-outsourced-dishwashing"] = 0.9;
+  priority["/what-we-do/hygiene-solutions"] = 0.9;
+
   const routes = [
     "",
+    ...services.map((s) => `/${s.slug}`),
+    "/dishwashing",
+    ...cities.map((c) => `/dishwashing/${c.slug}`),
+    "/faq",
+    "/in-house-vs-outsourced-dishwashing",
     "/what-we-do",
     "/what-we-do/hygiene-solutions",
-    "/what-we-do/packaging-solutions",
     "/what-we-do/commercial-kitchen-solutions",
     "/what-we-do/manpower-solutions",
     "/who-we-serve",
@@ -23,22 +38,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about-us/sustainability",
     "/about-us/leadership",
     "/about-us/careers",
-    "/insights/blogs",
     "/insights/case-studies",
-    "/insights/industry-updates",
+    ...caseStudies.map((c) => `/insights/case-studies/${c.slug}`),
     "/contact",
   ];
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
+    lastModified: LAST_UPDATED,
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : 0.8,
+    priority: priority[route] ?? 0.7,
   }));
 }
-
-
-
-
-
-

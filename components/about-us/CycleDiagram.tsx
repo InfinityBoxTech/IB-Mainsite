@@ -15,7 +15,7 @@ const phases = [
   },
   {
     title: "03 / Closed Loop Reuse",
-    description: "Nothing is wasted. Packaging is recovered, resources are circulated, and the lifecycle is extended."
+    description: "Nothing is wasted. Serviceware is recovered, resources are circulated, and the lifecycle is extended."
   },
   {
     title: "04 / Compliance Standard",

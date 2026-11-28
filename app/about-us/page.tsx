@@ -5,7 +5,7 @@ import LongTermVision from '@/components/about-us/LongTermVision';
 import HorizontalGallery from '@/components/about-us/HorizontalGallery';
 
 export const metadata: Metadata = {
-	title: 'About Us | InfinityBox',
+	title: 'About Us',
 	description:
 		'A pan-India operations company building long-term cafeteria infrastructure for enterprise clients. Led by operators, engineers, and sustainability practitioners.',
 };

@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-	title: 'Corporate Offices & IT Parks | InfinityBox',
+	title: 'Corporate Offices & IT Parks',
 	description:
 		'Audit-ready compliance systems, measurable sustainability impact, and cost optimization for corporate facilities and IT parks.',
 };
@@ -117,9 +117,9 @@ export default function Corporates() {
 										</div>
 										<span className='font-bold uppercase tracking-wider text-xs text-emerald-700'>Sustainability</span>
 									</div>
-									<h3 className='text-3xl font-bold mb-4 text-neutral-900 tracking-tight'>Zero-Waste Packaging</h3>
+									<h3 className='text-3xl font-bold mb-4 text-neutral-900 tracking-tight'>Reusable Ware, Not Single-Use</h3>
 									<p className='text-neutral-500 max-w-md leading-relaxed'>
-										Replace single-use plastics in your cafeterias with our compostable and recyclable packaging solutions, directly contributing to your Net Zero goals.
+										Replace single-use plates and cups in your cafeterias with reusable ware that we wash for you, offsite or onsite, cutting waste towards your Net Zero goals.
 									</p>
 								</div>
 								<div className='w-32 h-32 bg-emerald-50 rounded-full flex items-center justify-center border border-emerald-100 shadow-inner'>

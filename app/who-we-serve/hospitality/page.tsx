@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-	title: 'Hospitality & Food Services | InfinityBox',
+	title: 'Hospitality & Food Services',
 	description:
 		'Standardized hygiene protocols, reduced operational downtime, and enhanced guest safety for hospitality and food service operations.',
 };
@@ -45,7 +45,7 @@ export default function Hospitality() {
 						>
 							<div className='flex flex-col gap-6 mt-4'>
 								<p className='text-lg leading-relaxed text-neutral-600'>
-									For multi-location chains, the biggest hurdle is replicating the "Perfect Guest Experience" everywhere. Inconsistent hygiene or packaging quality can tarnish a brand instantly.
+									For multi-location chains, the biggest hurdle is replicating the "Perfect Guest Experience" everywhere. Inconsistent hygiene or service quality can tarnish a brand instantly.
 								</p>
 								<div className='grid grid-cols-2 gap-4'>
 									<div className='p-4 bg-neutral-50 rounded-2xl'>
@@ -92,14 +92,14 @@ export default function Hospitality() {
 							Lifecycle management of commercial kitchens—from layout optimization for workflow speed to preventive maintenance of critical ovens and HVAC.
 						</BentoCard>
 
-						{/* Solution 2: Packaging */}
+						{/* Solution 2: Dishwashing */}
 						<BentoCard
-							title='Brand Packaging'
+							title='Dishwashing as a Service'
 							subtitle='Solution'
 							icon={<Coffee size={24} />}
 							delay={4}
 						>
-							Sustainable, high-quality packaging that survives delivery and enhances your brand's unboxing experience.
+							Plates, cutlery and glassware washed offsite or onsite, so every outlet serves on clean ware without running its own dish area.
 						</BentoCard>
 
 						<BentoCard

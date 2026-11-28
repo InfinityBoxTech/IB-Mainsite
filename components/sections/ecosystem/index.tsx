@@ -18,7 +18,7 @@ const pillars = [
 		description:
 			'Enterprise-grade glass bottle and serviceware reuse solutions that enable circular operations. From collection and washing to quality control and circulation, we help large organisations reduce waste while maintaining hygiene standards and supply reliability.',
 		icon: <Recycle className='w-8 h-8' />,
-		href: '/what-we-do/bottle-washing-solutions',
+		href: '/bottle-washing-and-palletization',
 	},
 	{
 		title: 'Commercial Kitchen & Serviceware',

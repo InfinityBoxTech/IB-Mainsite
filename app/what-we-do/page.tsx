@@ -3,9 +3,9 @@ import ServiceScroll from '@/components/what-we-do/ServiceScroll';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
-	title: 'What We Do | InfinityBox',
+	title: 'What We Do',
 	description:
-		'Four pillars, one resilient ecosystem. Hygiene, Packaging, Kitchens, and Manpower solutions built for scale and sustainability.',
+		'Dishwashing as a service, offsite and onsite, plus bottle washing and palletization, commercial kitchens and event operations, across six cities in India.',
 };
 
 export default function WhatWeDo() {
@@ -21,7 +21,7 @@ export default function WhatWeDo() {
 						</span>
 					</h1>
 					<p className='text-xl md:text-2xl text-neutral-600 max-w-2xl mx-auto leading-relaxed'>
-						We integrate hygiene, packaging, kitchens, and manpower into a single, accountable loop—built for scale and compliance.
+						We run dishwashing as a service, offsite and onsite, with bottle washing, kitchens and event operations in one accountable loop, built for scale and compliance.
 					</p>
 				</div>
 			</section>

@@ -18,17 +18,6 @@ const blogPosts = [
     featured: true,
   },
   {
-    title: "Packaging Compliance in India: Practical Pathways",
-    excerpt:
-      "Navigating India's evolving packaging regulations with actionable steps for compliance and sustainable alternatives.",
-    href: "/insights/blogs/packaging-compliance-india",
-    date: "2024-01-10",
-    category: "Packaging",
-    readTime: "6 min read",
-    gradient: "from-purple-500 to-pink-500",
-    featured: false,
-  },
-  {
     title: "Commercial Kitchen Optimization: Reducing Downtime",
     excerpt:
       "Strategies for minimizing kitchen downtime through preventive maintenance, workflow optimization, and efficient operations.",

@@ -1,3 +1,5 @@
+export const metadata = { title: 'Terms of Service' };
+
 export default function TermsOfService() {
   return (
     <main className="bg-white pt-20 pb-20">

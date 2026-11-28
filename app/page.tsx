@@ -5,15 +5,17 @@ import MetricsStrip from '@/components/sections/MetricsStrip';
 import CaseStudiesSection from '@/components/sections/CaseStudiesSection';
 import PhilosophySection from '@/components/sections/PhilosophySection';
 import CTASection from '@/components/sections/CTASection';
+import WhatWeWash from '@/components/sections/WhatWeWash';
 
 export const metadata: Metadata = {
-	title: 'Home',
+	title: { absolute: 'Dishwashing as a Service in India | InfinityBox' },
 	description:
-		'InfinityBox delivers an integrated ecosystem across sustainable hygiene solutions, eco-friendly packaging, commercial kitchens, and workforce enablement across India.',
+		'InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.',
+	alternates: { canonical: 'https://getinfinitybox.com' },
 	openGraph: {
-		title: 'InfinityBox | Hygiene Made Sustainable',
+		title: 'Dishwashing as a Service in India',
 		description:
-			'Integrated ecosystem for sustainable hygiene, packaging, kitchens, and workforce solutions.',
+			'InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.',
 	},
 };
 
@@ -39,11 +41,13 @@ export default function Home() {
 	return (
 		<>
 			<Hero
-				headline='Hygiene Made Sustainable. Operations Made Simple.'
-				subhead='One accountable partner across hygiene, kitchen service ware and equipment, and manpower—built for scale, compliance, and measurable sustainability impact.'
-				primaryCTA={{ text: 'Talk to a Hygiene Operations Expert', href: '/contact' }}
-				secondaryCTA={{ text: 'See How Enterprises Manage Hygiene at Scale', href: '/insights/case-studies' }}
+				headline='Dishwashing as a service, offsite and onsite'
+				subhead='InfinityBox runs dishwashing for corporate cafeterias, tech parks, hospitals, campuses, caterers and beverage companies. Our team washes at your site, or we collect used items, wash them at our own facilities and bring them back clean. 4 lakh+ items a day across six cities, with up to 30% water and energy saving.'
+				primaryCTA={{ text: 'Talk to us about your site', href: '/contact' }}
+				secondaryCTA={{ text: 'See what we wash', href: '#what-we-wash' }}
 			/>
+
+			<WhatWeWash />
 
 			<PhilosophySection />
 

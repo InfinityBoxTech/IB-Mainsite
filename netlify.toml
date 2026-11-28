@@ -9,8 +9,20 @@
 [build.environment]
   SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_API_URL"
 
-# Redirects for Next.js static export (SPA routing)
+# Old pages moved to their dishwashing-as-a-service replacements (permanent).
+[[redirects]]
+  from = "/what-we-do/packaging-solutions"
+  to = "/what-we-do/hygiene-solutions"
+  status = 301
+
+[[redirects]]
+  from = "/what-we-do/bottle-washing-solutions"
+  to = "/bottle-washing-and-palletization"
+  status = 301
+
+# Unknown URLs get a real 404 page (out/404.html) instead of the homepage with a 200,
+# so search engines stop indexing junk URLs. The old "/* -> /index.html 200" catch-all is removed.
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "/404.html"
+  status = 404
