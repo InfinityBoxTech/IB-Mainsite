@@ -37,7 +37,6 @@ const footerLinks = {
 		{ name: 'Dishwashing by City', href: '/dishwashing' },
 		{ name: 'Blogs', href: '/insights/blogs' },
 		{ name: 'Case Studies', href: '/insights/case-studies' },
-		{ name: 'Industry Updates', href: '/insights/industry-updates' },
 	],
 };
 

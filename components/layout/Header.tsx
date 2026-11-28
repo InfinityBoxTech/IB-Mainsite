@@ -61,7 +61,6 @@ const navigation = [
 			{ name: 'Case Studies', href: '/insights/case-studies' },
 			{ name: 'Dishwashing FAQ', href: '/faq' },
 			{ name: 'In-house vs Outsourced Costs', href: '/in-house-vs-outsourced-dishwashing' },
-			{ name: 'Industry Updates', href: '/insights/industry-updates' },
 		],
 	},
 	{ name: 'Contact', href: '/contact' },

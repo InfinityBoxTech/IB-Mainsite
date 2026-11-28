@@ -31,7 +31,7 @@ const caseStudies = [
 			{
 				label: 'OPEX Reduction',
 				value: '30%',
-				subValue: 'INR 80 Lakhs annually',
+				subValue: 'of annual dishwashing operating cost',
 				icon: DollarSign,
 				color: 'from-emerald-500 to-teal-500',
 				bgColor: 'bg-emerald-50',
@@ -85,7 +85,7 @@ const caseStudies = [
 			{
 				label: 'Cost Savings',
 				value: '15%',
-				subValue: 'INR 30 Lakhs annually',
+				subValue: 'of annual dishwashing cost',
 				icon: DollarSign,
 				color: 'from-emerald-500 to-teal-500',
 				bgColor: 'bg-emerald-50',
@@ -128,7 +128,6 @@ const caseStudies = [
 			glassesPerDay: '50,000',
 			pickupFrequency: 'Twice-daily',
 		},
-		infinityBoxInvestment: 'INR 25 Lakhs',
 		description:
 			'Standardized pan-India offsite dishwashing operations across 13 locations, reducing costs and environmental impact at scale.',
 		href: '/insights/case-studies/client-c',
@@ -498,22 +497,6 @@ function CaseStudyCard({ study, index }: { study: typeof caseStudies[0]; index: 
 											</motion.div>
 										))}
 									</div>
-									{study.infinityBoxInvestment && (
-										<motion.div
-											initial={{ opacity: 0, y: 10 }}
-											whileInView={{ opacity: 1, y: 0 }}
-											viewport={{ once: true }}
-											transition={{ delay: index * 0.2 + 0.7 }}
-											className='mt-4 p-4 rounded-xl bg-gradient-to-br from-neutral-50 to-neutral-100 border border-neutral-200'
-										>
-											<div className='text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-1'>
-												Implementation Investment (by InfinityBox)
-											</div>
-											<div className='text-xl font-bold text-neutral-900'>
-												{study.infinityBoxInvestment}
-											</div>
-										</motion.div>
-									)}
 								</div>
 							)}
 						</div>

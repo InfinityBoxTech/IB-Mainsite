@@ -35,21 +35,6 @@ const insightSections = [
       "Sustainability Wins",
     ],
   },
-  {
-    title: "Industry Updates",
-    description: "Latest regulatory changes, compliance requirements, and industry trends affecting your operations.",
-    href: "/insights/industry-updates",
-    icon: Newspaper,
-    gradient: "from-purple-600 to-pink-600",
-    bgColor: "from-purple-950 via-purple-900 to-pink-950",
-    count: "Weekly Updates",
-    highlights: [
-      "Regulatory Changes",
-      "Compliance Alerts",
-      "Safety Standards",
-      "Market Trends",
-    ],
-  },
 ];
 
 const featuredTopics = [

@@ -6,76 +6,40 @@ import Link from "next/link";
 
 const caseStudies = [
   {
-    title: "Multi-Site Hospitality Chain",
-    industry: "Hospitality",
-    solution: "Hygiene Solutions",
+    title: "Client M",
+    industry: "Global Technology / Services, Bengaluru",
+    solution: "Offsite Dishwashing",
     description:
-      "Standardized hygiene protocols across 25 locations, achieving 100% compliance and reducing operational costs by 22%.",
-    challenge: "Inconsistent hygiene standards across 25 properties leading to compliance risks and operational inefficiencies.",
-    approach: "Deployed centralized protocol management with real-time monitoring and staff training programs.",
+      "Moved to centralised offsite dishwashing with InfinityBox, cutting dishwashing operating cost by 30% and saving 900,000 litres of water a year.",
+    challenge: "High operating costs and rising Scope 2 and 3 emissions from running dishwashing in-house across the campus.",
+    approach: "InfinityBox took over dishwashing as a service: used items are collected, washed at our own facility and returned clean.",
     results: [
-      { metric: "100%", label: "Compliance Rate", icon: CheckCircle2 },
-      { metric: "22%", label: "Cost Reduction", icon: TrendingUp },
-      { metric: "25", label: "Locations Standardized", icon: Building2 },
+      { metric: "30%", label: "Lower Dishwashing Cost", icon: TrendingUp },
+      { metric: "900K", label: "Litres of Water Saved a Year", icon: Target },
+      { metric: "41,000 kg", label: "Waste Reduced", icon: CheckCircle2 },
     ],
-    impact: "Achieved complete compliance across all properties while significantly reducing costs through systematic standardization.",
-    href: "/insights/case-studies/multi-site-hospitality",
-    gradient: "from-blue-600 to-cyan-600",
-    bgColor: "from-blue-950 via-blue-900 to-cyan-950",
-  },
-  {
-    title: "Corporate IT Park",
-    industry: "Corporate",
-    solution: "Integrated Solutions",
-    description:
-      "Deployed integrated solutions across 2M sq ft, reducing waste by 35% and achieving LEED certification support.",
-    challenge: "Complex 2M sq ft facility requiring comprehensive waste management and sustainability compliance.",
-    approach: "Implemented integrated hygiene, reusable serviceware and waste management systems with circular economy principles.",
-    results: [
-      { metric: "35%", label: "Waste Reduction", icon: TrendingUp },
-      { metric: "LEED", label: "Certification Support", icon: Award },
-      { metric: "2M", label: "Sq Ft Coverage", icon: Building2 },
-    ],
-    impact: "Transformed facility operations to achieve sustainability goals while maintaining operational excellence.",
-    href: "/insights/case-studies/corporate-it-park",
+    impact: "Lower cost and measurable Scope 2 and 3 reduction, with no dishwashing machines or washing staff for the client to manage.",
+    href: "/insights/case-studies/client-m",
     gradient: "from-emerald-600 to-teal-600",
     bgColor: "from-emerald-950 via-emerald-900 to-teal-950",
   },
   {
-    title: "Healthcare Facility Network",
-    industry: "Healthcare",
-    solution: "Compliance Systems",
+    title: "Client C",
+    industry: "Global Technology & Services, Pan India",
+    solution: "Offsite Dishwashing, 13 Locations",
     description:
-      "Established audit-ready documentation and protocols across 12 healthcare facilities, achieving zero compliance violations.",
-    challenge: "Critical need for stringent hygiene compliance and audit-ready documentation across medical facilities.",
-    approach: "Developed comprehensive compliance framework with digital tracking and automated reporting systems.",
+      "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 1.5 million litres of water a year.",
+    challenge: "Keeping hygiene and sustainability standards consistent across 13 locations with high water use and waste.",
+    approach: "One dishwashing partner and one SOP across all 13 locations: 14,000 plates and 50,000 glasses washed a day.",
     results: [
-      { metric: "0", label: "Compliance Violations", icon: CheckCircle2 },
-      { metric: "12", label: "Facilities Covered", icon: Building2 },
-      { metric: "100%", label: "Audit Success Rate", icon: Award },
+      { metric: "15%", label: "Lower Dishwashing Cost", icon: TrendingUp },
+      { metric: "1.5M", label: "Litres of Water Saved a Year", icon: Target },
+      { metric: "13", label: "Locations Standardised", icon: Building2 },
     ],
-    impact: "Created a robust compliance infrastructure ensuring patient safety and regulatory adherence.",
-    href: "/insights/case-studies/healthcare-network",
-    gradient: "from-purple-600 to-pink-600",
-    bgColor: "from-purple-950 via-purple-900 to-pink-950",
-  },
-  {
-    title: "Manufacturing Complex",
-    industry: "Industrial",
-    solution: "Workforce & Kitchen Solutions",
-    description:
-      "Optimized workforce management and kitchen operations for 5,000+ employees, improving efficiency by 40%.",
-    challenge: "Managing large-scale workforce operations and cafeteria services for industrial facility.",
-    approach: "Integrated manpower solutions with commercial kitchen optimization and real-time monitoring.",
-    results: [
-      { metric: "40%", label: "Efficiency Improvement", icon: Zap },
-      { metric: "5,000+", label: "Employees Served", icon: Target },
-      { metric: "98%", label: "Service Uptime", icon: TrendingUp },
-    ],
-    impact: "Streamlined operations delivering consistent service quality while maximizing workforce productivity.",
-    href: "/insights/case-studies/manufacturing-complex",
-    gradient: "from-orange-600 to-red-600",
-    bgColor: "from-orange-950 via-orange-900 to-red-950",
+    impact: "Scalable, consistent operations across India with measurable Scope 2 and 3 reduction.",
+    href: "/insights/case-studies/client-c",
+    gradient: "from-blue-600 to-indigo-600",
+    bgColor: "from-blue-950 via-indigo-900 to-blue-950",
   },
 ];
 
@@ -134,7 +98,7 @@ export default function CaseStudies() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
               >
-                {/* <Link href={study.href}> */}
+                <Link href={study.href}>
                   <div className="group relative block">
                     {/* Main Card */}
                     <div className={`relative rounded-3xl overflow-hidden bg-gradient-to-br ${study.bgColor} shadow-2xl hover:shadow-3xl transition-all duration-500`}>
@@ -245,7 +209,7 @@ export default function CaseStudies() {
                       <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-br ${study.gradient} opacity-20 blur-3xl rounded-full transform translate-x-32 -translate-y-32 group-hover:scale-150 transition-transform duration-700`} />
                     </div>
                   </div>
-                {/* </Link> */}
+                </Link>
               </motion.div>
             ))}
           </div>
