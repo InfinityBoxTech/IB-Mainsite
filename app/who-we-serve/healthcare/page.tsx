@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve/healthcare' },
 	title: 'Healthcare & Institutions',
 	description:
 		'Enhanced patient safety, healthcare standards compliance, and reliable execution for healthcare facilities and institutions.',

@@ -1,4 +1,5 @@
-export const metadata = { title: 'Terms of Service' };
+export const metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/terms-of-service' }, title: 'Terms of Service' };
 
 export default function TermsOfService() {
   return (

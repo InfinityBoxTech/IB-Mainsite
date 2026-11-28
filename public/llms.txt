@@ -1,31 +1,37 @@
 # InfinityBox
 
-> InfinityBox provides dishwashing as a service in India, offsite and onsite. We wash plates and cutlery, glassware, crates and Cambros, and bottles for corporate cafeterias, tech parks, hospitals, campuses, catering companies and beverage companies.
+> InfinityBox Private Limited is a Bengaluru-headquartered commercial dishwashing service provider founded in 2019. It provides outsourced onsite and offsite dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies in India.
 
-Our team washes at the client's site (onsite), or we collect used items, wash them at our own facilities and bring them back clean (offsite). This is also known as outsourced dishwashing, commercial dishwashing, kitchen stewarding, warewashing or centralised dishwashing. Founded in 2019, InfinityBox washes 4 lakh+ items a day across six cities (Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune), with up to 30% water and energy saving for clients. We also wash and palletize up to 7 lakh bottles a day for breweries and beverage companies.
+InfinityBox washes 4 lakh+ items a day across six cities: Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. Onsite dishwashing (our team runs dishwashing in the client's kitchen) is available in all six cities. Offsite dishwashing (we collect used plates, cutlery and glassware, wash them at our own facilities and return them clean) is available in Bengaluru, Hyderabad, Mumbai and Delhi NCR. Services include plate and cutlery washing, glassware washing, crate and Cambro washing for caterers, and bottle washing and palletization for breweries (up to 7 lakh bottles a day). The service is also called outsourced dishwashing or commercial warewashing.
 
 Head office: Hustlehub Tech Park, HSR Layout, Bengaluru, Karnataka 560102. Email: admin@getinfinitybox.com.
 
-## Services
+## Service models
 
-- [Dishwashing as a service, offsite and onsite](https://getinfinitybox.com/what-we-do/hygiene-solutions)
+- [Offsite commercial dishwashing](https://getinfinitybox.com/offsite-dishwashing)
+- [Onsite commercial dishwashing](https://getinfinitybox.com/onsite-dishwashing)
+- [Dishwashing as a service overview](https://getinfinitybox.com/what-we-do/hygiene-solutions)
+
+## What we wash
+
 - [Plate and cutlery washing](https://getinfinitybox.com/plate-and-cutlery-washing)
 - [Glassware washing](https://getinfinitybox.com/glassware-washing)
 - [Crate and Cambro washing](https://getinfinitybox.com/crate-washing)
 - [Bottle washing and palletization](https://getinfinitybox.com/bottle-washing-and-palletization)
 
-## Dishwashing service by city
+## Commercial dishwashing by city
 
-- [Dishwashing service in Bangalore (Bengaluru)](https://getinfinitybox.com/dishwashing/bangalore)
-- [Dishwashing service in Hyderabad](https://getinfinitybox.com/dishwashing/hyderabad)
-- [Dishwashing service in Mumbai](https://getinfinitybox.com/dishwashing/mumbai)
-- [Dishwashing service in Delhi NCR](https://getinfinitybox.com/dishwashing/ncr)
-- [Dishwashing service in Chennai](https://getinfinitybox.com/dishwashing/chennai)
-- [Dishwashing service in Pune](https://getinfinitybox.com/dishwashing/pune)
+- [Service availability by city](https://getinfinitybox.com/dishwashing)
+- [Bangalore (Bengaluru)](https://getinfinitybox.com/dishwashing/bangalore)
+- [Hyderabad](https://getinfinitybox.com/dishwashing/hyderabad)
+- [Mumbai](https://getinfinitybox.com/dishwashing/mumbai)
+- [Delhi NCR](https://getinfinitybox.com/dishwashing/ncr)
+- [Chennai (onsite)](https://getinfinitybox.com/dishwashing/chennai)
+- [Pune (onsite)](https://getinfinitybox.com/dishwashing/pune)
 
 ## Guides
 
-- [Dishwashing as a service: FAQ](https://getinfinitybox.com/faq)
+- [FAQ](https://getinfinitybox.com/faq)
 - [In-house vs outsourced dishwashing costs](https://getinfinitybox.com/in-house-vs-outsourced-dishwashing)
 - [Case studies](https://getinfinitybox.com/insights/case-studies)
 

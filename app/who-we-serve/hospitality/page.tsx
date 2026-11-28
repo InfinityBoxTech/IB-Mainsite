@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve/hospitality' },
 	title: 'Hospitality & Food Services',
 	description:
 		'Standardized hygiene protocols, reduced operational downtime, and enhanced guest safety for hospitality and food service operations.',

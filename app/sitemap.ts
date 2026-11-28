@@ -13,12 +13,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const s of services) priority[`/${s.slug}`] = 0.9;
   for (const c of cities) priority[`/dishwashing/${c.slug}`] = 0.9;
   priority["/faq"] = 0.9;
+  priority["/offsite-dishwashing"] = 0.9;
+  priority["/onsite-dishwashing"] = 0.9;
   priority["/in-house-vs-outsourced-dishwashing"] = 0.9;
   priority["/what-we-do/hygiene-solutions"] = 0.9;
 
   const routes = [
     "",
     ...services.map((s) => `/${s.slug}`),
+    "/offsite-dishwashing",
+    "/onsite-dishwashing",
     "/dishwashing",
     ...cities.map((c) => `/dishwashing/${c.slug}`),
     "/faq",

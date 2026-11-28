@@ -8,14 +8,14 @@ import CTASection from '@/components/sections/CTASection';
 import WhatWeWash from '@/components/sections/WhatWeWash';
 
 export const metadata: Metadata = {
-	title: { absolute: 'Dishwashing as a Service in India | InfinityBox' },
+	title: { absolute: 'Commercial Dishwashing as a Service in India | InfinityBox' },
 	description:
-		'InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.',
+		'InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.',
 	alternates: { canonical: 'https://getinfinitybox.com' },
 	openGraph: {
 		title: 'Dishwashing as a Service in India',
 		description:
-			'InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.',
+			'InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.',
 	},
 };
 
@@ -41,9 +41,9 @@ export default function Home() {
 	return (
 		<>
 			<Hero
-				headline='Dishwashing as a service, offsite and onsite'
-				subhead='InfinityBox runs dishwashing for corporate cafeterias, tech parks, hospitals, campuses, caterers and beverage companies. Our team washes at your site, or we collect used items, wash them at our own facilities and bring them back clean. 4 lakh+ items a day across six cities, with up to 30% water and energy saving.'
-				primaryCTA={{ text: 'Talk to us about your site', href: '/contact' }}
+				headline='Commercial dishwashing as a service, offsite and onsite'
+				subhead='InfinityBox provides outsourced commercial dishwashing for corporate cafeterias, tech parks, hospitals, colleges and catering companies across India. We run dishwashing at your site, or collect used plates, cutlery and glassware, wash them at our own facilities and return them clean. 4 lakh+ items a day across six cities.'
+				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
 				secondaryCTA={{ text: 'See what we wash', href: '#what-we-wash' }}
 			/>
 

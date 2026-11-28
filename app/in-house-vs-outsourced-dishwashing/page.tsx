@@ -31,6 +31,8 @@ export default function InHouseVsOutsourced() {
 					headline: 'In-house vs outsourced dishwashing: what it really costs',
 					description,
 					url,
+					datePublished: '2026-11-28',
+					dateModified: '2026-11-28',
 					author: { '@type': 'Organization', name: 'InfinityBox' },
 					publisher: { '@type': 'Organization', name: 'InfinityBox' },
 				}}

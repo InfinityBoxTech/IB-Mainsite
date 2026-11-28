@@ -12,14 +12,17 @@ const publicSans = Public_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Dishwashing as a Service in India | InfinityBox",
+    default: "Commercial Dishwashing as a Service in India | InfinityBox",
     template: "%s | InfinityBox",
   },
   description:
-    "InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.",
+    "InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.",
   keywords: [
+    "commercial dishwashing",
     "dishwashing as a service",
     "outsourced dishwashing",
+    "offsite dishwashing",
+    "onsite dishwashing",
     "commercial dishwashing service",
     "plate and cutlery washing",
     "glassware washing",
@@ -37,15 +40,15 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://getinfinitybox.com",
     siteName: "InfinityBox",
-    title: "Dishwashing as a Service in India | InfinityBox",
+    title: "Commercial Dishwashing as a Service in India | InfinityBox",
     description:
-      "InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.",
+      "InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dishwashing as a Service in India | InfinityBox",
+    title: "Commercial Dishwashing as a Service in India | InfinityBox",
     description:
-      "InfinityBox provides dishwashing as a service, offsite and onsite: plate and cutlery, glassware, crate and bottle washing across six cities in India.",
+      "InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.",
   },
   robots: {
     index: true,
@@ -82,7 +85,7 @@ export default function RootLayout({
               foundingDate: "2019",
               email: "admin@getinfinitybox.com",
               description:
-                "InfinityBox provides dishwashing as a service, offsite and onsite. We wash plates and cutlery, glassware, crates and Cambros, and bottles for corporate cafeterias, tech parks, hospitals, campuses, catering companies and beverage companies, washing 4 lakh+ items a day across six cities in India.",
+                "InfinityBox Private Limited is a Bengaluru-headquartered commercial dishwashing service provider founded in 2019. It provides outsourced onsite and offsite dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies, washing 4 lakh+ items a day across Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. Services include plate and cutlery washing, glassware washing, crate and Cambro washing, and bottle washing and palletization.",
               address: {
                 "@type": "PostalAddress",
                 streetAddress:
@@ -96,8 +99,11 @@ export default function RootLayout({
                 (name) => ({ "@type": "City", name })
               ),
               knowsAbout: [
+                "Commercial dishwashing",
                 "Dishwashing as a service",
                 "Outsourced dishwashing",
+                "Offsite dishwashing",
+                "Onsite dishwashing",
                 "Plate and cutlery washing",
                 "Glassware washing",
                 "Crate and Cambro washing",

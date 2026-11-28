@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve/corporates' },
 	title: 'Corporate Offices & IT Parks',
 	description:
 		'Audit-ready compliance systems, measurable sustainability impact, and cost optimization for corporate facilities and IT parks.',

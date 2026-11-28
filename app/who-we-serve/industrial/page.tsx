@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve/industrial' },
 	title: 'Industrial & Manufacturing',
 	description:
 		'Specialized industrial solutions, safety-first protocols, and reduced downtime for manufacturing and industrial facilities.',

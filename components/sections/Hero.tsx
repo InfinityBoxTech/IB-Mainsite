@@ -88,7 +88,7 @@ export default function Hero({
 
 						{/* Headline with Split Animation */}
 						<h1
-							className='text-[28px] sm:text-3xl md:text-5xl lg:text-7xl xl:text-8xl font-bold mb-6 lg:mb-8 leading-[1.15] tracking-tight px-2 sm:px-3 md:px-0'
+							className='text-[28px] sm:text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-6 lg:mb-8 leading-[1.15] tracking-tight px-2 sm:px-3 md:px-0'
 						>
 							<span className='block text-white'>{headline.split(',')[0]}{headline.includes(',') ? ',' : ''}</span>
 							{headline.includes(',') && (

@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve/education' },
 	title: 'Education Campuses',
 	description:
 		'Safe learning environments, cost-effective solutions, and sustainability integration for schools, colleges, and educational institutions.',

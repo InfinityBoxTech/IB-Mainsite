@@ -3,6 +3,7 @@ import ServiceScroll from '@/components/what-we-do/ServiceScroll';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/what-we-do' },
 	title: 'What We Do',
 	description:
 		'Dishwashing as a service, offsite and onsite, plus bottle washing and palletization, commercial kitchens and event operations, across six cities in India.',

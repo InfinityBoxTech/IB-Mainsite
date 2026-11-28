@@ -9,11 +9,14 @@ export default function WhatWeWash() {
 			<div className='container-inner'>
 				<p className='text-sm font-semibold uppercase tracking-wider text-emerald-600 mb-3'>What we wash</p>
 				<h2 className='text-3xl md:text-5xl font-bold tracking-tight text-neutral-900 mb-4'>
-					One dishwashing partner, offsite and onsite
+					Commercial dishwashing, offsite and onsite
 				</h2>
 				<p className='text-lg text-neutral-600 max-w-3xl mb-10'>
-					Our team washes at your site, or we collect used items, wash them at our own facilities and bring them back
-					clean.
+					<Link href='/onsite-dishwashing' className='font-semibold text-emerald-700 hover:underline'>Onsite</Link>, our
+					team runs dishwashing in your kitchen in all six cities.{' '}
+					<Link href='/offsite-dishwashing' className='font-semibold text-emerald-700 hover:underline'>Offsite</Link>, we
+					collect used items, wash them at our own facilities and return them clean, in Bengaluru, Hyderabad, Mumbai and
+					Delhi NCR.
 				</p>
 				<div className='grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-10'>
 					{services.map((s) => (
@@ -23,7 +26,7 @@ export default function WhatWeWash() {
 							className='group rounded-3xl bg-neutral-50 p-6 ring-1 ring-neutral-200 hover:ring-emerald-400 transition'
 						>
 							<h3 className='text-xl font-bold text-neutral-900 mb-2'>{s.name}</h3>
-							<p className='text-neutral-600 text-base mb-4'>{s.description.split('.')[0]}.</p>
+							<p className='text-neutral-600 text-base mb-4'>{s.description.split('. ')[0]}.</p>
 							<span className='inline-flex items-center gap-2 font-semibold text-emerald-700'>
 								Learn more <ArrowRight className='h-4 w-4 transition group-hover:translate-x-1' />
 							</span>

@@ -36,7 +36,7 @@ export const services: Service[] = [
 		shortName: 'Plates and cutlery',
 		title: 'Plate and Cutlery Washing Service',
 		description:
-			'Plate and cutlery washing as a service for corporate cafeterias, tech parks and hospitals. Offsite or onsite, across six cities in India.',
+			'Outsourced plate and cutlery washing for corporate cafeterias, tech parks and hospitals. Onsite in six cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 		h1: 'Plate and cutlery washing',
 		intro: [
 			'InfinityBox washes plates and cutlery for corporate cafeterias, tech parks, hospitals and campuses, as part of our dishwashing as a service.',
@@ -44,10 +44,10 @@ export const services: Service[] = [
 		],
 		listHeading: 'Why companies choose us',
 		points: [
-			'No dishwashing machines or washing staff for you to manage',
-			'One partner and one SOP across all your sites',
+			'One accountable partner runs your dishwashing, so you don’t manage a washing team',
+			'One partner for dishwashing across all your locations',
 			'Up to 30% water and energy saving',
-			'4 lakh+ items washed a day across six cities',
+			'4 lakh+ items a day across six cities',
 		],
 		proof:
 			'For one large tech client with 13 locations and 25,000+ employees, we wash 14,000 plates and 50,000 glasses a day.',
@@ -58,7 +58,7 @@ export const services: Service[] = [
 		shortName: 'Glassware',
 		title: 'Glassware Washing Service',
 		description:
-			'Glassware washing as a service for corporate cafeterias, campuses and large events. Offsite or onsite, across six cities in India.',
+			'Outsourced glassware washing for corporate cafeterias, campuses and large events. Onsite in six cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 		h1: 'Glassware washing',
 		intro: [
 			'InfinityBox washes glasses and glassware for corporate cafeterias, campuses and large events, as part of our dishwashing as a service.',
@@ -66,7 +66,7 @@ export const services: Service[] = [
 		],
 		listHeading: 'Why companies choose us',
 		points: [
-			'No machines or washing staff for you to manage',
+			'One accountable partner runs your glass washing, so you don’t manage a washing team',
 			'One partner for daily cafeterias and high-volume events',
 			'Up to 30% water and energy saving',
 		],
@@ -78,7 +78,7 @@ export const services: Service[] = [
 		shortName: 'Crates and Cambros',
 		title: 'Crate and Cambro Washing Service',
 		description:
-			'Crate and Cambro washing for corporate catering companies. Over 4,000 Cambros cleaned a day across our facilities, each washed, sanitised and quality-tested.',
+			'Crate and Cambro washing for corporate catering companies. Over 4,000 Cambros cleaned a day across our facilities.',
 		h1: 'Crate and Cambro washing',
 		intro: [
 			'Corporate caterers move food in crates and Cambros every day, and each one has to come back clean.',
@@ -89,7 +89,7 @@ export const services: Service[] = [
 			'What we wash: Cambros and food crates',
 			'Who it is for: corporate catering companies',
 			'Capacity: over 4,000 Cambros cleaned a day across our facilities',
-			'Quality: every Cambro is washed, sanitised and quality-tested',
+			'Quality: Cambros are washed, sanitised and quality-checked before they go back',
 		],
 	},
 	{
@@ -127,7 +127,7 @@ export const cities: City[] = [
 		searchName: 'Bangalore (Bengaluru)',
 		offsite: true,
 		proof:
-			'A leading tech company in Bengaluru saved 900,000 litres of water and cut 41,000 kg of waste after moving to InfinityBox.',
+			'An enterprise cafeteria client in Bengaluru recorded a 30% reduction in dishwashing costs, 900,000 litres of water saved a year and 41,000 kg less waste after moving to InfinityBox.',
 	},
 	{ slug: 'hyderabad', name: 'Hyderabad', searchName: 'Hyderabad', offsite: true },
 	{ slug: 'mumbai', name: 'Mumbai', searchName: 'Mumbai', offsite: true },
@@ -136,10 +136,15 @@ export const cities: City[] = [
 	{ slug: 'pune', name: 'Pune', searchName: 'Pune', offsite: false },
 ];
 
+export const OFFSITE_CITIES = cities.filter((c) => c.offsite).map((c) => c.name);
+
+export const listJoin = (items: string[]) =>
+	items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`;
+
 export const faqs: { q: string; a: string }[] = [
 	{
 		q: 'What is dishwashing as a service?',
-		a: 'InfinityBox runs your dishwashing for you. Our team washes at your site (onsite), or we collect used plates, cutlery and glasses, wash them at our own facilities and bring them back clean (offsite). It is also known as outsourced dishwashing, kitchen stewarding, warewashing or centralised dishwashing.',
+		a: 'InfinityBox runs your dishwashing for you. Our team washes at your site (onsite), or we collect used plates, cutlery and glasses, wash them at our own facilities and bring them back clean (offsite). It is also called outsourced dishwashing or commercial warewashing, and offsite washing is also known as centralised dishwashing.',
 	},
 	{
 		q: 'How is your service different from washing in-house with a dishwashing machine?',
@@ -158,20 +163,16 @@ export const faqs: { q: string; a: string }[] = [
 		a: 'For offsite washing, our team collects used items from your site, washes them at our own facility and brings them back clean. For onsite washing, our team works in your kitchen, so nothing leaves your site.',
 	},
 	{
-		q: 'Which cities do you serve, and where are your washing facilities?',
-		a: 'We serve clients in six cities: Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. We run our own washing facilities in Bengaluru, Mumbai, Delhi NCR and Hyderabad.',
+		q: 'Where is onsite and offsite dishwashing available?',
+		a: 'Onsite dishwashing is available in all six cities we serve: Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. Offsite dishwashing, at our own washing facilities, is available in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 	},
 	{
 		q: 'How do you avoid smells and hygiene issues while soiled items wait at our site?',
-		a: 'Soiled items wait in closed crates that are sealed once full, so there is no smell or pilferage at your site before pickup.',
+		a: 'Soiled items are held in closed crates at your site until pickup, so they stay contained and secure. Storage arrangements are agreed with each site during onboarding.',
 	},
 	{
 		q: 'How do you make sure our items are not mixed up with other clients?',
-		a: 'Every client has its own items, crates and schedules, and our team keeps them separate, so your items are never mixed with another client’s.',
-	},
-	{
-		q: 'Do you use fresh water for every wash?',
-		a: 'Yes. Every wash uses fresh water, and clients still save up to 30% water compared with washing in-house.',
+		a: 'Each client’s items, crates and schedules are kept separate, and inventory handling is agreed with you during onboarding.',
 	},
 	{
 		q: 'Do you work with catering companies or directly with companies?',

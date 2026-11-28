@@ -14,6 +14,8 @@ const navigation = [
 		href: '/what-we-do',
 		children: [
 			{ name: 'Dishwashing as a Service', href: '/what-we-do/hygiene-solutions' },
+			{ name: 'Offsite Dishwashing', href: '/offsite-dishwashing' },
+			{ name: 'Onsite Dishwashing', href: '/onsite-dishwashing' },
 			{ name: 'Plate and Cutlery Washing', href: '/plate-and-cutlery-washing' },
 			{ name: 'Glassware Washing', href: '/glassware-washing' },
 			{ name: 'Crate and Cambro Washing', href: '/crate-washing' },

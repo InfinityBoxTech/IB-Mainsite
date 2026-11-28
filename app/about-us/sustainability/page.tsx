@@ -3,6 +3,7 @@ import ImpactViz from '@/components/about-us/ImpactViz';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/about-us/sustainability' },
 	title: 'Sustainability',
 	description: 'Action-Led Impact. We measure what matters.',
 };

@@ -140,8 +140,18 @@ export function RelatedLinks() {
 					</ul>
 				</div>
 				<div>
-					<h2 className='font-bold text-neutral-900 mb-3'>Guides</h2>
+					<h2 className='font-bold text-neutral-900 mb-3'>Service models and guides</h2>
 					<ul className='space-y-2'>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/offsite-dishwashing'>
+								Offsite commercial dishwashing
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/onsite-dishwashing'>
+								Onsite commercial dishwashing
+							</Link>
+						</li>
 						<li>
 							<Link className='text-emerald-700 hover:underline' href='/faq'>
 								Dishwashing as a service: FAQ

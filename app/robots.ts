@@ -19,8 +19,8 @@ const AI_CRAWLERS = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: ["/api/", "/_next/"] },
-      { userAgent: AI_CRAWLERS, allow: "/" },
+      { userAgent: "*", allow: "/", disallow: ["/api/"] },
+      { userAgent: AI_CRAWLERS, allow: "/", disallow: ["/api/"] },
     ],
     sitemap: "https://getinfinitybox.com/sitemap.xml",
   };

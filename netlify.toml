@@ -30,29 +30,5 @@
   to = "/insights"
   status = 301
 
-[[redirects]]
-  from = "/insights/case-studies/multi-site-hospitality"
-  to = "/insights/case-studies"
-  status = 301
-
-[[redirects]]
-  from = "/insights/case-studies/corporate-it-park"
-  to = "/insights/case-studies"
-  status = 301
-
-[[redirects]]
-  from = "/insights/case-studies/healthcare-network"
-  to = "/insights/case-studies"
-  status = 301
-
-[[redirects]]
-  from = "/insights/case-studies/manufacturing-complex"
-  to = "/insights/case-studies"
-  status = 301
-
-# Unknown URLs get a real 404 page (out/404.html) instead of the homepage with a 200,
-# so search engines stop indexing junk URLs. The old "/* -> /index.html 200" catch-all is removed.
-[[redirects]]
-  from = "/*"
-  to = "/404.html"
-  status = 404
+# No catch-all rule: the old "/* -> /index.html 200" served the homepage for every unknown URL.
+# Netlify now serves out/404.html with a real 404 status for anything that doesn't exist.

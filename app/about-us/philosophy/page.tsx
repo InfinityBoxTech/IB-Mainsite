@@ -4,6 +4,7 @@ import CycleDiagram from '@/components/about-us/CycleDiagram';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/about-us/philosophy' },
 	title: 'Our Philosophy',
 	description: 'Clean That Comes Full Circle. Interactive journey through our circular operational model.',
 };
