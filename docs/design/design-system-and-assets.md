@@ -75,3 +75,7 @@ Source: Ally Studios 4K video, "Infinity Box_4K Full video" (2:04). The burned-i
 2. Build Home, then review on desktop and mobile (ChatGPT and the founder).
 3. About, then Team.
 4. Roll out to the service, city, sector and careers pages.
+
+## Sign-offs
+
+- **Home: APPROVED** by ChatGPT on 30 Nov 2026 at commit d6ef88a (desktop and mobile renders reviewed). Frozen; changes need a new review.
