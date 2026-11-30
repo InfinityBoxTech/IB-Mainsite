@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
 	title: { absolute: 'Blogs | InfinityBox', template: '%s | InfinityBox' },
 	description:
-		'Articles from InfinityBox on dishwashing, hygiene and sustainability in corporate cafeterias.',
+		'Practical guides to commercial dishwashing, onsite and offsite service models, cost considerations and sustainability reporting.',
 	alternates: { canonical: 'https://getinfinitybox.com/insights/blogs' },
 };
 

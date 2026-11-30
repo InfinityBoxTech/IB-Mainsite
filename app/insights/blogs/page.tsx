@@ -93,7 +93,7 @@ export default function Blogs() {
               Knowledge That <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Drives Action</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-300 max-w-2xl mx-auto leading-relaxed">
-              Deep dives into operations infrastructure, sustainability practices, and industry trends shaping India's facility management landscape.
+              Practical guides to commercial dishwashing, onsite and offsite service models, cost considerations and sustainability reporting.
             </p>
           </motion.div>
         </div>

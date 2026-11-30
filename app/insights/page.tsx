@@ -6,44 +6,40 @@ import Link from "next/link";
 
 const insightSections = [
   {
-    title: "Blogs & Insights",
-    description: "Expert perspectives, best practices, and actionable strategies for modern operations infrastructure.",
+    title: "Guides",
+    description: "Practical guides to commercial dishwashing, onsite and offsite service models, cost considerations and sustainability reporting.",
     href: "/insights/blogs",
     icon: BookOpen,
     gradient: "from-blue-600 to-cyan-600",
     bgColor: "from-blue-950 via-blue-900 to-cyan-950",
-    count: "50+ Articles",
+    count: "2 Guides",
     highlights: [
-      "Operations Best Practices",
-      "Sustainability Strategies",
-      "Technology Integration",
-      "Compliance Frameworks",
+      "Onsite and Offsite Dishwashing",
+      "In-house vs Outsourced Costs",
     ],
   },
   {
     title: "Case Studies",
-    description: "Real-world success stories showcasing measurable impact across industries and solutions.",
+    description: "Two documented enterprise dishwashing deployments, with their results on dishwashing cost and water use.",
     href: "/insights/case-studies",
     icon: Award,
     gradient: "from-emerald-600 to-teal-600",
     bgColor: "from-emerald-950 via-emerald-900 to-teal-950",
     count: "2 Documented Case Studies",
     highlights: [
-      "Multi-Site Deployments",
-      "Cost Optimization Results",
-      "Compliance Achievements",
-      "Sustainability Wins",
+      "Lower Dishwashing Cost",
+      "Water Saved",
     ],
   },
 ];
 
 const featuredTopics = [
-  { name: "Hygiene Solutions", icon: Sparkles, color: "text-blue-500" },
-  { name: "Sustainability", icon: TrendingUp, color: "text-emerald-500" },
-  { name: "Kitchen Operations", icon: Lightbulb, color: "text-orange-500" },
-  { name: "Workforce Management", icon: Award, color: "text-purple-500" },
-  { name: "Compliance", icon: BookOpen, color: "text-teal-500" },
-  { name: "Innovation", icon: Sparkles, color: "text-pink-500" },
+  { name: "Onsite Dishwashing", icon: Sparkles, color: "text-blue-500" },
+  { name: "Offsite Dishwashing", icon: TrendingUp, color: "text-emerald-500" },
+  { name: "Dishwashing Costs", icon: Lightbulb, color: "text-orange-500" },
+  { name: "What We Wash", icon: Award, color: "text-purple-500" },
+  { name: "Sustainability Reporting", icon: BookOpen, color: "text-teal-500" },
+  { name: "Case Studies", icon: Sparkles, color: "text-pink-500" },
 ];
 
 export default function InsightsHub() {
@@ -104,35 +100,12 @@ export default function InsightsHub() {
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 md:mb-8 leading-tight tracking-tight">
-              Insights That <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Drive Excellence</span>
+              Commercial Dishwashing <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Insights</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-300 max-w-3xl mx-auto leading-relaxed mb-8 md:mb-12">
-              Expert perspectives, proven strategies, and real-world outcomes from India's operations infrastructure leaders.
+              Guides and case studies on commercial dishwashing as a service, including onsite and offsite models, cost considerations and sustainability reporting.
             </p>
 
-            {/* Quick Stats */}
-            <div className="grid grid-cols-3 gap-4 md:gap-8 max-w-2xl mx-auto">
-              {[
-                { value: "50+", label: "Articles" },
-                { value: "15+", label: "Case Studies" },
-                { value: "Weekly", label: "Updates" },
-              ].map((stat, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
-                  className="text-center"
-                >
-                  <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400 mb-1">
-                    {stat.value}
-                  </div>
-                  <div className="text-sm text-neutral-400">
-                    {stat.label}
-                  </div>
-                </motion.div>
-              ))}
-            </div>
           </motion.div>
         </div>
       </section>
@@ -298,10 +271,10 @@ export default function InsightsHub() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-                Transform Insights into <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-300">Action</span>
+                Looking to outsource your <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-300">dishwashing?</span>
               </h2>
               <p className="text-lg text-neutral-300 mb-8 max-w-2xl mx-auto">
-                Ready to apply these strategies to your operations? Let's discuss how InfinityBox can help you achieve your goals.
+                Tell us about your site, and we will come back with the right onsite or offsite model for you.
               </p>
 
               <a
@@ -309,7 +282,7 @@ export default function InsightsHub() {
                 className="group relative inline-flex items-center justify-center bg-white text-emerald-950 hover:bg-emerald-50 border-none rounded-full px-8 md:px-12 py-4 md:py-5 text-base md:text-lg font-bold shadow-xl shadow-emerald-500/20 hover:shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 overflow-hidden"
               >
                 <span className="relative z-10 flex items-center gap-2">
-                  Get in Touch
+                  Discuss your dishwashing requirements
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                 </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-emerald-100/50 to-transparent skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
