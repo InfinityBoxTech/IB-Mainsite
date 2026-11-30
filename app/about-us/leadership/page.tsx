@@ -1,63 +1,120 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import TeamGrid from '@/components/about-us/TeamGrid';
+import { generalSans, inter, plexMono } from '@/app/fonts';
+import SiteNav from '@/components/home/SiteNav';
+import SiteFooter from '@/components/home/SiteFooter';
+import Reveal from '@/components/home/Reveal';
+import { Button, Container, Label } from '@/components/home/ui';
+import { team } from '@/data/team';
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/about-us/leadership' },
 	title: 'Our Team',
 	description:
-		'The people who run InfinityBox: commercial dishwashing as a service for corporate cafeterias, onsite in six Indian cities and offsite in four.',
+		'The people who lead InfinityBox: commercial dishwashing as a service for corporate cafeterias, onsite in six Indian cities and offsite in four.',
 };
 
-const floor = [
-	{ img: 'team-cambros-2', alt: 'InfinityBox facility team at work' },
-	{ img: 'qc-team', alt: 'InfinityBox team checking clean plates' },
-	{ img: 'van-loading-2', alt: 'InfinityBox team loading a van' },
-	{ img: 'dispatch-desk', alt: 'InfinityBox dispatch desk' },
-];
+const founders = team.filter((m) => m.founder);
+const leaders = team.filter((m) => !m.founder);
 
+function LinkedIn({ href, name }: { href: string; name: string }) {
+	return (
+		<a
+			href={href}
+			target='_blank'
+			rel='noopener noreferrer'
+			aria-label={`${name} on LinkedIn`}
+			className='ib-label inline-block border-b border-[#10251D]/40 pb-1 hover:border-[#10251D]'
+		>
+			LinkedIn ↗
+		</a>
+	);
+}
+
+// Team, Industrial Editorial. Spec agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
 export default function Leadership() {
 	return (
-		<main className='bg-neutral-50'>
-			<section className='relative isolate min-h-[70vh] flex items-end overflow-hidden bg-neutral-900'>
-				<img src='/images/ops/team-cambros.webp' alt='InfinityBox team at one of our facilities' className='absolute inset-0 -z-10 h-full w-full object-cover' />
-				<div className='absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/40 to-black/20' />
-				<div className='container-inner mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-40 w-full text-white'>
-					<p className='text-sm font-semibold uppercase tracking-[0.2em] text-emerald-400 mb-4'>Our team</p>
-					<h1 className='text-4xl md:text-7xl font-bold tracking-tight max-w-4xl'>The people behind 4 lakh+ clean items a day</h1>
-				</div>
+		<div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+			<SiteNav />
+
+			{/* 01 Hero, typographic */}
+			<section className='border-b ib-rule'>
+				<Container className='pt-16 pb-20 md:pt-28 md:pb-32'>
+					<Label>Team</Label>
+					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>The people behind the service.</h1>
+					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
+						InfinityBox is led by its two co-founders and four department heads, each accountable for a part of the service our clients receive.
+					</p>
+				</Container>
 			</section>
 
-			<section className='container-inner mx-auto px-4 sm:px-6 lg:px-8 py-20'>
-				<h2 className='text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-10'>Leadership</h2>
-				<TeamGrid />
-			</section>
-
-			<section className='bg-neutral-950 text-white py-20'>
-				<div className='container-inner mx-auto px-4 sm:px-6 lg:px-8'>
-					<div className='max-w-3xl mb-10'>
-						<h2 className='text-3xl md:text-4xl font-bold tracking-tight mb-4'>On the floor, every day</h2>
-						<p className='text-lg text-neutral-400'>
-							Our facility and onsite teams wash, check, pack and deliver for cafeterias in six Indian cities.
-						</p>
-					</div>
-					<div className='grid grid-cols-2 lg:grid-cols-4 gap-4'>
-						{floor.map((f) => (
-							<div key={f.img} className='aspect-[4/5] overflow-hidden rounded-3xl'>
-								<img src={`/images/ops/${f.img}-sm.webp`} alt={f.alt} loading='lazy' className='h-full w-full object-cover' />
-							</div>
+			{/* 02 Founders */}
+			<section>
+				<Container className='py-24 md:py-32'>
+					<Label>Founders</Label>
+					<div className='mt-10 grid gap-16 md:grid-cols-2 md:gap-10'>
+						{founders.map((m, i) => (
+							<Reveal key={m.name} delay={i * 120}>
+								<article className='grid gap-6 sm:grid-cols-2 md:grid-cols-1 xl:grid-cols-2 xl:gap-8'>
+									<div className='aspect-[4/5] w-full max-w-[280px] sm:max-w-none overflow-hidden bg-[#AEB9B1]/30'>
+										<img src={m.image} alt={m.name} className='h-full w-full object-cover' />
+									</div>
+									<div className='flex flex-col'>
+										<h2 className='text-[30px] md:text-[36px] leading-[1.05]'>{m.name}</h2>
+										<p className='mt-2 text-[#10251D]/70'>{m.role}</p>
+										<p className='mt-6 leading-relaxed text-[#10251D]/85'>{m.bio}</p>
+										<div className='mt-6'>
+											<LinkedIn href={m.linkedin} name={m.name} />
+										</div>
+									</div>
+								</article>
+							</Reveal>
 						))}
 					</div>
-				</div>
+				</Container>
 			</section>
 
-			<section className='container-inner mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center'>
-				<h2 className='text-3xl font-bold text-neutral-900 mb-4'>Work with us</h2>
-				<p className='text-neutral-600 mb-8'>See open roles at InfinityBox.</p>
-				<Link href='/about-us/careers' className='inline-flex rounded-full bg-emerald-600 px-8 py-4 font-semibold text-white hover:bg-emerald-700'>
-					View careers
-				</Link>
+			{/* 03 Department heads */}
+			<section className='border-t ib-rule'>
+				<Container className='py-24 md:py-32'>
+					<Label>Leadership</Label>
+					<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>Department heads.</h2>
+					<ul className='mt-12 grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-12'>
+						{leaders.map((m) => (
+							<li key={m.name} className='flex flex-col'>
+								<div className='aspect-[4/5] overflow-hidden bg-[#AEB9B1]/30'>
+									<img src={m.image} alt={m.name} loading='lazy' className='h-full w-full object-cover' />
+								</div>
+								<h3 className='mt-5 text-[20px] md:text-[24px] leading-tight'>{m.name}</h3>
+								<p className='mt-1 text-sm text-[#10251D]/70'>{m.role}</p>
+								<p className='mt-4 text-[15px] leading-relaxed text-[#10251D]/85'>{m.summary}</p>
+								<div className='mt-5'>
+									<LinkedIn href={m.linkedin} name={m.name} />
+								</div>
+							</li>
+						))}
+					</ul>
+				</Container>
 			</section>
-		</main>
+
+			{/* 04 Wider team, typographic */}
+			<section className='bg-[#10251D] text-white'>
+				<Container className='py-24 md:py-32'>
+					<Label className='text-white/60'>Our teams</Label>
+					<p className='ib-display mt-6 max-w-5xl text-[36px] md:text-[64px] leading-[1.03] font-semibold tracking-[-0.04em]'>
+						Our own people run the service, <span className='text-[#4FD618]'>onsite and at our own facilities.</span>
+					</p>
+				</Container>
+			</section>
+
+			{/* 05 Careers */}
+			<section>
+				<Container className='py-24 md:py-32 flex flex-wrap items-end justify-between gap-8'>
+					<h2 className='text-[40px] md:text-[64px] leading-[1] tracking-[-0.04em]'>Want to work with us?</h2>
+					<Button href='/about-us/careers'>See open roles</Button>
+				</Container>
+			</section>
+
+			<SiteFooter />
+		</div>
 	);
 }
