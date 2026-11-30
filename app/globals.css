@@ -219,3 +219,15 @@ h6 {
 .animate-shimmer {
 	animation: shimmer 3s infinite;
 }
+
+/* ---- Industrial Editorial design system (docs/design/design-system-and-assets.md) ---- */
+.ib-v2 { background: #F2F1EA; color: #10251D; font-family: var(--font-inter), system-ui, sans-serif; }
+.ib-v2 .ib-display, .ib-v2 h1, .ib-v2 h2, .ib-v2 h3 { font-family: var(--font-gs), var(--font-inter), sans-serif; font-weight: 600; letter-spacing: -0.03em; }
+.ib-label { font-family: var(--font-plex), ui-monospace, monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; }
+.ib-btn { display: inline-flex; align-items: center; height: 52px; padding: 0 28px; border-radius: 4px; font-weight: 600; font-size: 16px; transition: background-color .2s, color .2s; }
+.ib-btn-ink { background: #10251D; color: #F2F1EA; }
+.ib-btn-ink:hover { background: #1c3a2d; }
+.ib-btn-green { background: #4FD618; color: #10251D; }
+.ib-btn-green:hover { background: #63e030; }
+.ib-v2 a:focus-visible, .ib-v2 button:focus-visible { outline: 2px solid #4FD618; outline-offset: 3px; }
+.ib-rule { border-color: rgba(16, 37, 29, 0.15); }

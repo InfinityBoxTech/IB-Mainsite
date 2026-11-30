@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import Hero from '@/components/sections/Hero';
-import MetricsStrip from '@/components/sections/MetricsStrip';
-import CaseStudiesSection from '@/components/sections/CaseStudiesSection';
-import CTASection from '@/components/sections/CTASection';
-import OpsJourney from '@/components/sections/OpsJourney';
-import PhotoBand from '@/components/sections/PhotoBand';
-import WhatWeWash from '@/components/sections/WhatWeWash';
+import Link from 'next/link';
+import { generalSans, inter, plexMono } from '@/app/fonts';
+import SiteNav from '@/components/home/SiteNav';
+import SiteFooter from '@/components/home/SiteFooter';
+import HeroVideo from '@/components/home/HeroVideo';
+import Reveal from '@/components/home/Reveal';
+import { Button, Container, Label, TextLink } from '@/components/home/ui';
 
 export const metadata: Metadata = {
 	title: { absolute: 'Commercial Dishwashing as a Service in India | InfinityBox' },
@@ -19,60 +19,243 @@ export const metadata: Metadata = {
 	},
 };
 
-const metrics = [
+// Home, Industrial Editorial. Sections and assets follow docs/design/design-system-and-assets.md.
+const scale = [
+	{ v: '4 lakh+', l: 'Items washed a day' },
+	{ v: '6', l: 'Indian cities served' },
+	{ v: '4', l: 'Cities with our own facilities' },
+];
+
+const models = [
 	{
-		value: 'Up to 30%',
-		label: 'Water and Energy Saving',
+		t: 'Onsite',
+		d: 'Our team runs dishwashing inside your kitchen.',
+		a: 'Available in all six cities',
+		img: 'p4-onsite',
+		alt: 'InfinityBox team members checking clean plates',
+		href: '/onsite-dishwashing',
 	},
 	{
-		value: '4L+',
-		label: 'Items Washed a Day',
-		description: 'Across six Indian cities',
+		t: 'Offsite',
+		d: 'We collect used items, wash them at our own facilities and return them clean.',
+		a: 'Bengaluru, Hyderabad, Mumbai and Delhi NCR',
+		img: 'p5-offsite',
+		alt: 'InfinityBox team members moving crates of clean plates',
+		href: '/offsite-dishwashing',
 	},
+];
+
+const wash = [
+	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: 'clean-plates-stack-2', href: '/plate-and-cutlery-washing' },
+	{ n: '02', t: 'Glassware', d: 'For cafeterias, campuses and large events.', img: '', href: '/glassware-washing' },
+	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: 'cambros-rows', href: '/crate-washing' },
 	{
-		value: '6',
-		label: 'Cities Served',
-		description: 'Onsite in six, offsite in four',
+		n: '04',
+		t: 'Bottles',
+		d: 'A separate capability: bottle washing and palletization for breweries and beverage companies, up to 7 lakh bottles a day.',
+		img: '',
+		href: '/bottle-washing-and-palletization',
 	},
 ];
 
 export default function Home() {
 	return (
-		<>
-			<Hero
-				headline='Commercial dishwashing as a service, offsite and onsite'
-				subhead='InfinityBox provides outsourced commercial dishwashing for corporate cafeterias, tech parks, hospitals, colleges and catering companies. We run dishwashing at your site, or collect used plates, cutlery and glassware, wash them at our own facilities and return them clean. 4 lakh+ items a day across six cities.'
-				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
-				secondaryCTA={{ text: 'See what we wash', href: '#what-we-wash' }}
-			/>
+		<div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+			<style>{'#site-header,#site-footer{display:none!important}'}</style>
+			<SiteNav />
 
-			<WhatWeWash />
+			{/* 02 Hero */}
+			<section>
+				<Container className='grid gap-10 pt-12 pb-16 md:pt-20 md:pb-24 lg:grid-cols-12 lg:items-end'>
+					<div className='lg:col-span-7'>
+						<Label>The work behind every meal</Label>
+						<h1 className='mt-6 text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Commercial dishwashing, handled.</h1>
+						<p className='mt-8 max-w-xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
+							InfinityBox runs dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities, offsite
+							in four.
+						</p>
+						<div className='mt-10 flex flex-wrap items-center gap-x-8 gap-y-4'>
+							<Button href='/contact'>Discuss your dishwashing requirements</Button>
+							<TextLink href='#models'>Explore our service models</TextLink>
+						</div>
+					</div>
+					<figure className='lg:col-span-5'>
+						<HeroVideo />
+						<figcaption className='mt-3 flex justify-between text-[#10251D]/70'>
+							<Label>Our own facility</Label>
+							<Label>Checked and stacked</Label>
+						</figcaption>
+					</figure>
+				</Container>
+			</section>
 
-			<OpsJourney />
+			{/* 03 Scale */}
+			<section className='border-y ib-rule'>
+				<Container className='grid md:grid-cols-3'>
+					{scale.map((f, i) => (
+						<Reveal key={f.l} delay={i * 120} className={`py-10 md:py-14 ${i ? 'border-t md:border-t-0 md:border-l ib-rule md:pl-10' : ''}`}>
+							<p className='ib-display text-[64px] md:text-[96px] leading-none font-semibold tracking-[-0.04em]'>{f.v}</p>
+							<Label className='block mt-4 text-[#10251D]/70'>{f.l}</Label>
+						</Reveal>
+					))}
+				</Container>
+			</section>
 
+			{/* 04 Service models */}
+			<section id='models' className='scroll-mt-20'>
+				<Container className='py-24 md:py-32'>
+					<div className='grid gap-6 lg:grid-cols-12 mb-12 md:mb-16'>
+						<Label className='lg:col-span-3 pt-3'>Two service models</Label>
+						<h2 className='lg:col-span-9 text-[34px] md:text-[56px] leading-[1.05]'>Two ways to run your dishwashing.</h2>
+					</div>
+					{models.map((m, i) => (
+						<Reveal key={m.t}>
+							<Link href={m.href} className='group grid gap-6 md:grid-cols-12 md:gap-10 items-center border-t ib-rule py-10'>
+								<div className={`md:col-span-7 aspect-[16/9] overflow-hidden ${i % 2 ? 'md:order-last' : ''}`}>
+									<img
+										src={`/images/ops/${m.img}.webp`}
+										alt={m.alt}
+										loading='lazy'
+										className='h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]'
+									/>
+								</div>
+								<div className='md:col-span-5'>
+									<h3 className='text-[48px] md:text-[72px] leading-none tracking-[-0.04em]'>{m.t}</h3>
+									<p className='mt-5 text-lg md:text-xl leading-relaxed'>{m.d}</p>
+									<Label className='block mt-6 text-[#10251D]/70'>{m.a} →</Label>
+								</div>
+							</Link>
+						</Reveal>
+					))}
+				</Container>
+			</section>
 
+			{/* 05 What we wash */}
+			<section className='bg-[#10251D] text-white'>
+				<Container className='py-24 md:py-32'>
+					<div className='grid gap-6 lg:grid-cols-12 mb-12'>
+						<Label className='lg:col-span-3 pt-3 text-white/60'>What we wash</Label>
+						<h2 className='lg:col-span-9 text-[34px] md:text-[56px] leading-[1.05]'>Everything that comes back from the counter.</h2>
+					</div>
+					<ul>
+						{wash.map((w) => (
+							<li key={w.n}>
+								<Link href={w.href} className='group grid grid-cols-12 gap-4 items-center border-t border-white/15 py-8'>
+									<Label className='col-span-2 md:col-span-1 text-white/50'>{w.n}</Label>
+									<span className='ib-display col-span-10 md:col-span-4 text-[28px] md:text-[36px] font-semibold tracking-[-0.03em] group-hover:text-[#4FD618]'>
+										{w.t}
+									</span>
+									<span className='col-span-12 md:col-span-4 text-white/70 leading-relaxed'>{w.d}</span>
+									<span className='hidden md:block md:col-span-3'>
+										{w.img ? (
+											<img src={`/images/ops/${w.img}-sm.webp`} alt='' loading='lazy' className='aspect-[3/2] w-full object-cover' />
+										) : (
+											<span className='flex aspect-[3/2] w-full items-end border border-white/15 p-4'>
+												<Label className='text-white/40'>{w.t}</Label>
+											</span>
+										)}
+									</span>
+								</Link>
+							</li>
+						))}
+					</ul>
+				</Container>
+			</section>
 
-			{/* Section 4 - Stats Section - Redesigned */}
-			<MetricsStrip metrics={metrics} />
+			{/* 06 Full-bleed chapter (static until a clean wide clip exists) */}
+			<section className='relative isolate flex min-h-[75vh] items-end overflow-hidden'>
+				<img
+					src='/images/ops/p6-teams.webp'
+					alt='InfinityBox team member loading Cambros onto a delivery truck'
+					loading='lazy'
+					className='absolute inset-0 -z-10 h-full w-full object-cover'
+				/>
+				<div className='absolute inset-0 -z-10 bg-gradient-to-t from-[#10251D] via-[#10251D]/30 to-transparent' />
+				<Container className='pb-16 md:pb-24 text-white'>
+					<Reveal>
+						<h2 className='max-w-4xl text-[48px] md:text-[96px] leading-[0.95] tracking-[-0.04em]'>Our own teams. Our own facilities.</h2>
+					</Reveal>
+				</Container>
+			</section>
 
-			<PhotoBand
-				img='qc-table'
-				alt='InfinityBox team checking and stacking clean plates'
-				title='Our own teams. Our own facilities.'
-				text='Onsite in six Indian cities, and offsite at our own facilities in Bengaluru, Hyderabad, Mumbai and Delhi NCR.'
-			/>
+			{/* 07 Documented results */}
+			<section>
+				<Container className='py-24 md:py-32 grid gap-10 lg:grid-cols-12'>
+					<div className='lg:col-span-3'>
+						<Label>Documented results</Label>
+						<p className='mt-6'>
+							<TextLink href='/insights/case-studies'>Read the case studies</TextLink>
+						</p>
+					</div>
+					<div className='lg:col-span-9 grid gap-12'>
+						<Reveal>
+							<article className='border-t-2 border-[#10251D] pt-8'>
+								<Label className='text-[#10251D]/70'>Enterprise campus, Bengaluru · offsite dishwashing</Label>
+								<div className='mt-8 grid gap-8 sm:grid-cols-3'>
+									{[
+										['30%', 'lower dishwashing cost'],
+										['9 lakh', 'litres of water saved a year'],
+										['41,000 kg', 'less waste a year'],
+									].map(([v, l]) => (
+										<div key={l}>
+											<p className='ib-display text-[52px] md:text-[64px] xl:text-[76px] leading-none font-semibold tracking-[-0.04em] whitespace-nowrap'>{v}</p>
+											<p className='mt-3 text-[#10251D]/80'>{l}</p>
+										</div>
+									))}
+								</div>
+							</article>
+						</Reveal>
+						<Reveal>
+							<article className='border-t ib-rule pt-8 grid gap-8 md:grid-cols-3'>
+								<div>
+									<Label className='text-[#10251D]/70'>Multi-site enterprise · offsite dishwashing</Label>
+									<p className='mt-4 text-[#10251D]/80 leading-relaxed'>
+										13 locations, 25,000+ employees, 14,000 plates and 50,000 glasses a day.
+									</p>
+								</div>
+								<div>
+									<p className='ib-display text-[44px] md:text-[56px] leading-none font-semibold tracking-[-0.04em]'>15%</p>
+									<p className='mt-3 text-[#10251D]/80'>lower dishwashing cost</p>
+								</div>
+								<div>
+									<p className='ib-display text-[44px] md:text-[56px] leading-none font-semibold tracking-[-0.04em]'>15 lakh</p>
+									<p className='mt-3 text-[#10251D]/80'>litres of water saved per year</p>
+								</div>
+							</article>
+						</Reveal>
+					</div>
+				</Container>
+			</section>
 
-			<CaseStudiesSection />
+			{/* 08 Sustainability (restrained) */}
+			<section className='border-t ib-rule'>
+				<Container className='py-20 grid gap-6 lg:grid-cols-12'>
+					<Label className='lg:col-span-3 pt-2'>Sustainability reporting</Label>
+					<div className='lg:col-span-9 grid gap-6 md:grid-cols-2 md:items-end'>
+						<p className='ib-display text-[36px] md:text-[48px] leading-[1.05] font-semibold tracking-[-0.03em]'>Up to 30% water and energy saving.</p>
+						<p className='text-[#10251D]/80 leading-relaxed'>
+							Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified by
+							EMC.
+						</p>
+					</div>
+				</Container>
+			</section>
 
-			<CTASection
-				headline='Looking to outsource your dishwashing?'
-				description='Tell us about your site, and we will come back with the right onsite or offsite model for you.'
-				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
-				secondaryCTA={{
-					text: 'Request a Site Assessment',
-					href: '/contact?type=assessment',
-				}}
-			/>
-		</>
+			{/* 09 Final CTA */}
+			<section className='bg-[#10251D] text-white'>
+				<Container className='py-24 md:py-36'>
+					<h2 className='max-w-5xl text-[44px] md:text-[88px] leading-[0.98] tracking-[-0.04em]'>
+						Your cafeteria has enough to manage. <span className='text-[#4FD618]'>Leave dishwashing to us.</span>
+					</h2>
+					<div className='mt-12'>
+						<Button href='/contact' tone='green'>
+							Discuss your dishwashing requirements
+						</Button>
+					</div>
+				</Container>
+			</section>
+
+			<SiteFooter />
+		</div>
 	);
 }
