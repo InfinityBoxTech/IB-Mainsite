@@ -48,7 +48,7 @@ export function PageHero({
 			<div className='container-inner pt-36 pb-16 md:pt-44 md:pb-20 max-w-5xl'>
 				<p className='text-sm font-semibold uppercase tracking-wider text-emerald-400 mb-4'>{eyebrow}</p>
 				<h1 className='text-4xl md:text-6xl font-bold tracking-tight leading-tight mb-6'>{title}</h1>
-				{children && <div className='text-lg md:text-xl text-neutral-300 leading-relaxed space-y-4 max-w-3xl'>{children}</div>}
+				{children && <div className='text-lg md:text-xl text-neutral-300 leading-relaxed max-w-3xl flex flex-col gap-4'>{children}</div>}
 			</div>
 		</section>
 	);

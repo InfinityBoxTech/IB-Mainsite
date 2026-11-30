@@ -151,7 +151,7 @@ export default function Hero({
 							<div className='flex items-center gap-2'>
 								<TrendingUp className='w-4 h-4 text-emerald-400' />
 								<span className='text-sm text-neutral-400'>
-									100% compliance rate
+									4 lakh+ items a day
 								</span>
 							</div>
 						</motion.div>
@@ -180,7 +180,7 @@ export default function Hero({
 											Impact
 										</div>
 										<div className='text-sm text-neutral-300'>
-											Real-time Metrics
+											Operating scale
 										</div>
 									</div>
 								</div>
@@ -205,7 +205,7 @@ export default function Hero({
 											/>
 										</div>
 										<div className='text-xs text-neutral-400 mt-1'>
-											Pan-India presence
+											Service coverage across six Indian cities
 										</div>
 									</div>
 
@@ -234,10 +234,10 @@ export default function Hero({
 									<div className='group'>
 										<div className='flex items-baseline gap-2 mb-2'>
 											<div className='text-5xl sm:text-6xl font-bold bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent'>
-												6
+												4
 											</div>
 											<div className='text-sm text-emerald-400 font-semibold'>
-												Self Owned Facilities
+												Cities with our own facilities
 											</div>
 										</div>
 										<div className='h-2 bg-white/10 rounded-full overflow-hidden'>
@@ -256,10 +256,10 @@ export default function Hero({
 									<div className='group'>
 										<div className='flex items-baseline gap-2 mb-2'>
 											<div className='text-5xl sm:text-6xl font-bold bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent'>
-												100%
+												4L+
 											</div>
 											<div className='text-sm text-emerald-400 font-semibold'>
-												Compliant
+												Items a day
 											</div>
 										</div>
 										<div className='h-2 bg-white/10 rounded-full overflow-hidden'>
@@ -271,21 +271,11 @@ export default function Hero({
 											/>
 										</div>
 										<div className='text-xs text-neutral-400 mt-1'>
-											Audit-ready operations
+											Washed onsite and offsite
 										</div>
 									</div>
 								</div>
 
-								{/* Bottom Accent */}
-								<div className='mt-8 pt-6 border-t border-white/10'>
-									<div className='flex items-center justify-between text-xs text-neutral-400'>
-										<span>Updated in real-time</span>
-										<div className='flex items-center gap-1'>
-											<div className='w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse' />
-											<span>Live</span>
-										</div>
-									</div>
-								</div>
 							</div>
 						</div>
 					</motion.div>

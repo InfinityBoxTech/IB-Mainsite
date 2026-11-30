@@ -11,14 +11,14 @@ const caseStudies = [
     solution: "Offsite Dishwashing",
     description:
       "Moved to centralised offsite dishwashing with InfinityBox, cutting dishwashing operating cost by 30% and saving 900,000 litres of water a year.",
-    challenge: "High operating costs and rising Scope 2 and 3 emissions from running dishwashing in-house across the campus.",
+    challenge: "High operating costs and water use from running dishwashing in-house across the campus.",
     approach: "InfinityBox took over dishwashing as a service: used items are collected, washed at our own facility and returned clean.",
     results: [
       { metric: "30%", label: "Lower Dishwashing Cost", icon: TrendingUp },
       { metric: "900K", label: "Litres of Water Saved a Year", icon: Target },
       { metric: "41,000 kg", label: "Waste Reduced", icon: CheckCircle2 },
     ],
-    impact: "Lower cost and measurable Scope 2 and 3 reduction, with no dishwashing machines or washing staff for the client to manage.",
+    impact: "Lower cost and water use, with no dishwashing machines or washing staff for the client to manage.",
     href: "/insights/case-studies/client-m",
     gradient: "from-emerald-600 to-teal-600",
     bgColor: "from-emerald-950 via-emerald-900 to-teal-950",
@@ -30,13 +30,13 @@ const caseStudies = [
     description:
       "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 1.5 million litres of water a year.",
     challenge: "Keeping hygiene and sustainability standards consistent across 13 locations with high water use and waste.",
-    approach: "One dishwashing partner and one SOP across all 13 locations: 14,000 plates and 50,000 glasses washed a day.",
+    approach: "One dishwashing partner across 13 locations, with service arrangements agreed for each site.",
     results: [
       { metric: "15%", label: "Lower Dishwashing Cost", icon: TrendingUp },
       { metric: "1.5M", label: "Litres of Water Saved a Year", icon: Target },
       { metric: "13", label: "Locations Standardised", icon: Building2 },
     ],
-    impact: "Scalable, consistent operations across India with measurable Scope 2 and 3 reduction.",
+    impact: "One dishwashing partner across 13 locations, with lower cost and water use.",
     href: "/insights/case-studies/client-c",
     gradient: "from-blue-600 to-indigo-600",
     bgColor: "from-blue-950 via-indigo-900 to-blue-950",
@@ -73,7 +73,7 @@ export default function CaseStudies() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 text-emerald-300 uppercase tracking-widest text-xs md:text-sm mb-6 md:mb-8"
             >
               <Award className="w-4 h-4" />
-              Success Stories
+              Case Studies
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 md:mb-8 leading-tight tracking-tight">
@@ -210,62 +210,6 @@ export default function CaseStudies() {
                     </div>
                   </div>
                 </Link>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="section-padding pt-10 xl:pt-14 pb-10 xl:pb-14 bg-neutral-900 relative overflow-hidden">
-        {/* Grid Pattern */}
-        <div className="absolute inset-0 opacity-5">
-          <div
-            className="absolute inset-0"
-            style={{
-              backgroundImage: `linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)`,
-              backgroundSize: '50px 50px',
-            }}
-          />
-        </div>
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="text-center mb-16"
-          >
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-              Proven Track Record of <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Excellence</span>
-            </h2>
-            <p className="text-lg text-neutral-300 max-w-2xl mx-auto">
-              Our solutions deliver measurable impact across diverse industries and use cases.
-            </p>
-          </motion.div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-            {[
-              { value: "50+", label: "Success Stories" },
-              { value: "15+", label: "Industries Served" },
-              { value: "98%", label: "Client Satisfaction" },
-              { value: "10M+", label: "Sq Ft Managed" },
-            ].map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="text-center p-6 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl hover:bg-white/10 transition-colors duration-300"
-              >
-                <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400 mb-2">
-                  {stat.value}
-                </div>
-                <div className="text-sm md:text-base text-neutral-300">
-                  {stat.label}
-                </div>
               </motion.div>
             ))}
           </div>

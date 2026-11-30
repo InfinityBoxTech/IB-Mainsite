@@ -79,7 +79,7 @@ export const services: Service[] = [
 	{
 		title: 'Hygiene & Dishwashing Operations',
 		description:
-			'On-site and off-site dishwashing services designed for institutional scale. We operate centralised washing facilities and client-side units backed by audit-ready SOPs, trained teams, controlled chemical dosing, and strict quality checks — ensuring consistent hygiene, compliance, and execution across locations.',
+			'On-site and off-site dishwashing services designed for institutional scale. Our team washes at your site, or we collect used items, wash them at our own facilities and return them clean.',
 		icon: '🧼',
 		accentColor: 'blue',
 	},
@@ -140,13 +140,13 @@ export const industries: Industry[] = [
 			'Enabling clean, efficient, and sustainable cafeteria operations in large corporate campuses. InfinityBox simplifies daily operations by managing hygiene, reuse systems, serviceware, and compliance—allowing facility teams to focus on employee experience.',
 		challenges: [
 			'Managing cafeteria hygiene and dishwashing across large, multi-building campuses',
-			'Ensuring audit-ready compliance without constant supervision',
+			'Keeping dishwashing consistent without constant supervision',
 			'Meeting sustainability targets while controlling operational costs',
 		],
 		valueDelivered: [
 			{
-				title: 'Audit-Ready Systems',
-				description: 'Always-on hygiene processes with documentation and reporting readiness',
+				title: 'One Accountable Partner',
+				description: 'One partner runs dishwashing across your buildings, so your facility team doesn’t have to',
 			},
 			{
 				title: 'Sustainability at Scale',

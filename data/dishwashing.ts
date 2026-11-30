@@ -89,7 +89,7 @@ export const services: Service[] = [
 			'What we wash: Cambros and food crates',
 			'Who it is for: corporate catering companies',
 			'Capacity: over 4,000 Cambros cleaned a day across our facilities',
-			'Quality: Cambros are washed, sanitised and quality-checked before they go back',
+			'Service: commercial washing of Cambros and food crates for corporate catering companies',
 		],
 	},
 	{
@@ -106,8 +106,8 @@ export const services: Service[] = [
 		listHeading: 'At a glance',
 		points: [
 			'Capacity: up to 7 lakh bottles a day',
-			'Quality: breakage and hygiene checks, through segregation and machine washing',
-			'Result: brewery production lines run full shifts with no manual feeding',
+			'Quality: breakage and hygiene checks before bottles go back',
+			'Result: palletized bottles ready for brewery production lines, built for full-shift operations',
 		],
 	},
 ];
@@ -168,11 +168,11 @@ export const faqs: { q: string; a: string }[] = [
 	},
 	{
 		q: 'How do you avoid smells and hygiene issues while soiled items wait at our site?',
-		a: 'Soiled items are held in closed crates at your site until pickup, so they stay contained and secure. Storage arrangements are agreed with each site during onboarding.',
+		a: 'Collection and temporary storage arrangements are agreed with each client during onboarding.',
 	},
 	{
 		q: 'How do you make sure our items are not mixed up with other clients?',
-		a: 'Each client’s items, crates and schedules are kept separate, and inventory handling is agreed with you during onboarding.',
+		a: 'Inventory identification and handling arrangements are agreed with each client during onboarding.',
 	},
 	{
 		q: 'Do you work with catering companies or directly with companies?',

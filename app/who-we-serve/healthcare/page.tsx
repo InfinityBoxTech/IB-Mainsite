@@ -28,7 +28,7 @@ export default function Healthcare() {
 			<SectorHero
 				title='Healthcare & Institutions'
 				subtitle='Healthcare'
-				description='Critical hygiene standards, infection control protocols, and audit-ready compliance for hospitals and clinics.'
+				description='Outsourced dishwashing for hospital cafeterias and patient kitchens, onsite or offsite.'
 				gradient='from-teal-900 via-neutral-900 to-emerald-900'
 			/>
 
@@ -48,7 +48,7 @@ export default function Healthcare() {
 						>
 							<div className='flex flex-col gap-6 mt-4'>
 								<p className='text-lg leading-relaxed text-neutral-600'>
-									In healthcare, hygiene is life-saving. Hospitals require absolute sterilization, zero cross-contamination, and audit-ready compliance trails—24/7, 365 days a year.
+									Hospital kitchens serve patients, staff and visitors through the day. We take dishwashing off your team, onsite or offsite, so your kitchen can focus on food.
 								</p>
 								<div className='grid grid-cols-2 gap-4'>
 									<div className='p-4 bg-neutral-50 rounded-2xl'>
@@ -92,7 +92,7 @@ export default function Healthcare() {
 							icon={<ShieldCheck size={24} />}
 							delay={3}
 						>
-							Hospital-grade disinfection protocols, specialized chemicals, and trained staff for infectious disease control.
+							Outsourced dishwashing for hospital cafeterias and patient kitchens, onsite or offsite.
 						</BentoCard>
 
 						{/* Solution 2: Dishwashing */}

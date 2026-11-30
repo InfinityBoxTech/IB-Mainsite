@@ -9,7 +9,7 @@ const pillars = [
 	{
 		title: 'Hygiene & Dishwashing Operations',
 		description:
-			'On-site and off-site dishwashing services designed for institutional scale. We operate centralised washing facilities and client-side units backed by audit-ready SOPs, trained teams, controlled chemical dosing, and strict quality checks — ensuring consistent hygiene, compliance, and execution across locations.',
+			'On-site and off-site dishwashing services designed for institutional scale. Our team washes at your site, or we collect used items, wash them at our own facilities and return them clean.',
 		icon: <Droplets className='w-8 h-8' />,
 		href: '/what-we-do/hygiene-solutions',
 	},

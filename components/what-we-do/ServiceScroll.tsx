@@ -13,16 +13,16 @@ const services = [
 		color: '#059669', // Emerald 600
 		icon: Droplets,
 		href: '/what-we-do/hygiene-solutions',
-		problem: 'Inconsistent hygiene standards, compliance gaps, and operational inefficiencies across multi-site operations.',
+		problem: 'Running an in-house dishwashing team takes space, people, machines and constant supervision.',
 		deliver: [
-			'Right chemical, right dose, right process protocols',
-			'Controlled dispensing systems',
-			'Audit-ready compliance documentation',
-			'Training-backed execution',
+			'Onsite dishwashing in six cities',
+			'Offsite dishwashing in Bengaluru, Hyderabad, Mumbai and Delhi NCR',
+			'Plates, cutlery, glassware, crates and Cambros',
+			'One accountable partner',
 		],
 		value: [
 			'Reduced Costs',
-			'100% Compliance',
+			'Up to 30% Water and Energy Saving',
 			'Improved Safety',
 			'Sustainability',
 		],

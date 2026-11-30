@@ -311,9 +311,9 @@ export default function ManpowerSolutions() {
 							},
 							{
 								icon: <Target className='w-8 h-8' />,
-								title: 'Real-Time Monitoring',
+								title: 'Service Monitoring',
 								description:
-									'Live tracking of service levels, inventory, and operations to proactively address issues and maintain quality standards.',
+									'Our team on site watches service and inventory through the event and resolves issues as they come up.',
 							},
 							{
 								icon: <CheckCircle2 className='w-8 h-8' />,
@@ -397,7 +397,7 @@ export default function ManpowerSolutions() {
 								step: '03',
 								title: 'Event Execution',
 								description:
-									'Real-time operational support with on-site coordination, service monitoring, inventory management, and proactive issue resolution. Our teams ensure seamless service delivery throughout the event duration.',
+									'Operational support with on-site coordination, service monitoring, inventory management, and proactive issue resolution. Our teams ensure seamless service delivery throughout the event duration.',
 							},
 							{
 								step: '04',
@@ -437,75 +437,6 @@ export default function ManpowerSolutions() {
 				</div>
 			</section>
 
-			{/* Statistics Section */}
-			<section className='section-padding pt-10 xl:pt-14 pb-10 xl:pb-14 bg-gradient-to-br from-neutral-900 via-purple-950 to-indigo-950 relative overflow-hidden'>
-				{/* Grid Pattern */}
-				<div
-					className='absolute inset-0 opacity-10'
-					style={{
-						backgroundImage: `linear-gradient(#a855f7 1px, transparent 1px), linear-gradient(90deg, #a855f7 1px, transparent 1px)`,
-						backgroundSize: '50px 50px',
-					}}
-				></div>
-
-				<div className='container mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
-					<motion.div
-						initial={{ opacity: 0, y: 30 }}
-						whileInView={{ opacity: 1, y: 0 }}
-						viewport={{ once: true, margin: '-100px' }}
-						transition={{ duration: 0.8 }}
-						className='text-center mb-16'
-					>
-						<h2 className='text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-6'>
-							Event{' '}
-							<span className='bg-gradient-to-r from-purple-400 via-indigo-400 to-blue-400 bg-clip-text text-transparent'>
-								Excellence
-							</span>
-						</h2>
-						<p className='text-xl text-purple-100 max-w-3xl mx-auto'>
-							Real results from our event and high-volume operations
-						</p>
-					</motion.div>
-
-					<div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8'>
-						{[
-							{ value: 500, suffix: '+', label: 'Events Managed' },
-							{ value: 100, suffix: '%', label: 'On-Time Delivery' },
-							{ value: 95, suffix: '%', label: 'Client Satisfaction' },
-							{ value: 80, suffix: '%', label: 'Waste Reduction' },
-						].map((stat, idx) => (
-							<motion.div
-								key={idx}
-								initial={{ opacity: 0, scale: 0.9 }}
-								whileInView={{ opacity: 1, scale: 1 }}
-								viewport={{ once: true, margin: '-100px' }}
-								transition={{ duration: 0.6, delay: idx * 0.1 }}
-								whileHover={{ y: -10, scale: 1.05 }}
-								className='group relative bg-white/5 backdrop-blur-xl rounded-2xl p-8 border border-white/10 hover:border-purple-400/50 transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/20'
-							>
-								{/* Glow Effect */}
-								<div className='absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300'></div>
-
-								<div className='relative z-10 text-center'>
-									<div className='text-5xl sm:text-6xl md:text-7xl font-bold bg-gradient-to-r from-purple-400 via-indigo-400 to-blue-400 bg-clip-text text-transparent mb-4'>
-										<AnimatedCounter end={stat.value} suffix={stat.suffix} />
-									</div>
-									<div className='text-lg sm:text-xl text-purple-100 font-medium'>{stat.label}</div>
-								</div>
-
-								{/* Animated Border */}
-								<motion.div
-									className='absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-purple-400 via-indigo-400 to-blue-400'
-									initial={{ scaleX: 0 }}
-									whileInView={{ scaleX: 1 }}
-									viewport={{ once: true }}
-									transition={{ duration: 1, delay: idx * 0.1 + 0.5 }}
-								/>
-							</motion.div>
-						))}
-					</div>
-				</div>
-			</section>
 
 			{/* Final CTA Section */}
 			<section className='section-padding pt-10 xl:pt-14 pb-10 xl:pb-14 bg-gradient-to-b from-white to-neutral-50'>

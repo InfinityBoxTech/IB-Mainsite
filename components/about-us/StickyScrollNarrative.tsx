@@ -22,7 +22,7 @@ const content = [
       <>
         We saw the gap and built the bridge.
         <br /><br />
-        We created a <span className="text-emerald-600 font-semibold">Unified Operations Platform</span>. One partner accountable for the entire lifecycle—from the chemical inputs in your cleaning closet to the plates and glasses in your cafeteria.
+        We created a <span className="text-emerald-600 font-semibold">Unified Operations Platform</span>. One partner accountable for the entire lifecycle—from your kitchen to the plates and glasses in your cafeteria.
       </>
     ),
     year: "The Solution",

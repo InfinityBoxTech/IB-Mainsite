@@ -6,10 +6,10 @@ import { cities, services } from '@/data/dishwashing';
 export default function WhatWeWash() {
 	return (
 		<section id='what-we-wash' className='bg-white py-16 md:py-20'>
-			<div className='container-inner'>
-				<p className='text-sm font-semibold uppercase tracking-wider text-emerald-600 mb-3'>What we wash</p>
+			<div className='container-inner mx-auto px-4 sm:px-6 lg:px-8'>
+				<p className='text-sm font-semibold uppercase tracking-wider text-emerald-600 mb-3'>Commercial dishwashing as a service</p>
 				<h2 className='text-3xl md:text-5xl font-bold tracking-tight text-neutral-900 mb-4'>
-					Commercial dishwashing, offsite and onsite
+					Two ways to outsource dishwashing
 				</h2>
 				<p className='text-lg text-neutral-600 max-w-3xl mb-10'>
 					<Link href='/onsite-dishwashing' className='font-semibold text-emerald-700 hover:underline'>Onsite</Link>, our
@@ -18,6 +18,35 @@ export default function WhatWeWash() {
 					collect used items, wash them at our own facilities and return them clean, in Bengaluru, Hyderabad, Mumbai and
 					Delhi NCR.
 				</p>
+				<div className='grid gap-4 md:grid-cols-3 mb-10'>
+					{[
+						{
+							title: 'Onsite dishwashing',
+							href: '/onsite-dishwashing',
+							text: 'Our team runs dishwashing in your kitchen. Available in all six cities we serve.',
+						},
+						{
+							title: 'Offsite dishwashing',
+							href: '/offsite-dishwashing',
+							text: 'We collect used plates, cutlery and glassware, wash them at our own facilities and return them clean. Available in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
+						},
+						{
+							title: 'Bottle washing and palletization',
+							href: '/bottle-washing-and-palletization',
+							text: 'Commercial bottle washing and palletization for breweries and beverage companies, up to 7 lakh bottles a day.',
+						},
+					].map((m) => (
+						<Link
+							key={m.href}
+							href={m.href}
+							className='rounded-3xl bg-neutral-900 p-6 text-white hover:bg-neutral-800 transition'
+						>
+							<h3 className='text-xl font-bold mb-2'>{m.title}</h3>
+							<p className='text-neutral-300 text-base'>{m.text}</p>
+						</Link>
+					))}
+				</div>
+				<h3 className='text-2xl font-bold text-neutral-900 mb-4'>What we wash</h3>
 				<div className='grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-10'>
 					{services.map((s) => (
 						<Link

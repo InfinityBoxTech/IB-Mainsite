@@ -1,9 +1,7 @@
 import type { Metadata } from 'next';
 import Hero from '@/components/sections/Hero';
-import EcosystemSection from '@/components/sections/ecosystem';
 import MetricsStrip from '@/components/sections/MetricsStrip';
 import CaseStudiesSection from '@/components/sections/CaseStudiesSection';
-import PhilosophySection from '@/components/sections/PhilosophySection';
 import CTASection from '@/components/sections/CTASection';
 import WhatWeWash from '@/components/sections/WhatWeWash';
 
@@ -23,17 +21,17 @@ const metrics = [
 	{
 		value: '30%',
 		label: 'Water Reduction',
-		description: 'Average impact',
+		description: 'Up to 30% water and energy saving',
 	},
 	{
-		value: '25%',
-		label: 'Electricity Reduction',
-		description: 'Energy efficiency',
+		value: '4L+',
+		label: 'Items Washed a Day',
+		description: 'Across six Indian cities',
 	},
 	{
-		value: '40%',
-		label: 'Single Use Waste Reduction',
-		description: 'Sustainability impact',
+		value: '6',
+		label: 'Cities Served',
+		description: 'Onsite in six, offsite in four',
 	},
 ];
 
@@ -49,12 +47,6 @@ export default function Home() {
 
 			<WhatWeWash />
 
-			<PhilosophySection />
-
-			{/* Section Divider */}
-			<div className='h-px bg-gradient-to-r from-transparent via-neutral-200 to-transparent' />
-
-			<EcosystemSection />
 
 
 			{/* Section 4 - Stats Section - Redesigned */}
@@ -63,9 +55,9 @@ export default function Home() {
 			<CaseStudiesSection />
 
 			<CTASection
-				headline='Looking for a reliable operations partner?'
-				description='Get in touch to discuss how InfinityBox can transform your operations infrastructure.'
-				primaryCTA={{ text: 'Talk to InfinityBox', href: '/contact' }}
+				headline='Looking to outsource your dishwashing?'
+				description='Tell us about your site, and we will come back with the right onsite or offsite model for you.'
+				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
 				secondaryCTA={{
 					text: 'Request a Site Assessment',
 					href: '/contact?type=assessment',

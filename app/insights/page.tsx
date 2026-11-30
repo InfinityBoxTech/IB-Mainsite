@@ -27,7 +27,7 @@ const insightSections = [
     icon: Award,
     gradient: "from-emerald-600 to-teal-600",
     bgColor: "from-emerald-950 via-emerald-900 to-teal-950",
-    count: "15+ Success Stories",
+    count: "2 Documented Case Studies",
     highlights: [
       "Multi-Site Deployments",
       "Cost Optimization Results",

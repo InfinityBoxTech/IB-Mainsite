@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve/corporates' },
 	title: 'Corporate Offices & IT Parks',
 	description:
-		'Audit-ready compliance systems, measurable sustainability impact, and cost optimization for corporate facilities and IT parks.',
+		'Outsourced commercial dishwashing for corporate cafeterias and IT parks, onsite or offsite, with up to 30% water and energy saving.',
 };
 
 export default function Corporates() {
@@ -76,12 +76,12 @@ export default function Corporates() {
 						{/* Metric 2 */}
 						<BentoCard
 							variant='stat'
-							title='100%'
-							subtitle='Compliance'
+							title='6'
+							subtitle='Cities'
 							icon={<FileCheck size={24} />}
 							delay={2}
 						>
-							Audit-ready documentation for health, safety, and sustainability audits.
+							Onsite dishwashing in six cities, offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.
 						</BentoCard>
 
 						{/* Solution 1: Hygiene */}
@@ -91,7 +91,7 @@ export default function Corporates() {
 							icon={<ShieldCheck size={24} />}
 							delay={3}
 						>
-							Uniform cleaning protocols and chemical dispensing systems across all floors and buildings, ensuring a consistently safe environment for employees.
+							One dishwashing partner across your campuses and buildings.
 						</BentoCard>
 
 						{/* Solution 2: Connect */}
