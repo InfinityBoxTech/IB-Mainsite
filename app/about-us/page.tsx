@@ -1,152 +1,168 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import OpsJourney from '@/components/sections/OpsJourney';
-import TeamGrid from '@/components/about-us/TeamGrid';
-import { ContactCTA } from '@/components/seo/InfoPage';
+import { generalSans, inter, plexMono } from '@/app/fonts';
+import SiteNav from '@/components/home/SiteNav';
+import SiteFooter from '@/components/home/SiteFooter';
+import Reveal from '@/components/home/Reveal';
+import CoverageGraphic from '@/components/home/CoverageGraphic';
+import { Button, Container, Label, TextLink } from '@/components/home/ui';
+import { team } from '@/data/team';
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/about-us' },
 	title: 'About Us',
 	description:
-		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
+		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 };
 
-const numbers = [
-	{ v: '4 lakh+', l: 'items washed a day' },
-	{ v: '6', l: 'Indian cities served' },
-	{ v: '4', l: 'cities with our own facilities' },
-	{ v: 'Up to 30%', l: 'water and energy saving' },
-];
-
-const mosaic = [
-	{ img: 'cambros-rows', alt: 'Rows of washed Cambros', cls: 'col-span-2 row-span-2' },
-	{ img: 'tray-finish', alt: 'A clean plate being finished by hand', cls: '' },
-	{ img: 'plates-lift', alt: 'Clean plates being stacked', cls: '' },
-	{ img: 'crates-move', alt: 'Crates of clean plates being moved for dispatch', cls: '' },
-	{ img: 'cambro-dispatch', alt: 'Cambros ready for dispatch', cls: '' },
-];
-
+// About, Industrial Editorial. Spec agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
 export default function AboutUs() {
 	return (
-		<main className='bg-neutral-50'>
-			{/* Hero */}
-			<section className='relative isolate min-h-[88vh] flex items-end overflow-hidden bg-neutral-900'>
-				<img src='/images/ops/team-cambros-2.webp' alt='InfinityBox team at work in one of our facilities' className='absolute inset-0 -z-10 h-full w-full object-cover' />
-				<div className='absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/45 to-black/25' />
-				<div className='container-inner mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-40 w-full text-white'>
-					<p className='text-sm font-semibold uppercase tracking-[0.2em] text-emerald-400 mb-5'>About InfinityBox</p>
-					<h1 className='text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight max-w-5xl leading-[1.05]'>
-						We run dishwashing for India&apos;s corporate cafeterias
-					</h1>
-					<p className='mt-6 text-lg md:text-xl text-neutral-200 max-w-3xl leading-relaxed'>
-						Onsite in six Indian cities, and offsite at our own facilities in Bengaluru, Hyderabad, Mumbai and Delhi NCR.
+		<div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+			<SiteNav />
+
+			{/* 01 Hero, typographic */}
+			<section className='border-b ib-rule'>
+				<Container className='pt-16 pb-20 md:pt-28 md:pb-32'>
+					<Label>About InfinityBox</Label>
+					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>We take the dish area off your team&apos;s hands.</h1>
+					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
+						InfinityBox provides commercial dishwashing for India&apos;s corporate cafeterias, campuses, hospitals and caterers.
 					</p>
-				</div>
+				</Container>
 			</section>
 
-			{/* Numbers */}
-			<section className='bg-emerald-700 text-white'>
-				<div className='container-inner mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8'>
-					{numbers.map((n) => (
-						<div key={n.l}>
-							<p className='text-3xl md:text-5xl font-bold tracking-tight'>{n.v}</p>
-							<p className='text-emerald-100 mt-1'>{n.l}</p>
-						</div>
-					))}
-				</div>
-			</section>
-
-			{/* Why we exist */}
-			<section className='container-inner mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 grid gap-12 lg:grid-cols-2 items-center'>
-				<div>
-					<p className='text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700 mb-4'>Why we exist</p>
-					<h2 className='text-3xl md:text-5xl font-bold tracking-tight text-neutral-900 mb-6'>Dishwashing shouldn&apos;t be your problem</h2>
-					<div className='flex flex-col gap-4 text-lg text-neutral-600 leading-relaxed'>
-						<p>
-							Every cafeteria needs a dish area: space, machines, water, power, people and someone supervising it every day. For a facility or admin team, that
-							is one more operation to manage.
+			{/* 02 Why we exist, split editorial */}
+			<section>
+				<Container className='py-24 md:py-32 grid gap-10 lg:grid-cols-12'>
+					<Reveal className='lg:col-span-6'>
+						<Label>Why we exist</Label>
+						<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>Every cafeteria has a dish area. It shouldn&apos;t be your problem.</h2>
+					</Reveal>
+					<Reveal className='lg:col-span-5 lg:col-start-8 lg:pt-14' delay={120}>
+						<p className='text-lg md:text-xl leading-relaxed text-[#10251D]/85'>
+							It takes space, utilities, people and daily oversight. InfinityBox takes that responsibility off your team. Our people run the service in your
+							kitchen, or we collect used plates, cutlery and glassware, wash them at our own facilities and bring them back clean.
 						</p>
-						<p>
-							InfinityBox takes it off your team. Our people run dishwashing in your kitchen, or we collect used plates, cutlery and glassware, wash them at our own
-							facilities and bring them back clean.
+					</Reveal>
+				</Container>
+			</section>
+
+			{/* 03 Where we work */}
+			<section className='border-y ib-rule'>
+				<Container className='py-24 md:py-32 grid gap-12 lg:grid-cols-12 lg:items-center'>
+					<div className='lg:col-span-5'>
+						<Label>Where we work</Label>
+						<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>Six cities. Offsite in four.</h2>
+						<p className='mt-6 text-lg leading-relaxed text-[#10251D]/80'>
+							Onsite dishwashing in Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. Offsite dishwashing in Bengaluru, Hyderabad, Mumbai and Delhi
+							NCR.
+						</p>
+						<p className='mt-6'>
+							<TextLink href='/dishwashing'>Dishwashing by city</TextLink>
 						</p>
 					</div>
-				</div>
-				<div className='aspect-[4/3] overflow-hidden rounded-[2rem] bg-neutral-200'>
-					<img src='/images/ops/qc-table.webp' alt='InfinityBox team checking clean plates' loading='lazy' className='h-full w-full object-cover' />
-				</div>
+					<div className='lg:col-span-6 lg:col-start-7 max-w-[440px] w-full justify-self-center'>
+						<CoverageGraphic />
+					</div>
+				</Container>
 			</section>
 
-			{/* Two models */}
-			<section className='container-inner mx-auto px-4 sm:px-6 lg:px-8 pb-20 grid gap-6 md:grid-cols-2'>
-				{[
-					{
-						href: '/onsite-dishwashing',
-						img: 'qc-team',
-						t: 'Onsite dishwashing',
-						d: 'Our team runs dishwashing inside your kitchen. Available in all six cities we serve.',
-					},
-					{
-						href: '/offsite-dishwashing',
-						img: 'van-loading',
-						t: 'Offsite dishwashing',
-						d: 'We collect used items, wash them at our own facilities and return them clean. In Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
-					},
-				].map((m) => (
-					<Link key={m.href} href={m.href} className='group relative isolate overflow-hidden rounded-[2rem] min-h-[420px] flex items-end p-8 text-white'>
-						<img src={`/images/ops/${m.img}-sm.webp`} alt='' loading='lazy' className='absolute inset-0 -z-10 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105' />
-						<div className='absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/30 to-transparent' />
+			{/* 04 Service models, short */}
+			<section>
+				<Container className='py-24 md:py-32'>
+					<Label>Service models</Label>
+					<div className='mt-10 grid md:grid-cols-2 border-t ib-rule'>
+						{[
+							{ t: 'Onsite', d: 'Our team runs the service inside your kitchen, in all six cities.', href: '/onsite-dishwashing' },
+							{ t: 'Offsite', d: 'We collect, wash at our own facilities and return, in four cities.', href: '/offsite-dishwashing' },
+						].map((m, i) => (
+							<Link key={m.t} href={m.href} className={`group block py-10 ${i ? 'md:border-l md:pl-10 border-t md:border-t-0 ib-rule' : 'md:pr-10'}`}>
+								<h3 className='text-[40px] md:text-[56px] leading-none tracking-[-0.04em] group-hover:underline decoration-2 underline-offset-8'>{m.t}</h3>
+								<p className='mt-4 text-lg text-[#10251D]/80'>{m.d}</p>
+							</Link>
+						))}
+					</div>
+				</Container>
+			</section>
+
+			{/* 05 Our teams and facilities */}
+			<section className='bg-[#10251D] text-white'>
+				<Container className='py-24 md:py-32 grid gap-10 lg:grid-cols-12 lg:items-end'>
+					<figure className='lg:col-span-7'>
+						<div className='aspect-[16/9] overflow-hidden'>
+							<img src='/images/ops/p7-teams-van.webp' alt='InfinityBox team members loading Cambros into a van' loading='lazy' className='h-full w-full object-cover' />
+						</div>
+						<figcaption className='mt-3'>
+							<Label className='text-white/50'>InfinityBox team, loading for dispatch</Label>
+						</figcaption>
+					</figure>
+					<div className='lg:col-span-4 lg:col-start-9 grid gap-10'>
 						<div>
-							<h3 className='text-2xl md:text-3xl font-bold mb-2'>{m.t}</h3>
-							<p className='text-neutral-200 max-w-md'>{m.d}</p>
-							<span className='inline-block mt-4 font-semibold text-emerald-300'>Learn more →</span>
+							<h3 className='text-[28px] md:text-[32px]'>Our own teams</h3>
+							<p className='mt-3 text-white/75 leading-relaxed'>InfinityBox&apos;s own people run the service, onsite and offsite.</p>
 						</div>
-					</Link>
-				))}
-			</section>
-
-			<OpsJourney />
-
-			{/* Mosaic */}
-			<section className='container-inner mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28'>
-				<h2 className='text-3xl md:text-5xl font-bold tracking-tight text-neutral-900 mb-10'>Inside our facilities</h2>
-				<div className='grid grid-cols-2 md:grid-cols-4 auto-rows-[180px] md:auto-rows-[220px] gap-4'>
-					{mosaic.map((m) => (
-						<div key={m.img} className={`overflow-hidden rounded-3xl bg-neutral-200 ${m.cls}`}>
-							<img src={`/images/ops/${m.img}${m.cls ? '' : '-sm'}.webp`} alt={m.alt} loading='lazy' className='h-full w-full object-cover' />
+						<div>
+							<h3 className='text-[28px] md:text-[32px]'>Our own facilities</h3>
+							<p className='mt-3 text-white/75 leading-relaxed'>Offsite dishwashing runs at our own facilities in Bengaluru, Hyderabad, Mumbai and Delhi NCR.</p>
 						</div>
-					))}
-				</div>
-			</section>
-
-			{/* Team */}
-			<section className='bg-white py-20 md:py-28'>
-				<div className='container-inner mx-auto px-4 sm:px-6 lg:px-8'>
-					<div className='flex flex-wrap items-end justify-between gap-4 mb-10'>
-						<h2 className='text-3xl md:text-5xl font-bold tracking-tight text-neutral-900'>Who runs InfinityBox</h2>
-						<Link href='/about-us/leadership' className='font-semibold text-emerald-700 hover:underline'>
-							Meet the team →
-						</Link>
 					</div>
-					<TeamGrid compact />
-				</div>
+				</Container>
 			</section>
 
-			{/* Sustainability */}
-			<section className='container-inner mx-auto px-4 sm:px-6 lg:px-8 py-20 grid gap-10 lg:grid-cols-2 items-center'>
-				<div className='aspect-[4/3] overflow-hidden rounded-[2rem] bg-neutral-200 order-last lg:order-first'>
-					<img src='/images/ops/tray-finish-2.webp' alt='A reusable plate being finished by hand' loading='lazy' className='h-full w-full object-cover' />
-				</div>
-				<div>
-					<p className='text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700 mb-4'>Sustainability reporting</p>
-					<h2 className='text-3xl md:text-4xl font-bold tracking-tight text-neutral-900 mb-5'>Up to 30% water and energy saving</h2>
-					<p className='text-lg text-neutral-600 leading-relaxed'>
-						Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified by EMC.
-					</p>
-				</div>
+			{/* 06 Leadership preview */}
+			<section>
+				<Container className='py-24 md:py-32'>
+					<div className='flex flex-wrap items-end justify-between gap-6 mb-10'>
+						<div>
+							<Label>Leadership</Label>
+							<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>The people accountable to you.</h2>
+						</div>
+						<TextLink href='/about-us/leadership'>Meet the team</TextLink>
+					</div>
+					<ul className='grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-5 gap-y-10'>
+						{team.map((m) => (
+							<li key={m.name}>
+								<div className='aspect-[4/5] overflow-hidden bg-[#AEB9B1]/30'>
+									<img src={m.image} alt={m.name} loading='lazy' className='h-full w-full object-cover' />
+								</div>
+								<p className='mt-4 font-semibold leading-tight' style={{ fontFamily: 'var(--font-gs)' }}>
+									{m.name}
+								</p>
+								<p className='mt-1 text-sm text-[#10251D]/70'>{m.role}</p>
+							</li>
+						))}
+					</ul>
+				</Container>
 			</section>
 
-			<ContactCTA />
-		</main>
+			{/* 07 Sustainability and CTA */}
+			<section className='border-t ib-rule'>
+				<Container className='py-20 grid gap-6 lg:grid-cols-12'>
+					<Label className='lg:col-span-3 pt-2'>Sustainability reporting</Label>
+					<div className='lg:col-span-9 grid gap-6 md:grid-cols-2 md:items-end'>
+						<p className='ib-display text-[36px] md:text-[48px] leading-[1.05] font-semibold tracking-[-0.03em]'>Up to 30% water and energy saving.</p>
+						<p className='text-[#10251D]/80 leading-relaxed'>
+							Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified by
+							EMC.
+						</p>
+					</div>
+				</Container>
+			</section>
+			<section className='bg-[#10251D] text-white'>
+				<Container className='py-24 md:py-32'>
+					<h2 className='max-w-4xl text-[40px] md:text-[72px] leading-[1] tracking-[-0.04em]'>
+						Tell us about your site. <span className='text-[#4FD618]'>We&apos;ll recommend onsite or offsite.</span>
+					</h2>
+					<div className='mt-12'>
+						<Button href='/contact' tone='green'>
+							Discuss your dishwashing requirements
+						</Button>
+					</div>
+				</Container>
+			</section>
+
+			<SiteFooter />
+		</div>
 	);
 }
