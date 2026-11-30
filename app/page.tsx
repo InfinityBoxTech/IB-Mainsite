@@ -145,7 +145,7 @@ export default function Home() {
 											src={`/images/ops/${m.img}.webp`}
 											alt={m.alt}
 											loading='lazy'
-											className='h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]'
+											className='h-full w-full object-cover object-right transition-transform duration-700 group-hover:scale-[1.02]'
 										/>
 									) : (
 										<div className='flex h-full w-full flex-col justify-between gap-10 bg-[#10251D] p-8 md:p-12 text-white'>
