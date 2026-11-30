@@ -39,7 +39,7 @@ const models = [
 		t: 'Offsite',
 		d: 'We collect used items, wash them at our own facilities and return them clean.',
 		a: 'Bengaluru, Hyderabad, Mumbai and Delhi NCR',
-		img: 'p5-offsite',
+		img: '',
 		alt: 'InfinityBox team members moving crates of clean plates',
 		href: '/offsite-dishwashing',
 	},
@@ -61,7 +61,6 @@ const wash = [
 export default function Home() {
 	return (
 		<div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
-			<style>{'#site-header,#site-footer{display:none!important}'}</style>
 			<SiteNav />
 
 			{/* 02 Hero */}
@@ -111,13 +110,28 @@ export default function Home() {
 					{models.map((m, i) => (
 						<Reveal key={m.t}>
 							<Link href={m.href} className='group grid gap-6 md:grid-cols-12 md:gap-10 items-center border-t ib-rule py-10'>
-								<div className={`md:col-span-7 aspect-[16/9] overflow-hidden ${i % 2 ? 'md:order-last' : ''}`}>
-									<img
-										src={`/images/ops/${m.img}.webp`}
-										alt={m.alt}
-										loading='lazy'
-										className='h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]'
-									/>
+								<div className={`md:col-span-7 overflow-hidden ${m.img ? 'aspect-[16/9]' : 'md:aspect-[16/9]'} ${i % 2 ? 'md:order-last' : ''}`}>
+									{m.img ? (
+										<img
+											src={`/images/ops/${m.img}.webp`}
+											alt={m.alt}
+											loading='lazy'
+											className='h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]'
+										/>
+									) : (
+										<div className='flex h-full w-full flex-col justify-between gap-10 bg-[#10251D] p-8 md:p-12 text-white'>
+											<span className='ib-label text-[#4FD618]'>Collected · washed at our own facilities · returned</span>
+											<p className='ib-display text-[40px] md:text-[64px] leading-[0.95] font-semibold tracking-[-0.04em]'>
+												Bengaluru
+												<br />
+												Hyderabad
+												<br />
+												Mumbai
+												<br />
+												Delhi NCR
+											</p>
+										</div>
+									)}
 								</div>
 								<div className='md:col-span-5'>
 									<h3 className='text-[48px] md:text-[72px] leading-none tracking-[-0.04em]'>{m.t}</h3>
@@ -135,7 +149,7 @@ export default function Home() {
 				<Container className='py-24 md:py-32'>
 					<div className='grid gap-6 lg:grid-cols-12 mb-12'>
 						<Label className='lg:col-span-3 pt-3 text-white/60'>What we wash</Label>
-						<h2 className='lg:col-span-9 text-[34px] md:text-[56px] leading-[1.05]'>Everything that comes back from the counter.</h2>
+						<h2 className='lg:col-span-9 text-[34px] md:text-[56px] leading-[1.05]'>The items behind every food service operation.</h2>
 					</div>
 					<ul>
 						{wash.map((w) => (
@@ -145,16 +159,12 @@ export default function Home() {
 									<span className='ib-display col-span-10 md:col-span-4 text-[28px] md:text-[36px] font-semibold tracking-[-0.03em] group-hover:text-[#4FD618]'>
 										{w.t}
 									</span>
-									<span className='col-span-12 md:col-span-4 text-white/70 leading-relaxed'>{w.d}</span>
-									<span className='hidden md:block md:col-span-3'>
-										{w.img ? (
+									<span className={`col-span-12 text-white/70 leading-relaxed ${w.img ? 'md:col-span-4' : 'md:col-span-7'}`}>{w.d}</span>
+									{w.img && (
+										<span className='hidden md:block md:col-span-3'>
 											<img src={`/images/ops/${w.img}-sm.webp`} alt='' loading='lazy' className='aspect-[3/2] w-full object-cover' />
-										) : (
-											<span className='flex aspect-[3/2] w-full items-end border border-white/15 p-4'>
-												<Label className='text-white/40'>{w.t}</Label>
-											</span>
-										)}
-									</span>
+										</span>
+									)}
 								</Link>
 							</li>
 						))}

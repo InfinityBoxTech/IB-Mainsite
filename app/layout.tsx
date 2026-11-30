@@ -3,6 +3,7 @@ import { Public_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import LegacyChrome from "@/components/layout/LegacyChrome";
 
 const publicSans = Public_Sans({
   variable: "--font-public-sans",
@@ -122,9 +123,13 @@ export default function RootLayout({
         className={`${publicSans.variable} antialiased`}
         suppressHydrationWarning
       >
-        <Header />
+        <LegacyChrome>
+          <Header />
+        </LegacyChrome>
         <main>{children}</main>
-        <Footer />
+        <LegacyChrome>
+          <Footer />
+        </LegacyChrome>
       </body>
     </html>
   );
