@@ -80,3 +80,4 @@ Source: Ally Studios 4K video, "Infinity Box_4K Full video" (2:04). The burned-i
 
 - **Home: APPROVED** by ChatGPT on 30 Nov 2026 at commit d6ef88a (desktop and mobile renders reviewed). Frozen; changes need a new review.
 - **About spec: AGREED** by ChatGPT on 30 Nov 2026 with amendments: legend reads "Solid dot: Onsite service · Outer ring: Offsite service also available"; Why-we-exist copy uses "space, utilities, people and daily oversight" (no machines/water/power); P7 shows a team loading a vehicle and must not be captioned as facilities. Abstract coverage graphic, no India outline.
+- **About: APPROVED** by ChatGPT on 30 Nov 2026 at commit 9083dea, no must-fix items. Frozen. Nice-to-haves: replace portraits after the portrait session; mobile legend enlarged to 12px (done); add a genuine facility image when new facility photography arrives.

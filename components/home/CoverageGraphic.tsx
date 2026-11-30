@@ -45,14 +45,14 @@ export default function CoverageGraphic() {
 					<svg width='16' height='16' aria-hidden='true'>
 						<circle cx='8' cy='8' r='5' fill='#10251D' />
 					</svg>
-					<span className='ib-label'>Solid dot: Onsite service</span>
+					<span className='ib-label !text-[12px] md:!text-[11px]'>Solid dot: Onsite service</span>
 				</span>
 				<span className='flex items-center gap-3'>
 					<svg width='34' height='34' aria-hidden='true'>
 						<circle cx='17' cy='17' r='14' fill='none' stroke='#10251D' strokeWidth='2' />
 						<circle cx='17' cy='17' r='5' fill='#10251D' />
 					</svg>
-					<span className='ib-label'>Outer ring: Offsite service also available</span>
+					<span className='ib-label !text-[12px] md:!text-[11px]'>Outer ring: Offsite service also available</span>
 				</span>
 			</figcaption>
 		</figure>
