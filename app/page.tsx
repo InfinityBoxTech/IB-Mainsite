@@ -29,7 +29,7 @@ const scale = [
 const proof = [
 	{ t: 'Every item checked before it leaves', d: 'A dedicated quality check', href: '/hygiene#inspection' },
 	{ t: 'Water and swab tests by independent labs', d: 'Tested regularly', href: '/hygiene#independent-testing' },
-	{ t: 'Plates and containers lab-tested after 200 washes', d: 'Food-contact material test, 2022', href: '/hygiene#material-testing' },
+	{ t: 'PP plates and containers tested after 50 and 200 washes', d: 'NABL-accredited food-contact material test, 2022', href: '/hygiene#material-testing' },
 ];
 
 const models = [
@@ -98,7 +98,7 @@ export default function Home() {
 			<section className='border-t ib-rule' aria-label='Hygiene proof'>
 				<Container className='py-8 md:py-10'>
 					<div className='flex flex-wrap items-baseline justify-between gap-4 mb-6'>
-						<Label>Hygiene, verified</Label>
+						<Label>Hygiene checks</Label>
 						<TextLink href='/hygiene'>How we keep it hygienic</TextLink>
 					</div>
 					<ul className='grid gap-6 md:grid-cols-3 md:gap-10'>

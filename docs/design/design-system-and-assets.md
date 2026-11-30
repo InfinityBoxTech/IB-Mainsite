@@ -92,3 +92,4 @@ Source: Ally Studios 4K video, "Infinity Box_4K Full video" (2:04). The burned-i
 - Never: "certified", "germ-free", "sterile", "100% hygienic", "FSSAI-certified", audit invitations (founder decision), process details. FSSAI wording: we support the client's hygiene requirements; the client remains responsible for its FSSAI compliance.
 - Sustainability results attributed only as documented: Client M 9 lakh litres and 41,000 kg less waste a year; Client C 15 lakh litres a year.
 - /about-us/sustainability moved to /sustainability (301, sitemap and links updated). Sustainability band removed from About.
+- **Hygiene, Sustainability and Home amendments: APPROVED** by ChatGPT on 30 Nov 2026 (commit 07cabe3 plus two copy fixes): ribbon label "Hygiene checks" (not "verified"); third item "PP plates and containers tested after 50 and 200 washes", sub-label "NABL-accredited food-contact material test, 2022".
