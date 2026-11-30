@@ -2,89 +2,46 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
-import { Droplets, Package, ChefHat, Users } from 'lucide-react';
+import { Droplets, Recycle, ChefHat, Users } from 'lucide-react';
 import VisualPanel from './VisualPanel';
 import ServiceCard from './ServiceCard';
 
 const services = [
 	{
 		id: 'hygiene',
-		title: 'Hygiene Solutions',
+		title: 'Dishwashing as a Service',
 		color: '#059669', // Emerald 600
 		icon: Droplets,
 		href: '/what-we-do/hygiene-solutions',
-		problem: 'Inconsistent hygiene standards, compliance gaps, and operational inefficiencies across multi-site operations.',
+		problem: 'Running an in-house dishwashing team takes space, people, machines and constant supervision.',
 		deliver: [
-			'Right chemical, right dose, right process protocols',
-			'Controlled dispensing systems',
-			'Audit-ready compliance documentation',
-			'Training-backed execution',
+			'Onsite dishwashing in six cities',
+			'Offsite dishwashing in Bengaluru, Hyderabad, Mumbai and Delhi NCR',
+			'Plates, cutlery, glassware, crates and Cambros',
+			'One accountable partner',
 		],
 		value: [
 			'Reduced Costs',
-			'100% Compliance',
+			'Up to 30% Water and Energy Saving',
 			'Improved Safety',
 			'Sustainability',
 		],
 	},
 	{
-		id: 'packaging',
-		title: 'Packaging Solutions',
+		id: 'bottles',
+		title: 'Bottle Washing and Palletization',
 		color: '#0d9488', // Teal 600
-		icon: Package,
-		href: '/what-we-do/packaging-solutions',
-		problem: 'Single-use plastic dependency, compliance challenges, and lack of scalable sustainable alternatives.',
+		icon: Recycle,
+		href: '/bottle-washing-and-palletization',
+		problem: 'Breweries and beverage companies need clean returnable bottles at volume.',
 		deliver: [
-			'Compostable and recyclable alternatives',
-			'Institutional-scale deployment',
-			'Compliance-focused solutions',
-			'Durability for operational needs',
+			'Bottles of all sizes, mainly beer bottles',
+			'Up to 7 lakh bottles a day',
+			'Palletized bottles for brewery operations',
 		],
 		value: [
-			'Zero Plastic',
-			'Eco Compliant',
-			'Cost Neutral',
-			'Brand Value',
-		],
-	},
-	{
-		id: 'kitchens',
-		title: 'Commercial Kitchens',
-		color: '#0891b2', // Cyan 600
-		icon: ChefHat,
-		href: '/what-we-do/commercial-kitchen-solutions',
-		problem: 'Inefficient layouts, high utility costs, maintenance challenges, and workflow bottlenecks.',
-		deliver: [
-			'Lifecycle support from setup to maintenance',
-			'Layout and workflow optimization',
-			'Utility efficiency systems',
-			'Preventive maintenance programs',
-		],
-		value: [
-			'High Efficiency',
-			'Lower Utilities',
-			'Less Downtime',
-			'Longer Lifespan',
-		],
-	},
-	{
-		id: 'manpower',
-		title: 'Event & High Volume Operations',
-		color: '#0284c7', // Sky 600
-		icon: Users,
-		href: '/what-we-do/manpower-solutions',
-		problem: 'Corporate events and large gatherings require seamless coordination, high-volume serviceware management, hygiene systems, and post-event processing—all while maintaining sustainability and operational discipline.',
-		deliver: [
-			'End-to-end event operational support',
-			'Serviceware and equipment supply',
-			'Hygiene systems and coordination',
-			'Post-event processing and cleanup',
-		],
-		value: [
-			'Seamless Execution',
-			'Sustainability Focus',
-			'High Volume Ready',
-			'Operational Discipline',
+			'Up to 7 Lakh Bottles a Day',
+			'Bottle Reuse',
 		],
 	},
 ];

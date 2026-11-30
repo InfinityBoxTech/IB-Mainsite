@@ -169,7 +169,7 @@ export default function LongTermVision() {
 
           {/* Description */}
           <p ref={descRef} className="text-lg sm:text-xl md:text-2xl text-neutral-600 text-center leading-relaxed max-w-4xl mx-auto">
-            InfinityBox is building durable infrastructure for enterprise cafeterias across India with a focus on repeatable execution and long-term partnerships.
+            InfinityBox provides commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.
           </p>
 
           {/* Decorative elements */}
@@ -184,7 +184,7 @@ export default function LongTermVision() {
 
           {/* Stats Grid */}
           <div ref={statsRef} className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mt-10 sm:mt-12 md:mt-14 opacity-100">
-            <StatCard value="Pan-India" label="Operational Footprint" />
+            <StatCard value="Six cities" label="Onsite service coverage" />
             <StatCard value="Enterprise" label="Client Focus" />
             <StatCard value="Long-Term" label="Partnership Model" />
           </div>

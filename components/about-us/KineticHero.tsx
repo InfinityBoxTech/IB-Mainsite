@@ -76,7 +76,7 @@ export default function KineticHero() {
             transition={{ duration: 0.8, delay: 1.2 }}
             className="text-base sm:text-lg md:text-xl lg:text-2xl text-neutral-400 font-normal leading-relaxed max-w-4xl mx-auto px-2"
         >
-            A pan-India operations company building long-term cafeteria infrastructure for enterprise clients.
+            InfinityBox provides commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.
         </motion.p>
       </motion.div>
 

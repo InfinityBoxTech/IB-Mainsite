@@ -6,13 +6,13 @@ import { ArrowRight, Mail, MapPin, Linkedin, Twitter, Instagram } from 'lucide-r
 
 const footerLinks = {
 	solutions: [
-		{ name: 'Hygiene Solutions', href: '/what-we-do/hygiene-solutions' },
-		{ name: 'Bottle Washing Solutions', href: '/what-we-do/bottle-washing-solutions' },
-		{
-			name: 'Commercial Kitchen Solutions',
-			href: '/what-we-do/commercial-kitchen-solutions',
-		},
-		{ name: 'Event & High Volume Operations', href: '/what-we-do/manpower-solutions' },
+		{ name: 'Dishwashing as a Service', href: '/what-we-do/hygiene-solutions' },
+		{ name: 'Offsite Dishwashing', href: '/offsite-dishwashing' },
+		{ name: 'Onsite Dishwashing', href: '/onsite-dishwashing' },
+		{ name: 'Plate and Cutlery Washing', href: '/plate-and-cutlery-washing' },
+		{ name: 'Glassware Washing', href: '/glassware-washing' },
+		{ name: 'Crate and Cambro Washing', href: '/crate-washing' },
+		{ name: 'Bottle Washing and Palletization', href: '/bottle-washing-and-palletization' },
 	],
 	industries: [
 		{ name: 'Hospitality', href: '/who-we-serve/hospitality' },
@@ -29,9 +29,11 @@ const footerLinks = {
 		{ name: 'Careers', href: '/about-us/careers' },
 	],
 	resources: [
+		{ name: 'Dishwashing FAQ', href: '/faq' },
+		{ name: 'In-house vs Outsourced Costs', href: '/in-house-vs-outsourced-dishwashing' },
+		{ name: 'Dishwashing by City', href: '/dishwashing' },
 		{ name: 'Blogs', href: '/insights/blogs' },
 		{ name: 'Case Studies', href: '/insights/case-studies' },
-		{ name: 'Industry Updates', href: '/insights/industry-updates' },
 	],
 };
 
@@ -42,7 +44,7 @@ const socialLinks = [
 
 const contactInfo = [
 	{ icon: Mail, text: 'admin@getinfinitybox.com', href: 'mailto:admin@getinfinitybox.com' },
-	{ icon: MapPin, text: 'Pan-India Operations', href: '#' },
+	{ icon: MapPin, text: 'Six Indian cities', href: '#' },
 ];
 
 export default function Footer() {
@@ -84,9 +86,9 @@ export default function Footer() {
 						</Link>
 
 						<p className='text-neutral-400 mb-6 max-w-md leading-relaxed'>
-							Pan-India operator delivering an integrated ecosystem across
-							sustainable hygiene solutions, eco-friendly packaging, commercial
-							kitchens, and workforce enablement.
+							InfinityBox provides dishwashing as a service, offsite and onsite,
+							for corporate cafeterias, campuses, caterers and beverage companies
+							across Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune.
 						</p>
 
 						{/* Contact Info & Social Links - Single Row */}

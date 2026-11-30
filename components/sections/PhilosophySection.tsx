@@ -45,7 +45,7 @@ const principles = [
 	{
 		icon: CheckCircle2,
 		title: 'Compliance',
-		subtitle: 'Audit-ready documentation.',
+		subtitle: 'Clear reporting.',
 		description:
 			'Every step documented, every metric tracked, ensuring transparency and accountability.',
 		color: 'from-purple-500 to-pink-500',

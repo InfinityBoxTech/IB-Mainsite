@@ -1,0 +1,175 @@
+import Link from 'next/link';
+import { ArrowRight, Mail } from 'lucide-react';
+import { CONTACT_EMAIL, SITE_URL, cities, services } from '@/data/dishwashing';
+
+// Plain server-rendered layout for the dishwashing pages: every word is in the HTML,
+// so search engines and AI crawlers read it without running JavaScript.
+
+export function JsonLd({ data }: { data: object }) {
+	return (
+		<script
+			type='application/ld+json'
+			dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+		/>
+	);
+}
+
+export function breadcrumbs(items: { name: string; path: string }[]) {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [{ name: 'Home', path: '' }, ...items].map((item, i) => ({
+			'@type': 'ListItem',
+			position: i + 1,
+			name: item.name,
+			item: `${SITE_URL}${item.path}`,
+		})),
+	};
+}
+
+export const provider = {
+	'@type': 'Organization',
+	'@id': `${SITE_URL}/#organization`,
+	name: 'InfinityBox',
+	url: SITE_URL,
+};
+
+export function PageHero({
+	eyebrow,
+	title,
+	children,
+}: {
+	eyebrow: string;
+	title: string;
+	children?: React.ReactNode;
+}) {
+	return (
+		<section className='relative overflow-hidden bg-gradient-to-br from-neutral-900 via-neutral-800 to-emerald-950 text-white'>
+			<div className='container-inner pt-36 pb-16 md:pt-44 md:pb-20 max-w-5xl'>
+				<p className='text-sm font-semibold uppercase tracking-wider text-emerald-400 mb-4'>{eyebrow}</p>
+				<h1 className='text-4xl md:text-6xl font-bold tracking-tight leading-tight mb-6'>{title}</h1>
+				{children && <div className='text-lg md:text-xl text-neutral-300 leading-relaxed max-w-3xl flex flex-col gap-4'>{children}</div>}
+			</div>
+		</section>
+	);
+}
+
+export function Section({ title, children }: { title?: string; children: React.ReactNode }) {
+	return (
+		<section className='container-inner py-10 md:py-12 max-w-5xl'>
+			{title && <h2 className='text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight mb-6'>{title}</h2>}
+			<div className='text-lg text-neutral-700 leading-relaxed space-y-4'>{children}</div>
+		</section>
+	);
+}
+
+export function CheckList({ items }: { items: string[] }) {
+	return (
+		<ul className='grid gap-3 sm:grid-cols-2'>
+			{items.map((item) => (
+				<li key={item} className='flex gap-3 rounded-2xl bg-white p-5 ring-1 ring-neutral-200'>
+					<span className='mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-500' />
+					<span>{item}</span>
+				</li>
+			))}
+		</ul>
+	);
+}
+
+export function Proof({ text }: { text: string }) {
+	return (
+		<p className='rounded-2xl bg-emerald-50 p-6 text-emerald-900 ring-1 ring-emerald-100'>
+			<strong>Proof: </strong>
+			{text}
+		</p>
+	);
+}
+
+export function ContactCTA({ text = 'Tell us about your site and we will come back with the right model for you.' }: { text?: string }) {
+	return (
+		<section className='container-inner pb-20 pt-6 max-w-5xl'>
+			<div className='rounded-[2rem] bg-neutral-900 p-8 md:p-12 text-white'>
+				<h2 className='text-2xl md:text-3xl font-bold mb-3'>Talk to InfinityBox</h2>
+				<p className='text-neutral-300 mb-8 max-w-2xl'>{text}</p>
+				<div className='flex flex-col sm:flex-row gap-4'>
+					<a
+						href={`mailto:${CONTACT_EMAIL}`}
+						className='inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 px-7 py-3.5 font-semibold'
+					>
+						<Mail className='h-5 w-5' /> Email {CONTACT_EMAIL}
+					</a>
+					<Link
+						href='/contact'
+						className='inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 font-semibold text-neutral-900'
+					>
+						Contact form <ArrowRight className='h-5 w-5' />
+					</Link>
+				</div>
+			</div>
+		</section>
+	);
+}
+
+// Cross-links so every service, city and guide page links to the others.
+export function RelatedLinks() {
+	return (
+		<section className='container-inner py-10 max-w-5xl'>
+			<div className='grid gap-8 md:grid-cols-3 text-base'>
+				<div>
+					<h2 className='font-bold text-neutral-900 mb-3'>What we wash</h2>
+					<ul className='space-y-2'>
+						{services.map((s) => (
+							<li key={s.slug}>
+								<Link className='text-emerald-700 hover:underline' href={`/${s.slug}`}>
+									{s.name}
+								</Link>
+							</li>
+						))}
+					</ul>
+				</div>
+				<div>
+					<h2 className='font-bold text-neutral-900 mb-3'>Dishwashing service by city</h2>
+					<ul className='space-y-2'>
+						{cities.map((c) => (
+							<li key={c.slug}>
+								<Link className='text-emerald-700 hover:underline' href={`/dishwashing/${c.slug}`}>
+									Dishwashing in {c.name}
+								</Link>
+							</li>
+						))}
+					</ul>
+				</div>
+				<div>
+					<h2 className='font-bold text-neutral-900 mb-3'>Service models and guides</h2>
+					<ul className='space-y-2'>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/offsite-dishwashing'>
+								Offsite commercial dishwashing
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/onsite-dishwashing'>
+								Onsite commercial dishwashing
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/faq'>
+								Dishwashing as a service: FAQ
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/in-house-vs-outsourced-dishwashing'>
+								In-house vs outsourced dishwashing costs
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/what-we-do/hygiene-solutions'>
+								Dishwashing as a service: offsite and onsite
+							</Link>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+	);
+}

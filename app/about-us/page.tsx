@@ -5,9 +5,10 @@ import LongTermVision from '@/components/about-us/LongTermVision';
 import HorizontalGallery from '@/components/about-us/HorizontalGallery';
 
 export const metadata: Metadata = {
-	title: 'About Us | InfinityBox',
+	alternates: { canonical: 'https://getinfinitybox.com/about-us' },
+	title: 'About Us',
 	description:
-		'A pan-India operations company building long-term cafeteria infrastructure for enterprise clients. Led by operators, engineers, and sustainability practitioners.',
+		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 };
 
 export default function AboutUs() {

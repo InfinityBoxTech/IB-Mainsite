@@ -9,8 +9,39 @@
 [build.environment]
   SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_API_URL"
 
-# Redirects for Next.js static export (SPA routing)
+# Old pages moved to their dishwashing-as-a-service replacements (permanent).
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  from = "/what-we-do/packaging-solutions"
+  to = "/what-we-do/hygiene-solutions"
+  status = 301
+
+[[redirects]]
+  from = "/what-we-do/bottle-washing-solutions"
+  to = "/bottle-washing-and-palletization"
+  status = 301
+
+[[redirects]]
+  from = "/insights/industry-updates/*"
+  to = "/insights"
+  status = 301
+
+[[redirects]]
+  from = "/insights/industry-updates"
+  to = "/insights"
+  status = 301
+
+# No catch-all rule: the old "/* -> /index.html 200" served the homepage for every unknown URL.
+# Netlify now serves out/404.html with a real 404 status for anything that doesn't exist.
+
+# Retired: these services are not part of InfinityBox's dishwashing offering (410 Gone).
+[[redirects]]
+  from = "/what-we-do/commercial-kitchen-solutions"
+  to = "/404.html"
+  status = 410
+  force = true
+
+[[redirects]]
+  from = "/what-we-do/manpower-solutions"
+  to = "/404.html"
+  status = 410
+  force = true

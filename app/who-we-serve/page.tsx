@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import WhoWeServeSection from '@/components/sections/WhoWeServeSection';
 
 export const metadata: Metadata = {
-	title: 'Who We Serve | InfinityBox',
+	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve' },
+	title: 'Who We Serve',
 	description:
 		'InfinityBox works with organisations that operate large, high-volume cafeterias where hygiene, compliance, and reliability are critical.',
 };

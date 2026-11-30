@@ -227,14 +227,14 @@ export default function CTASection({
 												isDark ? 'text-white' : 'text-neutral-900'
 											}`}
 										>
-											100% Compliance
+											4 lakh+ items a day
 										</div>
 										<div
 											className={`text-xs ${
 												isDark ? 'text-neutral-400' : 'text-neutral-600'
 											}`}
 										>
-											Audit-ready operations
+											Across six Indian cities
 										</div>
 									</div>
 								</div>

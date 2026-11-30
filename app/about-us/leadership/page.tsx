@@ -3,7 +3,8 @@ import LeadershipReveal from '@/components/about-us/LeadershipReveal';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
-	title: 'Leadership | InfinityBox',
+	alternates: { canonical: 'https://getinfinitybox.com/about-us/leadership' },
+	title: 'Leadership',
 	description: 'Visionaries & Executors. The team driving India’s infrastructure.',
 };
 

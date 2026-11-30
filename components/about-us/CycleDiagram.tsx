@@ -7,7 +7,7 @@ import { CircleDashed, Cpu, Maximize2, RefreshCw, ShieldCheck } from "lucide-rea
 const phases = [
   {
     title: "01 / Precision Inputs",
-    description: "We start with the molecule. Right chemical, right dose, right process. Precision ensures effectiveness from day one."
+    description: "We start by understanding your site: what you serve, how much, and when."
   },
   {
     title: "02 / System Optimization",
@@ -15,11 +15,11 @@ const phases = [
   },
   {
     title: "03 / Closed Loop Reuse",
-    description: "Nothing is wasted. Packaging is recovered, resources are circulated, and the lifecycle is extended."
+    description: "Nothing is wasted. Serviceware is recovered, resources are circulated, and the lifecycle is extended."
   },
   {
     title: "04 / Compliance Standard",
-    description: "Safety isn't checked at the end; it's built in. Audit-ready documentation serves as the backbone of trust."
+    description: "Quality isn't checked only at the end; it's built into how we work."
   }
 ];
 

@@ -8,14 +8,14 @@ import { ArrowUpRight } from 'lucide-react';
 const items = [
 	{
 		title: 'Our Philosophy',
-		subtitle: 'Clean That Comes Full Circle',
+		subtitle: 'Our approach to commercial dishwashing',
 		href: '/about-us/philosophy',
 		color: 'bg-emerald-900',
 		text: 'text-emerald-100',
 	},
 	{
 		title: 'Sustainability',
-		subtitle: 'Action-Led Impact',
+		subtitle: 'Sustainability reporting',
 		href: '/about-us/sustainability',
 		color: 'bg-teal-900',
 		text: 'text-teal-100',

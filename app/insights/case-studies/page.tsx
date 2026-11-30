@@ -6,76 +6,40 @@ import Link from "next/link";
 
 const caseStudies = [
   {
-    title: "Multi-Site Hospitality Chain",
-    industry: "Hospitality",
-    solution: "Hygiene Solutions",
+    title: "Client M",
+    industry: "Global Technology / Services, Bengaluru",
+    solution: "Offsite Dishwashing",
     description:
-      "Standardized hygiene protocols across 25 locations, achieving 100% compliance and reducing operational costs by 22%.",
-    challenge: "Inconsistent hygiene standards across 25 properties leading to compliance risks and operational inefficiencies.",
-    approach: "Deployed centralized protocol management with real-time monitoring and staff training programs.",
+      "Moved to centralised offsite dishwashing with InfinityBox, cutting dishwashing operating cost by 30% and saving 900,000 litres of water a year.",
+    challenge: "High operating costs and water use from running dishwashing in-house across the campus.",
+    approach: "InfinityBox took over dishwashing as a service: used items are collected, washed at our own facility and returned clean.",
     results: [
-      { metric: "100%", label: "Compliance Rate", icon: CheckCircle2 },
-      { metric: "22%", label: "Cost Reduction", icon: TrendingUp },
-      { metric: "25", label: "Locations Standardized", icon: Building2 },
+      { metric: "30%", label: "Lower Dishwashing Cost", icon: TrendingUp },
+      { metric: "900K", label: "Litres of Water Saved a Year", icon: Target },
+      { metric: "41,000 kg", label: "Waste Reduced", icon: CheckCircle2 },
     ],
-    impact: "Achieved complete compliance across all properties while significantly reducing costs through systematic standardization.",
-    href: "/insights/case-studies/multi-site-hospitality",
-    gradient: "from-blue-600 to-cyan-600",
-    bgColor: "from-blue-950 via-blue-900 to-cyan-950",
-  },
-  {
-    title: "Corporate IT Park",
-    industry: "Corporate",
-    solution: "Integrated Solutions",
-    description:
-      "Deployed integrated solutions across 2M sq ft, reducing waste by 35% and achieving LEED certification support.",
-    challenge: "Complex 2M sq ft facility requiring comprehensive waste management and sustainability compliance.",
-    approach: "Implemented integrated hygiene, packaging, and waste management systems with circular economy principles.",
-    results: [
-      { metric: "35%", label: "Waste Reduction", icon: TrendingUp },
-      { metric: "LEED", label: "Certification Support", icon: Award },
-      { metric: "2M", label: "Sq Ft Coverage", icon: Building2 },
-    ],
-    impact: "Transformed facility operations to achieve sustainability goals while maintaining operational excellence.",
-    href: "/insights/case-studies/corporate-it-park",
+    impact: "Lower cost and water use, with no dishwashing machines or washing staff for the client to manage.",
+    href: "/insights/case-studies/client-m",
     gradient: "from-emerald-600 to-teal-600",
     bgColor: "from-emerald-950 via-emerald-900 to-teal-950",
   },
   {
-    title: "Healthcare Facility Network",
-    industry: "Healthcare",
-    solution: "Compliance Systems",
+    title: "Client C",
+    industry: "Global Technology & Services, 13 locations",
+    solution: "Offsite Dishwashing, 13 Locations",
     description:
-      "Established audit-ready documentation and protocols across 12 healthcare facilities, achieving zero compliance violations.",
-    challenge: "Critical need for stringent hygiene compliance and audit-ready documentation across medical facilities.",
-    approach: "Developed comprehensive compliance framework with digital tracking and automated reporting systems.",
+      "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 1.5 million litres of water a year.",
+    challenge: "Keeping hygiene and sustainability standards consistent across 13 locations with high water use and waste.",
+    approach: "One dishwashing partner across 13 locations, with service arrangements agreed for each site.",
     results: [
-      { metric: "0", label: "Compliance Violations", icon: CheckCircle2 },
-      { metric: "12", label: "Facilities Covered", icon: Building2 },
-      { metric: "100%", label: "Audit Success Rate", icon: Award },
+      { metric: "15%", label: "Lower Dishwashing Cost", icon: TrendingUp },
+      { metric: "1.5M", label: "Litres of Water Saved a Year", icon: Target },
+      { metric: "13", label: "Locations Standardised", icon: Building2 },
     ],
-    impact: "Created a robust compliance infrastructure ensuring patient safety and regulatory adherence.",
-    href: "/insights/case-studies/healthcare-network",
-    gradient: "from-purple-600 to-pink-600",
-    bgColor: "from-purple-950 via-purple-900 to-pink-950",
-  },
-  {
-    title: "Manufacturing Complex",
-    industry: "Industrial",
-    solution: "Workforce & Kitchen Solutions",
-    description:
-      "Optimized workforce management and kitchen operations for 5,000+ employees, improving efficiency by 40%.",
-    challenge: "Managing large-scale workforce operations and cafeteria services for industrial facility.",
-    approach: "Integrated manpower solutions with commercial kitchen optimization and real-time monitoring.",
-    results: [
-      { metric: "40%", label: "Efficiency Improvement", icon: Zap },
-      { metric: "5,000+", label: "Employees Served", icon: Target },
-      { metric: "98%", label: "Service Uptime", icon: TrendingUp },
-    ],
-    impact: "Streamlined operations delivering consistent service quality while maximizing workforce productivity.",
-    href: "/insights/case-studies/manufacturing-complex",
-    gradient: "from-orange-600 to-red-600",
-    bgColor: "from-orange-950 via-orange-900 to-red-950",
+    impact: "One dishwashing partner across 13 locations, with lower cost and water use.",
+    href: "/insights/case-studies/client-c",
+    gradient: "from-blue-600 to-indigo-600",
+    bgColor: "from-blue-950 via-indigo-900 to-blue-950",
   },
 ];
 
@@ -109,7 +73,7 @@ export default function CaseStudies() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 text-emerald-300 uppercase tracking-widest text-xs md:text-sm mb-6 md:mb-8"
             >
               <Award className="w-4 h-4" />
-              Success Stories
+              Case Studies
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 md:mb-8 leading-tight tracking-tight">
@@ -134,7 +98,7 @@ export default function CaseStudies() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
               >
-                {/* <Link href={study.href}> */}
+                <Link href={study.href}>
                   <div className="group relative block">
                     {/* Main Card */}
                     <div className={`relative rounded-3xl overflow-hidden bg-gradient-to-br ${study.bgColor} shadow-2xl hover:shadow-3xl transition-all duration-500`}>
@@ -245,63 +209,7 @@ export default function CaseStudies() {
                       <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-br ${study.gradient} opacity-20 blur-3xl rounded-full transform translate-x-32 -translate-y-32 group-hover:scale-150 transition-transform duration-700`} />
                     </div>
                   </div>
-                {/* </Link> */}
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="section-padding pt-10 xl:pt-14 pb-10 xl:pb-14 bg-neutral-900 relative overflow-hidden">
-        {/* Grid Pattern */}
-        <div className="absolute inset-0 opacity-5">
-          <div
-            className="absolute inset-0"
-            style={{
-              backgroundImage: `linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)`,
-              backgroundSize: '50px 50px',
-            }}
-          />
-        </div>
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="text-center mb-16"
-          >
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-              Proven Track Record of <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Excellence</span>
-            </h2>
-            <p className="text-lg text-neutral-300 max-w-2xl mx-auto">
-              Our solutions deliver measurable impact across diverse industries and use cases.
-            </p>
-          </motion.div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-            {[
-              { value: "50+", label: "Success Stories" },
-              { value: "15+", label: "Industries Served" },
-              { value: "98%", label: "Client Satisfaction" },
-              { value: "10M+", label: "Sq Ft Managed" },
-            ].map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="text-center p-6 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl hover:bg-white/10 transition-colors duration-300"
-              >
-                <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400 mb-2">
-                  {stat.value}
-                </div>
-                <div className="text-sm md:text-base text-neutral-300">
-                  {stat.label}
-                </div>
+                </Link>
               </motion.div>
             ))}
           </div>

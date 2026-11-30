@@ -1,37 +1,36 @@
 import type { Metadata } from 'next';
 import Hero from '@/components/sections/Hero';
-import EcosystemSection from '@/components/sections/ecosystem';
 import MetricsStrip from '@/components/sections/MetricsStrip';
 import CaseStudiesSection from '@/components/sections/CaseStudiesSection';
-import PhilosophySection from '@/components/sections/PhilosophySection';
 import CTASection from '@/components/sections/CTASection';
+import WhatWeWash from '@/components/sections/WhatWeWash';
 
 export const metadata: Metadata = {
-	title: 'Home',
+	title: { absolute: 'Commercial Dishwashing as a Service in India | InfinityBox' },
 	description:
-		'InfinityBox delivers an integrated ecosystem across sustainable hygiene solutions, eco-friendly packaging, commercial kitchens, and workforce enablement across India.',
+		'InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.',
+	alternates: { canonical: 'https://getinfinitybox.com' },
 	openGraph: {
-		title: 'InfinityBox | Hygiene Made Sustainable',
+		title: 'Dishwashing as a Service in India',
 		description:
-			'Integrated ecosystem for sustainable hygiene, packaging, kitchens, and workforce solutions.',
+			'InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.',
 	},
 };
 
 const metrics = [
 	{
-		value: '30%',
-		label: 'Water Reduction',
-		description: 'Average impact',
+		value: 'Up to 30%',
+		label: 'Water and Energy Saving',
 	},
 	{
-		value: '25%',
-		label: 'Electricity Reduction',
-		description: 'Energy efficiency',
+		value: '4L+',
+		label: 'Items Washed a Day',
+		description: 'Across six Indian cities',
 	},
 	{
-		value: '40%',
-		label: 'Single Use Waste Reduction',
-		description: 'Sustainability impact',
+		value: '6',
+		label: 'Cities Served',
+		description: 'Onsite in six, offsite in four',
 	},
 ];
 
@@ -39,18 +38,14 @@ export default function Home() {
 	return (
 		<>
 			<Hero
-				headline='Hygiene Made Sustainable. Operations Made Simple.'
-				subhead='One accountable partner across hygiene, kitchen service ware and equipment, and manpower—built for scale, compliance, and measurable sustainability impact.'
-				primaryCTA={{ text: 'Talk to a Hygiene Operations Expert', href: '/contact' }}
-				secondaryCTA={{ text: 'See How Enterprises Manage Hygiene at Scale', href: '/insights/case-studies' }}
+				headline='Commercial dishwashing as a service, offsite and onsite'
+				subhead='InfinityBox provides outsourced commercial dishwashing for corporate cafeterias, tech parks, hospitals, colleges and catering companies. We run dishwashing at your site, or collect used plates, cutlery and glassware, wash them at our own facilities and return them clean. 4 lakh+ items a day across six cities.'
+				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
+				secondaryCTA={{ text: 'See what we wash', href: '#what-we-wash' }}
 			/>
 
-			<PhilosophySection />
+			<WhatWeWash />
 
-			{/* Section Divider */}
-			<div className='h-px bg-gradient-to-r from-transparent via-neutral-200 to-transparent' />
-
-			<EcosystemSection />
 
 
 			{/* Section 4 - Stats Section - Redesigned */}
@@ -59,9 +54,9 @@ export default function Home() {
 			<CaseStudiesSection />
 
 			<CTASection
-				headline='Looking for a reliable operations partner?'
-				description='Get in touch to discuss how InfinityBox can transform your operations infrastructure.'
-				primaryCTA={{ text: 'Talk to InfinityBox', href: '/contact' }}
+				headline='Looking to outsource your dishwashing?'
+				description='Tell us about your site, and we will come back with the right onsite or offsite model for you.'
+				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
 				secondaryCTA={{
 					text: 'Request a Site Assessment',
 					href: '/contact?type=assessment',

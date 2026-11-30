@@ -17,7 +17,10 @@ interface MetricsStripProps {
 
 const iconMap: Record<string, any> = {
 	'Water Reduction': Leaf,
+	'Water and Energy Saving': Leaf,
 	'Electricity Reduction': TrendingUp,
+	'Items Washed a Day': TrendingUp,
+	'Cities Served': TrendingUp,
 	'Single Use Waste Reduction': Leaf,
 };
 
@@ -63,7 +66,7 @@ export default function MetricsStrip({ metrics }: MetricsStripProps) {
 						</span>
 					</h2>
 					<p className='text-lg sm:text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed'>
-						Measurable sustainability outcomes from our operations
+						Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified by EMC.
 					</p>
 				</motion.div>
 

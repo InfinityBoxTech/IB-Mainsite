@@ -1,3 +1,6 @@
+export const metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/terms-of-service' }, title: 'Terms of Service' };
+
 export default function TermsOfService() {
   return (
     <main className="bg-white pt-20 pb-20">

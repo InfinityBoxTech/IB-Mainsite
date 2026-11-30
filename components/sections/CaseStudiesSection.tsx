@@ -25,24 +25,14 @@ const caseStudies = [
 		industry: 'Global Technology / Services',
 		location: 'Bangalore',
 		serviceModel: 'Offsite Centralized',
-		challenge: 'High operational costs and rising Scope 2 & 3 emissions from inefficient decentralized dishwashing operations',
-		result: 'Cost-efficient, centralized operations delivering measurable Scope 2 & 3 reduction',
+		challenge: 'High dishwashing costs and water use from running dishwashing in-house',
+		result: 'Lower dishwashing cost, less water used and less waste',
 		primaryMetrics: [
 			{
 				label: 'OPEX Reduction',
 				value: '30%',
-				subValue: 'INR 80 Lakhs annually',
+				subValue: 'of annual dishwashing operating cost',
 				icon: DollarSign,
-				color: 'from-emerald-500 to-teal-500',
-				bgColor: 'bg-emerald-50',
-				textColor: 'text-emerald-700',
-				borderColor: 'border-emerald-200',
-			},
-			{
-				label: 'CO₂ Reduced',
-				value: '200K+',
-				subValue: 'kg annually (Scope 2 & 3)',
-				icon: Leaf,
 				color: 'from-emerald-500 to-teal-500',
 				bgColor: 'bg-emerald-50',
 				textColor: 'text-emerald-700',
@@ -68,7 +58,7 @@ const caseStudies = [
 			},
 		],
 		description:
-			'Centralized offsite dishwashing operations delivering 30% OPEX reduction and significant Scope 2 & 3 emissions reduction.',
+			'Offsite dishwashing for a Bengaluru campus: 30% lower dishwashing cost and 900,000 litres of water saved a year.',
 		href: '/insights/case-studies/client-m',
 		gradient: 'from-emerald-500 via-teal-500 to-cyan-500',
 		accentColor: 'emerald',
@@ -77,26 +67,16 @@ const caseStudies = [
 	{
 		title: 'Client C',
 		industry: 'Global Technology & Services',
-		location: 'Pan India',
+		location: '13 locations',
 		serviceModel: '13 Locations',
-		challenge: 'Maintaining hygiene and sustainability standards across 13 pan-India locations with high waste and water consumption',
-		result: 'Scalable, compliant pan-India operations delivering measurable Scope 2 & 3 reduction',
+		challenge: 'Running dishwashing consistently across 13 locations in India, with high water use',
+		result: 'One dishwashing partner across 13 locations, with lower cost and water use',
 		primaryMetrics: [
 			{
 				label: 'Cost Savings',
 				value: '15%',
-				subValue: 'INR 30 Lakhs annually',
+				subValue: 'of annual dishwashing cost',
 				icon: DollarSign,
-				color: 'from-emerald-500 to-teal-500',
-				bgColor: 'bg-emerald-50',
-				textColor: 'text-emerald-700',
-				borderColor: 'border-emerald-200',
-			},
-			{
-				label: 'CO₂ Reduced',
-				value: '140K',
-				subValue: 'kg annually (Scope 2 & 3)',
-				icon: Leaf,
 				color: 'from-emerald-500 to-teal-500',
 				bgColor: 'bg-emerald-50',
 				textColor: 'text-emerald-700',
@@ -113,24 +93,15 @@ const caseStudies = [
 				borderColor: 'border-blue-200',
 			},
 		],
-		secondaryMetrics: [
-			{
-				label: 'Waste Diverted',
-				value: '100K+',
-				unit: 'kg',
-				icon: Recycle,
-			},
-		],
+		secondaryMetrics: [],
 		operationalScale: {
 			locations: '13',
 			employees: '25,000+',
 			platesPerDay: '14,000',
 			glassesPerDay: '50,000',
-			pickupFrequency: 'Twice-daily',
 		},
-		infinityBoxInvestment: 'INR 25 Lakhs',
 		description:
-			'Standardized pan-India offsite dishwashing operations across 13 locations, reducing costs and environmental impact at scale.',
+			'Offsite dishwashing across 13 locations, reducing costs and water use.',
 		href: '/insights/case-studies/client-c',
 		gradient: 'from-blue-500 via-indigo-500 to-purple-500',
 		accentColor: 'blue',
@@ -196,7 +167,7 @@ export default function CaseStudiesSection() {
 						</span>
 					</h2>
 					<p className='text-lg sm:text-xl md:text-2xl text-neutral-600 max-w-3xl mx-auto leading-relaxed'>
-						Real outcomes from real deployments across India
+						Documented outcomes from two enterprise dishwashing deployments
 					</p>
 				</motion.div>
 
@@ -336,7 +307,7 @@ function CaseStudyCard({ study, index }: { study: typeof caseStudies[0]; index: 
 									<div className='h-6 w-px bg-neutral-200' />
 									<div className='flex items-center gap-2 text-sm'>
 										<MapPin className='w-4 h-4 text-neutral-400' />
-										{study.location === 'Pan India' ? (
+										{study.location === '13 locations' ? (
 											<span className='font-bold text-white bg-gradient-to-r from-blue-600 to-indigo-600 px-3 py-1.5 rounded-lg shadow-md border border-blue-500/30'>
 												{study.location}
 											</span>
@@ -498,22 +469,6 @@ function CaseStudyCard({ study, index }: { study: typeof caseStudies[0]; index: 
 											</motion.div>
 										))}
 									</div>
-									{study.infinityBoxInvestment && (
-										<motion.div
-											initial={{ opacity: 0, y: 10 }}
-											whileInView={{ opacity: 1, y: 0 }}
-											viewport={{ once: true }}
-											transition={{ delay: index * 0.2 + 0.7 }}
-											className='mt-4 p-4 rounded-xl bg-gradient-to-br from-neutral-50 to-neutral-100 border border-neutral-200'
-										>
-											<div className='text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-1'>
-												Implementation Investment (by InfinityBox)
-											</div>
-											<div className='text-xl font-bold text-neutral-900'>
-												{study.infinityBoxInvestment}
-											</div>
-										</motion.div>
-									)}
 								</div>
 							)}
 						</div>

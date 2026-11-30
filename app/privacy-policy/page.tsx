@@ -1,3 +1,6 @@
+export const metadata = {
+	alternates: { canonical: 'https://getinfinitybox.com/privacy-policy' }, title: 'Privacy Policy' };
+
 export default function PrivacyPolicy() {
   return (
     <main className="bg-white pt-20 pb-20">

@@ -7,69 +7,25 @@ import Link from "next/link";
 
 const blogPosts = [
   {
-    title: "How to Standardize Hygiene Across Multi-Site Operations",
+    title: "In-house vs Outsourced Dishwashing: What It Really Costs",
     excerpt:
-      "Practical strategies for maintaining consistent hygiene standards across multiple locations, with system-led approaches and compliance frameworks.",
-    href: "/insights/blogs/standardize-hygiene-multi-site",
-    date: "2024-01-15",
-    category: "Hygiene",
-    readTime: "8 min read",
-    gradient: "from-blue-500 to-cyan-500",
+      "A dishwashing machine is only one part of the cost of washing in-house. Machines, staff, water, power, detergents, space and compliance, and how dishwashing as a service compares.",
+    href: "/in-house-vs-outsourced-dishwashing",
+    date: "2026-11-28",
+    category: "Cost Guide",
+    readTime: "4 min read",
+    gradient: "from-emerald-500 to-teal-500",
     featured: true,
   },
   {
-    title: "Packaging Compliance in India: Practical Pathways",
+    title: "Dishwashing as a Service: Your Questions Answered",
     excerpt:
-      "Navigating India's evolving packaging regulations with actionable steps for compliance and sustainable alternatives.",
-    href: "/insights/blogs/packaging-compliance-india",
-    date: "2024-01-10",
-    category: "Packaging",
-    readTime: "6 min read",
-    gradient: "from-purple-500 to-pink-500",
-    featured: false,
-  },
-  {
-    title: "Commercial Kitchen Optimization: Reducing Downtime",
-    excerpt:
-      "Strategies for minimizing kitchen downtime through preventive maintenance, workflow optimization, and efficient operations.",
-    href: "/insights/blogs/kitchen-optimization-downtime",
-    date: "2024-01-05",
-    category: "Kitchen Solutions",
-    readTime: "7 min read",
-    gradient: "from-orange-500 to-red-500",
-    featured: false,
-  },
-  {
-    title: "Manpower Reliability: SOPs, Training and Audit Readiness",
-    excerpt:
-      "Building reliable workforce operations through standardized procedures, comprehensive training, and audit-ready documentation.",
-    href: "/insights/blogs/manpower-reliability-sops",
-    date: "2023-12-28",
-    category: "Manpower",
-    readTime: "9 min read",
-    gradient: "from-emerald-500 to-teal-500",
-    featured: false,
-  },
-  {
-    title: "Hygiene and Sustainability: Moving from Claims to Systems",
-    excerpt:
-      "How to build genuine sustainability into hygiene operations, with measurable outcomes and circular thinking.",
-    href: "/insights/blogs/hygiene-sustainability-systems",
-    date: "2023-12-20",
-    category: "Sustainability",
-    readTime: "10 min read",
-    gradient: "from-teal-500 to-emerald-500",
-    featured: false,
-  },
-  {
-    title: "The Future of Integrated Operations Management",
-    excerpt:
-      "Exploring emerging trends in operations infrastructure and how technology is reshaping facility management.",
-    href: "/insights/blogs/future-integrated-operations",
-    date: "2023-12-15",
-    category: "Innovation",
-    readTime: "12 min read",
-    gradient: "from-indigo-500 to-purple-500",
+      "What dishwashing as a service is, how it differs from washing in-house, which items we wash, how collection works and how clients use our sustainability report.",
+    href: "/faq",
+    date: "2026-11-28",
+    category: "FAQ",
+    readTime: "5 min read",
+    gradient: "from-blue-500 to-cyan-500",
     featured: false,
   },
 ];
@@ -137,7 +93,7 @@ export default function Blogs() {
               Knowledge That <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Drives Action</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-300 max-w-2xl mx-auto leading-relaxed">
-              Deep dives into operations infrastructure, sustainability practices, and industry trends shaping India's facility management landscape.
+              Practical guides to commercial dishwashing, onsite and offsite service models, cost considerations and sustainability reporting.
             </p>
           </motion.div>
         </div>

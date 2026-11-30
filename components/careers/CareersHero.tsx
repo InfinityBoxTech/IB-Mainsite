@@ -84,9 +84,8 @@ export default function CareersHero() {
 						className='flex flex-wrap justify-center gap-8 sm:gap-12 md:gap-16'
 					>
 						{[
-							{ value: '50+', label: 'Team Members' },
-							{ value: '5', label: 'Cities' },
-							{ value: '100%', label: 'Growth YoY' },
+							{ value: '6', label: 'Cities' },
+							{ value: '4L+', label: 'Items Washed a Day' },
 						].map((stat, index) => (
 							<div key={index} className='text-center'>
 								<div className='text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1'>

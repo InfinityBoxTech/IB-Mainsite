@@ -92,7 +92,7 @@ export default function ImpactViz() {
                         </div>
                         <h3 className="text-3xl font-bold text-white">Live Metrics</h3>
                      </div>
-                     <p className="text-neutral-500">Real-time tracking of operational efficiency.</p>
+                     <p className="text-neutral-500">Tracking of operational efficiency.</p>
                   </div>
                </motion.div>
             </div>

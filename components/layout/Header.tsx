@@ -13,16 +13,16 @@ const navigation = [
 		name: 'What We Do',
 		href: '/what-we-do',
 		children: [
-			{ name: 'Hygiene Solutions', href: '/what-we-do/hygiene-solutions' },
+			{ name: 'Dishwashing as a Service', href: '/what-we-do/hygiene-solutions' },
+			{ name: 'Offsite Dishwashing', href: '/offsite-dishwashing' },
+			{ name: 'Onsite Dishwashing', href: '/onsite-dishwashing' },
+			{ name: 'Plate and Cutlery Washing', href: '/plate-and-cutlery-washing' },
+			{ name: 'Glassware Washing', href: '/glassware-washing' },
+			{ name: 'Crate and Cambro Washing', href: '/crate-washing' },
 			{
-				name: 'Bottle Washing Solutions',
-				href: '/what-we-do/bottle-washing-solutions',
+				name: 'Bottle Washing and Palletization',
+				href: '/bottle-washing-and-palletization',
 			},
-			{
-				name: 'Commercial Kitchen Solutions',
-				href: '/what-we-do/commercial-kitchen-solutions',
-			},
-			{ name: 'Event & High Volume Operations', href: '/what-we-do/manpower-solutions' },
 		],
 	},
 	{
@@ -56,7 +56,8 @@ const navigation = [
 		children: [
 			// { name: 'Blogs', href: '/insights/blogs' },
 			{ name: 'Case Studies', href: '/insights/case-studies' },
-			{ name: 'Industry Updates', href: '/insights/industry-updates' },
+			{ name: 'Dishwashing FAQ', href: '/faq' },
+			{ name: 'In-house vs Outsourced Costs', href: '/in-house-vs-outsourced-dishwashing' },
 		],
 	},
 	{ name: 'Contact', href: '/contact' },
