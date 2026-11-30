@@ -3,6 +3,8 @@ import Hero from '@/components/sections/Hero';
 import MetricsStrip from '@/components/sections/MetricsStrip';
 import CaseStudiesSection from '@/components/sections/CaseStudiesSection';
 import CTASection from '@/components/sections/CTASection';
+import OpsJourney from '@/components/sections/OpsJourney';
+import PhotoBand from '@/components/sections/PhotoBand';
 import WhatWeWash from '@/components/sections/WhatWeWash';
 
 export const metadata: Metadata = {
@@ -46,10 +48,19 @@ export default function Home() {
 
 			<WhatWeWash />
 
+			<OpsJourney />
+
 
 
 			{/* Section 4 - Stats Section - Redesigned */}
 			<MetricsStrip metrics={metrics} />
+
+			<PhotoBand
+				img='qc-table'
+				alt='InfinityBox team checking and stacking clean plates'
+				title='Our own teams. Our own facilities.'
+				text='Onsite in six Indian cities, and offsite at our own facilities in Bengaluru, Hyderabad, Mumbai and Delhi NCR.'
+			/>
 
 			<CaseStudiesSection />
 

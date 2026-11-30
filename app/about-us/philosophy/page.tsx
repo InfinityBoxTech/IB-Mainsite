@@ -12,7 +12,7 @@ export default function Philosophy() {
 	return (
 		<div className='bg-neutral-50'>
 			<JsonLd data={breadcrumbs([{ name: 'Our approach', path: '/about-us/philosophy' }])} />
-			<PageHero eyebrow='Our approach' title='Our approach to commercial dishwashing'>
+			<PageHero eyebrow='Our approach' title='Our approach to commercial dishwashing' image='qc-team'>
 				<p>
 					InfinityBox provides commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals,
 					colleges and catering companies. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and

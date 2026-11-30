@@ -38,14 +38,22 @@ export function PageHero({
 	eyebrow,
 	title,
 	children,
+	image,
 }: {
 	eyebrow: string;
 	title: string;
 	children?: React.ReactNode;
+	image?: string; // file name in /images/ops, e.g. 'van-loading'
 }) {
 	return (
-		<section className='relative overflow-hidden bg-gradient-to-br from-neutral-900 via-neutral-800 to-emerald-950 text-white'>
-			<div className='container-inner pt-36 pb-16 md:pt-44 md:pb-20 max-w-5xl'>
+		<section className='relative isolate overflow-hidden bg-gradient-to-br from-neutral-900 via-neutral-800 to-emerald-950 text-white'>
+			{image && (
+				<>
+					<img src={`/images/ops/${image}.webp`} alt='' className='absolute inset-0 -z-10 h-full w-full object-cover' />
+					<div className='absolute inset-0 -z-10 bg-gradient-to-r from-black/90 via-black/65 to-black/30' />
+				</>
+			)}
+			<div className={`container-inner pt-36 pb-16 md:pt-44 max-w-5xl ${image ? 'md:pb-28' : 'md:pb-20'}`}>
 				<p className='text-sm font-semibold uppercase tracking-wider text-emerald-400 mb-4'>{eyebrow}</p>
 				<h1 className='text-4xl md:text-6xl font-bold tracking-tight leading-tight mb-6'>{title}</h1>
 				{children && <div className='text-lg md:text-xl text-neutral-300 leading-relaxed max-w-3xl flex flex-col gap-4'>{children}</div>}

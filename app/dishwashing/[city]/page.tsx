@@ -4,6 +4,16 @@ import { notFound } from 'next/navigation';
 import { OFFSITE_CITIES, SITE_URL, cities, listJoin } from '@/data/dishwashing';
 import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, breadcrumbs, provider } from '@/components/seo/InfoPage';
 
+
+const CITY_IMAGES: Record<string, string> = {
+	bangalore: 'van-loading',
+	hyderabad: 'truck-dispatch',
+	mumbai: 'cambro-dispatch',
+	ncr: 'crates-move',
+	chennai: 'tray-finish',
+	pune: 'clean-plates-stack-2',
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -66,6 +76,7 @@ export default async function CityPage({ params }: Props) {
 				])}
 			/>
 			<PageHero
+				image={CITY_IMAGES[c.slug]}
 				eyebrow={`Dishwashing as a service in ${c.name}`}
 				title={`Commercial dishwashing services in ${searchWord}`}
 			>

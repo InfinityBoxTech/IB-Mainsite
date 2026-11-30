@@ -11,6 +11,15 @@ export type Sector = {
 	washes: { name: string; href: string }[];
 };
 
+
+const SECTOR_IMAGES: Record<string, string> = {
+	corporates: 'clean-plates-stack-2',
+	education: 'qc-table',
+	healthcare: 'tray-finish-2',
+	hospitality: 'cambro-dispatch',
+	industrial: 'crates-move',
+};
+
 // Sector landing page: who we wash for, what we wash, where. Dishwashing only.
 export default function SectorPage({ sector }: { sector: Sector }) {
 	const path = `/who-we-serve/${sector.slug}`;
@@ -29,7 +38,7 @@ export default function SectorPage({ sector }: { sector: Sector }) {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: 'Who we serve', path: '/who-we-serve' }, { name: sector.name, path }])} />
-			<PageHero eyebrow='Who we serve' title={sector.title}>
+			<PageHero eyebrow='Who we serve' title={sector.title} image={SECTOR_IMAGES[sector.slug]}>
 				<p>{sector.intro}</p>
 				<p>
 					Onsite dishwashing in Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. Offsite dishwashing in

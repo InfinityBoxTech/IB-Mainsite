@@ -12,7 +12,7 @@ export default function Sustainability() {
 	return (
 		<div className='bg-neutral-50'>
 			<JsonLd data={breadcrumbs([{ name: 'Sustainability reporting', path: '/about-us/sustainability' }])} />
-			<PageHero eyebrow='About us' title='Sustainability reporting'>
+			<PageHero eyebrow='About us' title='Sustainability reporting' image='tray-finish'>
 				<p>
 					Clients can use our sustainability report for their ESG reporting. The numbers come from our internal
 					calculations, using methods certified by EMC.

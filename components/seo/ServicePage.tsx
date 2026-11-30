@@ -12,6 +12,13 @@ export function serviceMetadata(slug: string): Metadata {
 	};
 }
 
+
+// Photos from our own facility footage; services without matching footage keep the plain hero.
+const SERVICE_IMAGES: Record<string, string | undefined> = {
+	'plate-and-cutlery-washing': 'clean-plates-stack',
+	'crate-washing': 'cambros-rows',
+};
+
 export default function ServicePage({ slug }: { slug: string }) {
 	const s = services.find((x) => x.slug === slug)!;
 	return (
@@ -29,7 +36,7 @@ export default function ServicePage({ slug }: { slug: string }) {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: s.name, path: `/${s.slug}` }])} />
-			<PageHero eyebrow='Dishwashing as a service' title={s.h1}>
+			<PageHero eyebrow='Dishwashing as a service' title={s.h1} image={SERVICE_IMAGES[s.slug]}>
 				{s.intro.map((p) => (
 					<p key={p}>{p}</p>
 				))}

@@ -34,31 +34,22 @@ export default function Hero({
 			ref={containerRef}
 			className='relative min-h-screen flex items-center justify-center overflow-hidden bg-neutral-900 section-padding pt-10 xl:pt-14 pb-24 sm:pb-28 md:pb-32 xl:pb-36'
 		>
-			{/* Background Video/Image Placeholder with Overlay */}
+			{/* Background: our own facility footage, silent loop */}
 			<div className='absolute inset-0 z-0'>
-				{/* PLACEHOLDER: Replace with <video autoPlay muted loop playsInline> or <Image> */}
-				<div className='absolute inset-0 bg-gradient-to-br from-neutral-900 via-neutral-800 to-emerald-950' />
-
-				{/* Animated Mesh Gradient Overlay */}
-				<div className='absolute inset-0 opacity-30'>
-					<div className='absolute top-0 -left-4 w-72 h-72 bg-emerald-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob' />
-					<div className='absolute top-0 -right-4 w-72 h-72 bg-teal-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000' />
-					<div className='absolute -bottom-8 left-20 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-4000' />
-				</div>
-
-				{/* Dark Overlay for Text Contrast */}
-				<div className='absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70' />
-
-				{/* Grid Pattern */}
-				<div className='absolute inset-0 opacity-10'>
-					<div
-						className='absolute inset-0'
-						style={{
-							backgroundImage: `linear-gradient(#059669 1px, transparent 1px), linear-gradient(90deg, #059669 1px, transparent 1px)`,
-							backgroundSize: '100px 100px',
-						}}
-					/>
-				</div>
+				<video
+					className='absolute inset-0 h-full w-full object-cover'
+					autoPlay
+					muted
+					loop
+					playsInline
+					preload='metadata'
+					poster='/images/ops/clean-plates-stack.webp'
+					aria-hidden='true'
+				>
+					<source src='/images/ops/hero-loop.mp4' type='video/mp4' />
+				</video>
+				<div className='absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-black/30' />
+				<div className='absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/40' />
 			</div>
 
 			{/* Main Content Container */}

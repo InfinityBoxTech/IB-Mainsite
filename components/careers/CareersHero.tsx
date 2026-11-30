@@ -7,7 +7,8 @@ export default function CareersHero() {
 		<section className='relative min-h-[70vh] sm:min-h-[80vh] bg-neutral-950 overflow-hidden flex items-center section-padding pt-28 sm:pt-32 md:pt-36 pb-20 sm:pb-24 md:pb-28'>
 			{/* Animated gradient background */}
 			<div className='absolute inset-0'>
-				<div className='absolute inset-0 bg-gradient-to-br from-emerald-950/50 via-neutral-950 to-neutral-950' />
+				<img src='/images/ops/qc-team.webp' alt='' className='absolute inset-0 h-full w-full object-cover' />
+				<div className='absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-neutral-950' />
 				<motion.div
 					initial={{ opacity: 0 }}
 					animate={{ opacity: 1 }}
