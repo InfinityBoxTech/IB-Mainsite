@@ -136,8 +136,9 @@ export default function Home() {
 								<div className='md:col-span-5'>
 									<h3 className='text-[48px] md:text-[72px] leading-none tracking-[-0.04em]'>{m.t}</h3>
 									<p className='mt-5 text-lg md:text-xl leading-relaxed'>{m.d}</p>
-									<Label className='block mt-6 text-[#10251D]/70'>{m.a} →</Label>
+									<Label className={`mt-6 text-[#10251D]/70 ${m.img ? 'block' : 'hidden md:block'}`}>{m.a} →</Label>
 								</div>
+								{!m.img && <Label className='order-last md:hidden -mt-2 text-[#10251D]/70'>{m.a} →</Label>}
 							</Link>
 						</Reveal>
 					))}
