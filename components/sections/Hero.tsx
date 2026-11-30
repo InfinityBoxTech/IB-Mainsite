@@ -43,7 +43,7 @@ export default function Hero({
 					loop
 					playsInline
 					preload='metadata'
-					poster='/images/ops/clean-plates-stack.webp'
+					poster='/images/ops/hero-poster.webp'
 					aria-hidden='true'
 				>
 					<source src='/images/ops/hero-loop.mp4' type='video/mp4' />

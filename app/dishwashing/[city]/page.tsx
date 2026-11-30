@@ -6,12 +6,12 @@ import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, 
 
 
 const CITY_IMAGES: Record<string, string> = {
-	bangalore: 'van-loading',
-	hyderabad: 'truck-dispatch',
-	mumbai: 'cambro-dispatch',
-	ncr: 'crates-move',
-	chennai: 'tray-finish',
-	pune: 'clean-plates-stack-2',
+	bangalore: 'cambros-rows',
+	hyderabad: 'cambros-close',
+	mumbai: 'plate-racks',
+	ncr: 'cambros-rows',
+	chennai: 'cambros-close',
+	pune: 'plate-racks',
 };
 
 export const dynamicParams = false;

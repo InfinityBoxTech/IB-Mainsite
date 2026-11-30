@@ -38,7 +38,7 @@ export default function InHouseVsOutsourced() {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: 'In-house vs outsourced dishwashing', path: '/in-house-vs-outsourced-dishwashing' }])} />
-			<PageHero eyebrow='Cost guide' title='In-house vs outsourced dishwashing: what it really costs' image='crates-pack'>
+			<PageHero eyebrow='Cost guide' title='In-house vs outsourced dishwashing: what it really costs' image='plate-racks'>
 				<p>A dishwashing machine is only one part of the cost of washing in-house. These are the costs most sites carry.</p>
 			</PageHero>
 			<Section title='The costs of washing in-house'>

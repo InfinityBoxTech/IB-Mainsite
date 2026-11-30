@@ -91,10 +91,10 @@ export default function AboutUs() {
 				<Container className='py-24 md:py-32 grid gap-10 lg:grid-cols-12 lg:items-end'>
 					<figure className='lg:col-span-7'>
 						<div className='aspect-[16/9] overflow-hidden'>
-							<img src='/images/ops/p7-teams-van.webp' alt='InfinityBox team members loading Cambros into a van' loading='lazy' className='h-full w-full object-cover' />
+							<img src='/images/ops/plate-racks.webp' alt='Plates racked in a wash tank at one of our facilities' loading='lazy' className='h-full w-full object-cover' />
 						</div>
 						<figcaption className='mt-3'>
-							<Label className='text-white/50'>InfinityBox team, loading for dispatch</Label>
+							<Label className='text-white/50'>Plates racked in a wash tank at one of our facilities</Label>
 						</figcaption>
 					</figure>
 					<div className='lg:col-span-4 lg:col-start-9 grid gap-10'>

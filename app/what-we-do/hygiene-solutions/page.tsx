@@ -21,7 +21,7 @@ export default function DishwashingAsAService() {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: 'Dishwashing as a service', path: '/what-we-do/hygiene-solutions' }])} />
-			<PageHero eyebrow='What we do' title='Commercial dishwashing as a service' image='clean-plates-stack'>
+			<PageHero eyebrow='What we do' title='Commercial dishwashing as a service' image='plate-racks'>
 				<p>
 					InfinityBox provides outsourced commercial dishwashing for corporate cafeterias, tech parks, hospitals, colleges
 					and catering companies.

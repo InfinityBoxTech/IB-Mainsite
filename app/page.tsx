@@ -37,8 +37,8 @@ const models = [
 		t: 'Onsite',
 		d: 'Our team runs dishwashing inside your kitchen.',
 		a: 'Available in all six cities',
-		img: 'p4-onsite',
-		alt: 'InfinityBox team members checking clean plates',
+		img: 'cambros-close',
+		alt: 'Washed Cambro lids',
 		href: '/onsite-dishwashing',
 	},
 	{
@@ -52,7 +52,7 @@ const models = [
 ];
 
 const wash = [
-	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: 'clean-plates-stack-2', href: '/plate-and-cutlery-washing' },
+	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: '', href: '/plate-and-cutlery-washing' },
 	{ n: '02', t: 'Glassware', d: 'For cafeterias, campuses and large events.', img: '', href: '/glassware-washing' },
 	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: 'cambros-rows', href: '/crate-washing' },
 	{
@@ -88,7 +88,7 @@ export default function Home() {
 						<HeroVideo />
 						<figcaption className='mt-3 flex justify-between text-[#10251D]/70'>
 							<Label>Our own facility</Label>
-							<Label>Checked and stacked</Label>
+							<Label>Washed and ready</Label>
 						</figcaption>
 					</figure>
 				</Container>
@@ -205,8 +205,8 @@ export default function Home() {
 			{/* 06 Full-bleed chapter (static until a clean wide clip exists) */}
 			<section className='relative isolate flex min-h-[75vh] items-end overflow-hidden'>
 				<img
-					src='/images/ops/p6-teams.webp'
-					alt='InfinityBox team member loading Cambros onto a delivery truck'
+					src='/images/ops/plate-racks.webp'
+					alt='Plates racked in a wash tank at one of our facilities'
 					loading='lazy'
 					className='absolute inset-0 -z-10 h-full w-full object-cover'
 				/>

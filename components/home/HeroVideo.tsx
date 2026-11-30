@@ -35,8 +35,8 @@ export default function HeroVideo() {
 	return (
 		<div className='relative aspect-[4/5] overflow-hidden bg-[#10251D]'>
 			<img
-				src='/images/ops/clean-plates-stack.webp'
-				alt='InfinityBox team member checking stacks of clean plates at our own facility'
+				src='/images/ops/hero-poster.webp'
+				alt='InfinityBox washed Cambro lids at our own facility'
 				className='absolute inset-0 h-full w-full object-cover'
 			/>
 			{enabled && (
@@ -47,7 +47,7 @@ export default function HeroVideo() {
 					loop
 					playsInline
 					preload='auto'
-					poster='/images/ops/clean-plates-stack.webp'
+					poster='/images/ops/hero-poster.webp'
 					aria-hidden='true'
 				>
 					<source src='/images/ops/hero-loop.mp4' type='video/mp4' />

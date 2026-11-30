@@ -13,11 +13,11 @@ export type Sector = {
 
 
 const SECTOR_IMAGES: Record<string, string> = {
-	corporates: 'clean-plates-stack-2',
-	education: 'qc-table',
-	healthcare: 'tray-finish-2',
-	hospitality: 'cambro-dispatch',
-	industrial: 'crates-move',
+	corporates: 'plate-racks',
+	education: 'cambros-close',
+	healthcare: 'plate-racks',
+	hospitality: 'cambros-rows',
+	industrial: 'cambros-close',
 };
 
 // Sector landing page: who we wash for, what we wash, where. Dishwashing only.

@@ -93,3 +93,9 @@ Source: Ally Studios 4K video, "Infinity Box_4K Full video" (2:04). The burned-i
 - Sustainability results attributed only as documented: Client M 9 lakh litres and 41,000 kg less waste a year; Client C 15 lakh litres a year.
 - /about-us/sustainability moved to /sustainability (301, sitemap and links updated). Sustainability band removed from About.
 - **Hygiene, Sustainability and Home amendments: APPROVED** by ChatGPT on 30 Nov 2026 (commit 07cabe3 plus two copy fixes): ribbon label "Hygiene checks" (not "verified"); third item "PP plates and containers tested after 50 and 200 washes", sub-label "NABL-accredited food-contact material test, 2022".
+
+## 30 Nov 2026: no ops staff in any photo (founder decision)
+- No photo anywhere on the site shows ops staff. The 4K facility film is the only video source.
+- hero-loop.mp4 is now cut from that film, letterbox cropped, people-free: Cambro lids (26.2 to 29.8 s) then plates racked in a wash tank (59.2 to 62.0 s). Poster: hero-poster.webp.
+- People-free stills in use: cambros-close, cambros-rows, plate-racks, lids-wide. Leadership portraits are unchanged.
+- WhatsApp client-group photos are not used: they carry client branding and unconfirmed consent.

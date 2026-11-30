@@ -88,7 +88,7 @@ export default function ModelPage({ model }: { model: 'offsite' | 'onsite' }) {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: m.h1, path: `/${m.slug}` }])} />
-			<PageHero eyebrow='Dishwashing as a service' title={m.h1} image={m.slug === 'offsite-dishwashing' ? 'van-loading' : 'qc-team'}>
+			<PageHero eyebrow='Dishwashing as a service' title={m.h1} image={m.slug === 'offsite-dishwashing' ? 'cambros-rows' : 'plate-racks'}>
 				{m.intro.map((p) => (
 					<p key={p}>{p}</p>
 				))}
