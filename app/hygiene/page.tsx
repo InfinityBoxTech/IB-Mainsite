@@ -91,12 +91,12 @@ export default function Hygiene() {
 			<section className='bg-[#10251D] text-white'>
 				<Container className='py-24 md:py-32'>
 					<h2 className='max-w-4xl text-[40px] md:text-[72px] leading-[1] tracking-[-0.04em]'>
-						Ask for our latest <span className='text-[#4FD618]'>test reports.</span>
+						Questions about our hygiene? <span className='text-[#4FD618]'>Talk to us.</span>
 					</h2>
-					<p className='mt-6 max-w-xl text-white/75 leading-relaxed'>We share our test reports with prospective clients on request.</p>
+					<p className='mt-6 max-w-xl text-white/75 leading-relaxed'>Get in touch and we will answer them.</p>
 					<div className='mt-12'>
 						<Button href='/contact' tone='green'>
-							Request test reports
+							Talk to us
 						</Button>
 					</div>
 				</Container>
