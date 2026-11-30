@@ -67,7 +67,7 @@ const caseStudies = [
 	{
 		title: 'Client C',
 		industry: 'Global Technology & Services',
-		location: 'Pan India',
+		location: '13 locations',
 		serviceModel: '13 Locations',
 		challenge: 'Running dishwashing consistently across 13 locations in India, with high water use',
 		result: 'One dishwashing partner across 13 locations, with lower cost and water use',
@@ -167,7 +167,7 @@ export default function CaseStudiesSection() {
 						</span>
 					</h2>
 					<p className='text-lg sm:text-xl md:text-2xl text-neutral-600 max-w-3xl mx-auto leading-relaxed'>
-						Real outcomes from real deployments across India
+						Documented outcomes from two enterprise dishwashing deployments
 					</p>
 				</motion.div>
 
@@ -307,7 +307,7 @@ function CaseStudyCard({ study, index }: { study: typeof caseStudies[0]; index: 
 									<div className='h-6 w-px bg-neutral-200' />
 									<div className='flex items-center gap-2 text-sm'>
 										<MapPin className='w-4 h-4 text-neutral-400' />
-										{study.location === 'Pan India' ? (
+										{study.location === '13 locations' ? (
 											<span className='font-bold text-white bg-gradient-to-r from-blue-600 to-indigo-600 px-3 py-1.5 rounded-lg shadow-md border border-blue-500/30'>
 												{study.location}
 											</span>

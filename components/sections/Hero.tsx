@@ -78,7 +78,7 @@ export default function Hero({
 						>
 							<Badge
 								showDot={true}
-								leftText='Pan India'
+								leftText='Six Indian cities'
 								rightText='Dishwashing as a service'
 								separator='·'
 								variant='dark'
@@ -90,7 +90,7 @@ export default function Hero({
 						<h1
 							className='text-[28px] sm:text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-6 lg:mb-8 leading-[1.15] tracking-tight px-2 sm:px-3 md:px-0'
 						>
-							<span className='block text-white'>{headline.split(',')[0]}{headline.includes(',') ? ',' : ''}</span>
+							<span className='block text-white'>{headline.split(',')[0]}{headline.includes(',') ? ',' : ''}</span>{' '}
 							{headline.includes(',') && (
 								<span className='block mt-2 bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent'>
 									{headline.split(',').slice(1).join(',').trim()}

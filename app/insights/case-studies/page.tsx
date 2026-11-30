@@ -25,7 +25,7 @@ const caseStudies = [
   },
   {
     title: "Client C",
-    industry: "Global Technology & Services, Pan India",
+    industry: "Global Technology & Services, 13 locations",
     solution: "Offsite Dishwashing, 13 Locations",
     description:
       "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 1.5 million litres of water a year.",

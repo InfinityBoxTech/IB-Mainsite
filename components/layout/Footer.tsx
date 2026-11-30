@@ -49,7 +49,7 @@ const socialLinks = [
 
 const contactInfo = [
 	{ icon: Mail, text: 'admin@getinfinitybox.com', href: 'mailto:admin@getinfinitybox.com' },
-	{ icon: MapPin, text: 'Pan-India Operations', href: '#' },
+	{ icon: MapPin, text: 'Six Indian cities', href: '#' },
 ];
 
 export default function Footer() {

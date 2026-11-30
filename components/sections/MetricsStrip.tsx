@@ -17,6 +17,7 @@ interface MetricsStripProps {
 
 const iconMap: Record<string, any> = {
 	'Water Reduction': Leaf,
+	'Water and Energy Saving': Leaf,
 	'Electricity Reduction': TrendingUp,
 	'Items Washed a Day': TrendingUp,
 	'Cities Served': TrendingUp,

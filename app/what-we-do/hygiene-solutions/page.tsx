@@ -80,7 +80,7 @@ export default function DishwashingAsAService() {
 				<CheckList
 					items={[
 						'One accountable partner runs your dishwashing, so you don’t manage a washing team',
-						'One partner for dishwashing across all your locations',
+						'One partner for dishwashing across your sites in our service cities',
 						'Up to 30% water and energy saving',
 						'4 lakh+ items a day across six cities',
 					]}

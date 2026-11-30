@@ -19,9 +19,8 @@ export const metadata: Metadata = {
 
 const metrics = [
 	{
-		value: '30%',
-		label: 'Water Reduction',
-		description: 'Up to 30% water and energy saving',
+		value: 'Up to 30%',
+		label: 'Water and Energy Saving',
 	},
 	{
 		value: '4L+',
@@ -40,7 +39,7 @@ export default function Home() {
 		<>
 			<Hero
 				headline='Commercial dishwashing as a service, offsite and onsite'
-				subhead='InfinityBox provides outsourced commercial dishwashing for corporate cafeterias, tech parks, hospitals, colleges and catering companies across India. We run dishwashing at your site, or collect used plates, cutlery and glassware, wash them at our own facilities and return them clean. 4 lakh+ items a day across six cities.'
+				subhead='InfinityBox provides outsourced commercial dishwashing for corporate cafeterias, tech parks, hospitals, colleges and catering companies. We run dishwashing at your site, or collect used plates, cutlery and glassware, wash them at our own facilities and return them clean. 4 lakh+ items a day across six cities.'
 				primaryCTA={{ text: 'Discuss your dishwashing requirements', href: '/contact' }}
 				secondaryCTA={{ text: 'See what we wash', href: '#what-we-wash' }}
 			/>
