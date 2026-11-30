@@ -110,7 +110,7 @@ export default function Home() {
 					{models.map((m, i) => (
 						<Reveal key={m.t}>
 							<Link href={m.href} className='group grid gap-6 md:grid-cols-12 md:gap-10 items-center border-t ib-rule py-10'>
-								<div className={`md:col-span-7 overflow-hidden ${m.img ? 'aspect-[16/9]' : 'md:aspect-[16/9]'} ${i % 2 ? 'md:order-last' : ''}`}>
+								<div className={`md:col-span-7 overflow-hidden ${m.img ? 'aspect-[16/9]' : 'md:aspect-[16/9]'} ${m.img ? (i % 2 ? 'md:order-last' : '') : 'order-last'}`}>
 									{m.img ? (
 										<img
 											src={`/images/ops/${m.img}.webp`}
