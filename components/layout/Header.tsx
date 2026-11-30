@@ -105,6 +105,7 @@ export default function Header() {
 
 	return (
 		<header
+			id='site-header'
 			className={`fixed top-0 left-0 right-0 z-[997] transition-all duration-500 ${
 				isScrolled
 					? 'bg-white shadow-lg shadow-neutral-900/5 border-b border-neutral-100'
