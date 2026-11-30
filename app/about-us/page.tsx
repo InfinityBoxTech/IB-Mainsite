@@ -94,7 +94,7 @@ export default function AboutUs() {
 							<img src='/images/ops/plate-racks.webp' alt='Plates racked in a wash tank at one of our facilities' loading='lazy' className='h-full w-full object-cover' />
 						</div>
 						<figcaption className='mt-3'>
-							<Label className='text-white/50'>Plates racked in a wash tank at one of our facilities</Label>
+							<Label className='text-white/50'>Commercial dishwashing at an InfinityBox facility</Label>
 						</figcaption>
 					</figure>
 					<div className='lg:col-span-4 lg:col-start-9 grid gap-10'>

@@ -37,8 +37,8 @@ const models = [
 		t: 'Onsite',
 		d: 'Our team runs dishwashing inside your kitchen.',
 		a: 'Available in all six cities',
-		img: 'cambros-close',
-		alt: 'Washed Cambro lids',
+		img: 'plate-racks',
+		alt: 'Plates racked in a wash tank',
 		href: '/onsite-dishwashing',
 	},
 	{
@@ -54,7 +54,7 @@ const models = [
 const wash = [
 	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: '', href: '/plate-and-cutlery-washing' },
 	{ n: '02', t: 'Glassware', d: 'For cafeterias, campuses and large events.', img: '', href: '/glassware-washing' },
-	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: 'cambros-rows', href: '/crate-washing' },
+	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: '', href: '/crate-washing' },
 	{
 		n: '04',
 		t: 'Bottles',
@@ -205,8 +205,8 @@ export default function Home() {
 			{/* 06 Full-bleed chapter (static until a clean wide clip exists) */}
 			<section className='relative isolate flex min-h-[75vh] items-end overflow-hidden'>
 				<img
-					src='/images/ops/plate-racks.webp'
-					alt='Plates racked in a wash tank at one of our facilities'
+					src='/images/ops/lids-wide.webp'
+					alt='Washed Cambro lids at one of our facilities'
 					loading='lazy'
 					className='absolute inset-0 -z-10 h-full w-full object-cover'
 				/>
