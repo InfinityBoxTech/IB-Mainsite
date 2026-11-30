@@ -7,6 +7,8 @@ const groups = [
 			['Dishwashing as a service', '/what-we-do/hygiene-solutions'],
 			['Onsite dishwashing', '/onsite-dishwashing'],
 			['Offsite dishwashing', '/offsite-dishwashing'],
+			['Hygiene', '/hygiene'],
+			['Sustainability', '/sustainability'],
 			['Plates and cutlery', '/plate-and-cutlery-washing'],
 			['Glassware', '/glassware-washing'],
 			['Cambros and crates', '/crate-washing'],
@@ -28,7 +30,6 @@ const groups = [
 		l: [
 			['About', '/about-us'],
 			['Team', '/about-us/leadership'],
-			['Sustainability reporting', '/about-us/sustainability'],
 			['Careers', '/about-us/careers'],
 			['Contact', '/contact'],
 		],

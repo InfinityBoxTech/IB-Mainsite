@@ -21,6 +21,11 @@
   status = 301
 
 [[redirects]]
+  from = "/about-us/sustainability"
+  to = "/sustainability"
+  status = 301
+
+[[redirects]]
   from = "/insights/industry-updates/*"
   to = "/insights"
   status = 301

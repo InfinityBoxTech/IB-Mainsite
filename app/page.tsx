@@ -26,6 +26,12 @@ const scale = [
 	{ v: '4', l: 'Cities with our own facilities' },
 ];
 
+const proof = [
+	{ t: 'Every item checked before it leaves', d: 'A dedicated quality check', href: '/hygiene#inspection' },
+	{ t: 'Water and swab tests by independent labs', d: 'Tested regularly', href: '/hygiene#independent-testing' },
+	{ t: 'Plates and containers lab-tested after 200 washes', d: 'Food-contact material test, 2022', href: '/hygiene#material-testing' },
+];
+
 const models = [
 	{
 		t: 'Onsite',
@@ -68,9 +74,9 @@ export default function Home() {
 				<Container className='grid gap-10 pt-12 pb-16 md:pt-20 md:pb-24 lg:grid-cols-12 lg:items-end'>
 					<div className='lg:col-span-7'>
 						<Label>The work behind every meal</Label>
-						<h1 className='mt-6 text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Commercial dishwashing, handled.</h1>
+						<h1 className='mt-6 text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Hygienic dishwashing, handled.</h1>
 						<p className='mt-8 max-w-xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-							InfinityBox runs dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities, offsite
+							InfinityBox runs commercial dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities, offsite
 							in four.
 						</p>
 						<div className='mt-10 flex flex-wrap items-center gap-x-8 gap-y-4'>
@@ -88,11 +94,34 @@ export default function Home() {
 				</Container>
 			</section>
 
-			{/* 03 Scale */}
+			{/* 03a Hygiene proof ribbon */}
+			<section className='border-t ib-rule' aria-label='Hygiene proof'>
+				<Container className='py-8 md:py-10'>
+					<div className='flex flex-wrap items-baseline justify-between gap-4 mb-6'>
+						<Label>Hygiene, verified</Label>
+						<TextLink href='/hygiene'>How we keep it hygienic</TextLink>
+					</div>
+					<ul className='grid gap-6 md:grid-cols-3 md:gap-10'>
+						{proof.map((p) => (
+							<li key={p.t} className='flex gap-4'>
+								<span aria-hidden='true' className='mt-[9px] h-2.5 w-2.5 shrink-0 bg-[#4FD618]' />
+								<a href={p.href} className='group'>
+									<span className='block text-[18px] md:text-[20px] leading-snug font-semibold tracking-[-0.01em] group-hover:underline underline-offset-4' style={{ fontFamily: 'var(--font-gs)' }}>
+										{p.t}
+									</span>
+									<Label className='block mt-2 text-[#10251D]/60'>{p.d}</Label>
+								</a>
+							</li>
+						))}
+					</ul>
+				</Container>
+			</section>
+
+			{/* 03b Scale */}
 			<section className='border-y ib-rule'>
 				<Container className='grid md:grid-cols-3'>
 					{scale.map((f, i) => (
-						<Reveal key={f.l} delay={i * 120} className={`py-10 md:py-14 ${i ? 'border-t md:border-t-0 md:border-l ib-rule md:pl-10' : ''}`}>
+						<Reveal key={f.l} delay={i * 120} className={`py-8 md:py-10 ${i ? 'border-t md:border-t-0 md:border-l ib-rule md:pl-10' : ''}`}>
 							<p className='ib-display text-[64px] md:text-[96px] leading-none font-semibold tracking-[-0.04em]'>{f.v}</p>
 							<Label className='block mt-4 text-[#10251D]/70'>{f.l}</Label>
 						</Reveal>
@@ -238,16 +267,21 @@ export default function Home() {
 				</Container>
 			</section>
 
-			{/* 08 Sustainability (restrained) */}
+			{/* 08 Sustainability teaser */}
 			<section className='border-t ib-rule'>
 				<Container className='py-20 grid gap-6 lg:grid-cols-12'>
-					<Label className='lg:col-span-3 pt-2'>Sustainability reporting</Label>
+					<Label className='lg:col-span-3 pt-2'>Sustainability</Label>
 					<div className='lg:col-span-9 grid gap-6 md:grid-cols-2 md:items-end'>
 						<p className='ib-display text-[36px] md:text-[48px] leading-[1.05] font-semibold tracking-[-0.03em]'>Up to 30% water and energy saving.</p>
-						<p className='text-[#10251D]/80 leading-relaxed'>
-							Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified by
-							EMC.
-						</p>
+						<div>
+							<p className='text-[#10251D]/80 leading-relaxed'>
+								Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified
+								by EMC.
+							</p>
+							<p className='mt-5'>
+								<TextLink href='/sustainability'>Sustainability</TextLink>
+							</p>
+						</div>
 					</div>
 				</Container>
 			</section>

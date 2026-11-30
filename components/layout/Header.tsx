@@ -44,7 +44,7 @@ const navigation = [
 			{ name: 'Our Philosophy', href: '/about-us/philosophy' },
 			{
 				name: 'Sustainability Commitment',
-				href: '/about-us/sustainability',
+				href: '/sustainability',
 			},
 			{ name: 'Leadership', href: '/about-us/leadership' },
 			{ name: 'Careers', href: '/about-us/careers' },

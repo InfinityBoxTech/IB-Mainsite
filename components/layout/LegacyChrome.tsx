@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 const norm = (p: string) => p.replace(/\.html$/, '').replace(/\/index$/, '/').replace(/(.)\/$/, '$1');
 const NEW_SYSTEM = (raw: string) => {
 	const p = norm(raw);
-	return p === '/' || p === '/about-us' || p === '/about-us/leadership' || p.startsWith('/concepts');
+	return p === '/' || p === '/about-us' || p === '/about-us/leadership' || p === '/hygiene' || p === '/sustainability' || p.startsWith('/concepts');
 };
 
 export default function LegacyChrome({ children }: { children: React.ReactNode }) {

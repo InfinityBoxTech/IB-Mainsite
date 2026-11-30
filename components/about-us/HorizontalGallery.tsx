@@ -16,7 +16,7 @@ const items = [
 	{
 		title: 'Sustainability',
 		subtitle: 'Sustainability reporting',
-		href: '/about-us/sustainability',
+		href: '/sustainability',
 		color: 'bg-teal-900',
 		text: 'text-teal-100',
 	},

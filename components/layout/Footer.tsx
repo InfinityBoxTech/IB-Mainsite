@@ -24,7 +24,7 @@ const footerLinks = {
 	company: [
 		{ name: 'About Us', href: '/about-us' },
 		{ name: 'Our Philosophy', href: '/about-us/philosophy' },
-		{ name: 'Sustainability', href: '/about-us/sustainability' },
+		{ name: 'Sustainability', href: '/sustainability' },
 		{ name: 'Leadership', href: '/about-us/leadership' },
 		{ name: 'Careers', href: '/about-us/careers' },
 	],

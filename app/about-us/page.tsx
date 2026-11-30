@@ -136,19 +136,7 @@ export default function AboutUs() {
 				</Container>
 			</section>
 
-			{/* 07 Sustainability and CTA */}
-			<section className='border-t ib-rule'>
-				<Container className='py-20 grid gap-6 lg:grid-cols-12'>
-					<Label className='lg:col-span-3 pt-2'>Sustainability reporting</Label>
-					<div className='lg:col-span-9 grid gap-6 md:grid-cols-2 md:items-end'>
-						<p className='ib-display text-[36px] md:text-[48px] leading-[1.05] font-semibold tracking-[-0.03em]'>Up to 30% water and energy saving.</p>
-						<p className='text-[#10251D]/80 leading-relaxed'>
-							Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified by
-							EMC.
-						</p>
-					</div>
-				</Container>
-			</section>
+			{/* 07 CTA */}
 			<section className='bg-[#10251D] text-white'>
 				<Container className='py-24 md:py-32'>
 					<h2 className='max-w-4xl text-[40px] md:text-[72px] leading-[1] tracking-[-0.04em]'>
