@@ -33,58 +33,15 @@ const services = [
 		color: '#0d9488', // Teal 600
 		icon: Recycle,
 		href: '/bottle-washing-and-palletization',
-		problem: 'Breweries and beverage companies need clean returnable bottles at volume, every shift, with low breakage.',
+		problem: 'Breweries and beverage companies need clean returnable bottles at volume.',
 		deliver: [
 			'Bottles of all sizes, mainly beer bottles',
 			'Up to 7 lakh bottles a day',
-			'Breakage and hygiene checks',
-			'Palletized, line-ready bottles',
+			'Palletized bottles for brewery operations',
 		],
 		value: [
-			'Full Shifts',
-			'No Manual Feeding',
-			'Fewer Breakages',
-			'Reuse at Scale',
-		],
-	},
-	{
-		id: 'kitchens',
-		title: 'Commercial Kitchens',
-		color: '#0891b2', // Cyan 600
-		icon: ChefHat,
-		href: '/what-we-do/commercial-kitchen-solutions',
-		problem: 'Inefficient layouts, high utility costs, maintenance challenges, and workflow bottlenecks.',
-		deliver: [
-			'Lifecycle support from setup to maintenance',
-			'Layout and workflow optimization',
-			'Utility efficiency systems',
-			'Preventive maintenance programs',
-		],
-		value: [
-			'High Efficiency',
-			'Lower Utilities',
-			'Less Downtime',
-			'Longer Lifespan',
-		],
-	},
-	{
-		id: 'manpower',
-		title: 'Event & High Volume Operations',
-		color: '#0284c7', // Sky 600
-		icon: Users,
-		href: '/what-we-do/manpower-solutions',
-		problem: 'Corporate events and large gatherings require seamless coordination, high-volume serviceware management, hygiene systems, and post-event processing—all while maintaining sustainability and operational discipline.',
-		deliver: [
-			'End-to-end event operational support',
-			'Serviceware and equipment supply',
-			'Hygiene systems and coordination',
-			'Post-event processing and cleanup',
-		],
-		value: [
-			'Seamless Execution',
-			'Sustainability Focus',
-			'High Volume Ready',
-			'Operational Discipline',
+			'Up to 7 Lakh Bottles a Day',
+			'Bottle Reuse',
 		],
 	},
 ];

@@ -13,11 +13,6 @@ const footerLinks = {
 		{ name: 'Glassware Washing', href: '/glassware-washing' },
 		{ name: 'Crate and Cambro Washing', href: '/crate-washing' },
 		{ name: 'Bottle Washing and Palletization', href: '/bottle-washing-and-palletization' },
-		{
-			name: 'Commercial Kitchen Solutions',
-			href: '/what-we-do/commercial-kitchen-solutions',
-		},
-		{ name: 'Event & High Volume Operations', href: '/what-we-do/manpower-solutions' },
 	],
 	industries: [
 		{ name: 'Hospitality', href: '/who-we-serve/hospitality' },

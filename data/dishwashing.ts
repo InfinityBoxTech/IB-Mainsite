@@ -98,7 +98,7 @@ export const services: Service[] = [
 		shortName: 'Bottles',
 		title: 'Bottle Washing and Palletization Service',
 		description:
-			'Bottle washing and palletization for breweries and beverage companies. Up to 7 lakh bottles a day, with breakage and hygiene checks.',
+			'Bottle washing and palletization for breweries and beverage companies. Up to 7 lakh bottles a day.',
 		h1: 'Bottle washing and palletization',
 		intro: [
 			'InfinityBox washes and palletizes bottles of all sizes, mainly beer bottles, for breweries and beverage companies.',
@@ -106,8 +106,8 @@ export const services: Service[] = [
 		listHeading: 'At a glance',
 		points: [
 			'Capacity: up to 7 lakh bottles a day',
-			'Quality: breakage and hygiene checks before bottles go back',
-			'Result: palletized bottles ready for brewery production lines, built for full-shift operations',
+			'Service: commercial bottle washing and palletization for breweries and beverage companies',
+			'Output: palletized bottles for brewery operations',
 		],
 	},
 ];

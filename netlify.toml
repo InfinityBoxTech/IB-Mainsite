@@ -32,3 +32,16 @@
 
 # No catch-all rule: the old "/* -> /index.html 200" served the homepage for every unknown URL.
 # Netlify now serves out/404.html with a real 404 status for anything that doesn't exist.
+
+# Retired: these services are not part of InfinityBox's dishwashing offering (410 Gone).
+[[redirects]]
+  from = "/what-we-do/commercial-kitchen-solutions"
+  to = "/404.html"
+  status = 410
+  force = true
+
+[[redirects]]
+  from = "/what-we-do/manpower-solutions"
+  to = "/404.html"
+  status = 410
+  force = true

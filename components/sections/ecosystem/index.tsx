@@ -16,23 +16,9 @@ const pillars = [
 	{
 		title: 'Reuse & Bottle Washing Systems',
 		description:
-			'Enterprise-grade glass bottle and serviceware reuse solutions that enable circular operations. From collection and washing to quality control and circulation, we help large organisations reduce waste while maintaining hygiene standards and supply reliability.',
+			'Commercial bottle washing and palletization for breweries and beverage companies, up to 7 lakh bottles a day.',
 		icon: <Recycle className='w-8 h-8' />,
 		href: '/bottle-washing-and-palletization',
-	},
-	{
-		title: 'Commercial Kitchen & Serviceware',
-		description:
-			'End-to-end support for commercial kitchens — from setup and layout design to equipment, serviceware, and smallware supply. We optimise workflows, utility usage, and processes to create kitchens that are safer, more efficient, and easier to operate at scale.',
-		icon: <ChefHat className='w-8 h-8' />,
-		href: '/what-we-do/commercial-kitchen-solutions',
-	},
-	{
-		title: 'Event & High-Volume Operations',
-		description:
-			'Operational support for corporate events and large gatherings, covering serviceware, hygiene systems, coordination, and post-event processing. Built to handle high volumes seamlessly while maintaining sustainability and operational discipline.',
-		icon: <Users className='w-8 h-8' />,
-		href: '/what-we-do/manpower-solutions',
 	},
 ];
 

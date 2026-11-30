@@ -29,8 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/in-house-vs-outsourced-dishwashing",
     "/what-we-do",
     "/what-we-do/hygiene-solutions",
-    "/what-we-do/commercial-kitchen-solutions",
-    "/what-we-do/manpower-solutions",
     "/who-we-serve",
     "/who-we-serve/hospitality",
     "/who-we-serve/corporates",
