@@ -42,7 +42,7 @@ export default function Leadership() {
 					<Label>Team</Label>
 					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>The people behind the service.</h1>
 					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-						InfinityBox is led by its two co-founders and four department heads, each accountable for a part of the service our clients receive.
+						InfinityBox is led by its two co-founders, alongside leaders responsible for its teams, operations and associated businesses.
 					</p>
 				</Container>
 			</section>
@@ -73,11 +73,11 @@ export default function Leadership() {
 				</Container>
 			</section>
 
-			{/* 03 Department heads */}
+			{/* 03 Leadership team */}
 			<section className='border-t ib-rule'>
 				<Container className='py-24 md:py-32'>
 					<Label>Leadership</Label>
-					<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>Department heads.</h2>
+					<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>The leadership team.</h2>
 					<ul className='mt-12 grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-12'>
 						{leaders.map((m) => (
 							<li key={m.name} className='flex flex-col'>
