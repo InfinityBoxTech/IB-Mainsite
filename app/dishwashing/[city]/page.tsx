@@ -96,8 +96,7 @@ export default async function CityPage({ params }: Props) {
 					</p>
 				)}
 				<p>
-					InfinityBox was founded in 2019, is headquartered in Bengaluru and washes 4 lakh+ items a day across six
-					cities in India.
+					InfinityBox was founded in 2019, is headquartered in Bengaluru and washes 4 lakh+ items a day.
 				</p>
 			</PageHero>
 			<Section title={`Onsite and offsite dishwashing in ${c.name}`}>
@@ -116,7 +115,7 @@ export default async function CityPage({ params }: Props) {
 								</th>
 								<td className='p-4'>
 									{c.offsite
-										? `Available in ${c.name}: we collect, wash at our own ${c.name} facilities and return items clean.`
+										? `Available in ${c.name}: we collect, wash at our own ${c.name === 'Bengaluru' ? 'facilities' : 'facility'} in ${c.name} and return items clean.`
 										: `Not yet available in ${c.name}. Offsite is available in ${listJoin(OFFSITE_CITIES)}.`}
 								</td>
 							</tr>
