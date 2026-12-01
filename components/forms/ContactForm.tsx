@@ -234,7 +234,7 @@ export default function ContactForm({ formType = "sales" }: ContactFormProps) {
           What happens next?
         </h3>
         <ul className="text-sm text-neutral-600 space-y-1">
-          <li>• We'll review your enquiry within 24 hours</li>
+          <li>• We'll review your enquiry</li>
           <li>• A team member will reach out to discuss your needs</li>
           <li>• We'll schedule a consultation if there's a fit</li>
         </ul>

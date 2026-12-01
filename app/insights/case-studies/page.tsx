@@ -6,38 +6,38 @@ import Link from "next/link";
 
 const caseStudies = [
   {
-    title: "Client M",
+    title: "Enterprise campus, Bengaluru",
     industry: "Global Technology / Services, Bengaluru",
     solution: "Offsite Dishwashing",
     description:
-      "Moved to centralised offsite dishwashing with InfinityBox, cutting dishwashing operating cost by 30% and saving 900,000 litres of water a year.",
+      "Moved to centralised offsite dishwashing with InfinityBox, cutting dishwashing operating cost by 30% and saving 9 lakh litres of water a year.",
     challenge: "High operating costs and water use from running dishwashing in-house across the campus.",
     approach: "InfinityBox took over dishwashing as a service: used items are collected, washed at our own facility and returned clean.",
     results: [
       { metric: "30%", label: "Lower Dishwashing Cost", icon: TrendingUp },
-      { metric: "900K", label: "Litres of Water Saved a Year", icon: Target },
+      { metric: "9 lakh", label: "Litres of Water Saved a Year", icon: Target },
       { metric: "41,000 kg", label: "Waste Reduced", icon: CheckCircle2 },
     ],
     impact: "Lower cost and water use, with no dishwashing machines or washing staff for the client to manage.",
-    href: "/insights/case-studies/client-m",
+    href: "/insights/case-studies/enterprise-campus-bengaluru",
     gradient: "from-emerald-600 to-teal-600",
     bgColor: "from-emerald-950 via-emerald-900 to-teal-950",
   },
   {
-    title: "Client C",
+    title: "Multi-site enterprise, 13 locations",
     industry: "Global Technology & Services, 13 locations",
     solution: "Offsite Dishwashing, 13 Locations",
     description:
-      "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 1.5 million litres of water a year.",
+      "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 15 lakh litres of water a year.",
     challenge: "Keeping hygiene and sustainability standards consistent across 13 locations with high water use and waste.",
     approach: "One dishwashing partner across 13 locations, with service arrangements agreed for each site.",
     results: [
       { metric: "15%", label: "Lower Dishwashing Cost", icon: TrendingUp },
-      { metric: "1.5M", label: "Litres of Water Saved a Year", icon: Target },
+      { metric: "15 lakh", label: "Litres of Water Saved a Year", icon: Target },
       { metric: "13", label: "Locations Standardised", icon: Building2 },
     ],
     impact: "One dishwashing partner across 13 locations, with lower cost and water use.",
-    href: "/insights/case-studies/client-c",
+    href: "/insights/case-studies/multi-site-enterprise",
     gradient: "from-blue-600 to-indigo-600",
     bgColor: "from-blue-950 via-indigo-900 to-blue-950",
   },
@@ -77,10 +77,10 @@ export default function CaseStudies() {
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 md:mb-8 leading-tight tracking-tight">
-              Real Impact, <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Real Results</span>
+              Dishwashing results, <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">in numbers</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-300 max-w-2xl mx-auto leading-relaxed">
-              Discover how InfinityBox transforms operations infrastructure across industries with measurable, sustainable outcomes.
+              How companies cut dishwashing cost and water use by moving to dishwashing as a service with InfinityBox.
             </p>
           </motion.div>
         </div>
@@ -238,10 +238,10 @@ export default function CaseStudies() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-                Ready to Write Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-300">Success Story?</span>
+                Want results like these? <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-300">Talk to us.</span>
               </h2>
               <p className="text-lg text-neutral-300 mb-8 max-w-2xl mx-auto">
-                Let's discuss how InfinityBox can transform your operations infrastructure with proven, scalable solutions.
+                Tell us about your cafeteria and we will explain how dishwashing as a service would work for you.
               </p>
 
               <a
@@ -249,7 +249,7 @@ export default function CaseStudies() {
                 className="group relative inline-flex items-center justify-center bg-white text-emerald-950 hover:bg-emerald-50 border-none rounded-full px-8 md:px-12 py-4 md:py-5 text-base md:text-lg font-bold shadow-xl shadow-emerald-500/20 hover:shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 overflow-hidden"
               >
                 <span className="relative z-10 flex items-center gap-2">
-                  Start Your Journey
+                  Talk to us
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                 </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-emerald-100/50 to-transparent skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />

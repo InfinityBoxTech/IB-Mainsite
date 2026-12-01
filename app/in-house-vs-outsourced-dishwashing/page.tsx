@@ -18,7 +18,7 @@ const costs = [
 	['Water and power', 'Paid for every wash cycle, every day'],
 	['Detergents', 'Buying and stocking cleaning supplies'],
 	['Space', 'A wash area inside your kitchen or cafeteria'],
-	['Hygiene and compliance', 'Checks, audits and fixing issues when they come up'],
+	['Hygiene checks', 'Quality checks and fixing issues when they come up'],
 ];
 
 export default function InHouseVsOutsourced() {
@@ -60,6 +60,7 @@ export default function InHouseVsOutsourced() {
 						</tbody>
 					</table>
 				</div>
+				<p className='mt-4 text-sm text-neutral-600'>Your food business stays responsible for its own FSSAI compliance. Our service supports your hygiene requirements.</p>
 			</Section>
 			<Section title='What changes with dishwashing as a service'>
 				<CheckList

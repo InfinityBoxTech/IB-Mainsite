@@ -86,7 +86,7 @@ export default async function CityPage({ params }: Props) {
 				</p>
 				{c.offsite ? (
 					<p>
-						Our offsite service collects used plates, cutlery and glassware, washes them at our own facilities in {c.name}{' '}
+						Our offsite service collects used plates, cutlery and glassware, washes them at our own {c.name === 'Bengaluru' ? 'facilities' : 'facility'} in {c.name}{' '}
 						and returns them clean. Our onsite service runs dishwashing inside your kitchen.
 					</p>
 				) : (

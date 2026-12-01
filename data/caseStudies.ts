@@ -35,13 +35,13 @@ export interface CaseStudy {
 export const caseStudies: CaseStudy[] = [
   // From CaseStudiesSection.tsx (Detailed)
   {
-    id: 'client-m',
-    slug: 'client-m',
-    title: 'Client M',
+    id: 'enterprise-campus-bengaluru',
+    slug: 'enterprise-campus-bengaluru',
+    title: 'Enterprise campus, Bengaluru',
     industry: 'Global Technology / Services',
     location: 'Bangalore',
     solution: 'Offsite Centralized Dishwashing',
-    description: 'Offsite dishwashing for a Bengaluru campus: 30% lower dishwashing cost and 900,000 litres of water saved a year.',
+    description: 'Offsite dishwashing for a Bengaluru campus: 30% lower dishwashing cost and 9 lakh litres of water saved a year.',
     challenge: 'High dishwashing costs and water use from running dishwashing in-house',
     result: 'Lower dishwashing cost, less water used and less waste',
     approach: 'Moved the campus to offsite dishwashing with InfinityBox: used items are collected, washed at our own facility and returned clean.',
@@ -58,7 +58,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         label: 'Water Saved',
-        value: '900K',
+        value: '9 lakh',
         subValue: 'litres annually',
         icon: Droplet,
         color: 'from-blue-500 to-cyan-500',
@@ -78,9 +78,9 @@ export const caseStudies: CaseStudy[] = [
     gradient: 'from-emerald-500 via-teal-500 to-cyan-500',
   },
   {
-    id: 'client-c',
-    slug: 'client-c',
-    title: 'Client C',
+    id: 'multi-site-enterprise',
+    slug: 'multi-site-enterprise',
+    title: 'Multi-site enterprise, 13 locations',
     industry: 'Global Technology & Services',
     location: '13 locations',
     solution: 'Offsite dishwashing across 13 locations',
@@ -100,7 +100,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         label: 'Water Saved',
-        value: '1.5M',
+        value: '15 lakh',
         subValue: 'litres annually',
         icon: Droplet,
         color: 'from-blue-500 to-cyan-500',

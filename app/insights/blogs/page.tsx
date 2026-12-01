@@ -90,7 +90,7 @@ export default function Blogs() {
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 md:mb-8 leading-tight tracking-tight">
-              Knowledge That <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">Drives Action</span>
+              Guides to <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">commercial dishwashing</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-300 max-w-2xl mx-auto leading-relaxed">
               Practical guides to commercial dishwashing, onsite and offsite service models, cost considerations and sustainability reporting.
@@ -277,10 +277,10 @@ export default function Blogs() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-                Stay Updated with <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-300">Latest Insights</span>
+                Questions about <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-teal-300">dishwashing?</span>
               </h2>
               <p className="text-lg text-neutral-300 mb-8 max-w-2xl mx-auto">
-                Get expert perspectives, industry updates, and actionable strategies delivered to your inbox.
+                Tell us about your cafeteria and we will help you work out whether dishwashing as a service fits.
               </p>
 
               <a
@@ -288,7 +288,7 @@ export default function Blogs() {
                 className="group relative inline-flex items-center justify-center bg-white text-emerald-950 hover:bg-emerald-50 border-none rounded-full px-8 md:px-12 py-4 md:py-5 text-base md:text-lg font-bold shadow-xl shadow-emerald-500/20 hover:shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 overflow-hidden"
               >
                 <span className="relative z-10 flex items-center gap-2">
-                  Subscribe to Updates
+                  Talk to us
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                 </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-emerald-100/50 to-transparent skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />

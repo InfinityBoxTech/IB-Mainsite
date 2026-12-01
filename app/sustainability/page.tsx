@@ -7,7 +7,7 @@ import { Button, Container, Label } from '@/components/home/ui';
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/sustainability' },
-	title: 'Sustainability',
+	title: { absolute: 'Commercial Dishwashing That Saves Water: ESG Reporting | InfinityBox' },
 	description:
 		'Up to 30% water and energy saving with InfinityBox commercial dishwashing. Clients can use our sustainability report for their ESG reporting.',
 };
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
 // Each result is attributed only to the client and metric actually documented.
 const results = [
 	{
-		c: 'Client M',
+		c: 'Enterprise campus, Bengaluru',
 		m: [
 			['9 lakh', 'litres of water saved a year'],
 			['41,000 kg', 'less waste a year'],
 		],
 	},
-	{ c: 'Client C', m: [['15 lakh', 'litres of water saved a year']] },
+	{ c: 'Multi-site enterprise, 13 locations', m: [['15 lakh', 'litres of water saved a year']] },
 ];
 
 export default function Sustainability() {
@@ -35,6 +35,9 @@ export default function Sustainability() {
 				<Container className='pt-16 pb-20 md:pt-28 md:pb-32'>
 					<Label>Sustainability</Label>
 					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Less water. Less energy. Less waste.</h1>
+					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
+						Commercial dishwashing as a service from InfinityBox uses less water and energy than washing in-house, and clients can use our sustainability report for their ESG reporting.
+					</p>
 				</Container>
 			</section>
 

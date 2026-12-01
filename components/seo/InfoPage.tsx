@@ -124,7 +124,7 @@ export function RelatedLinks() {
 		<section className='container-inner py-10 max-w-5xl'>
 			<div className='grid gap-8 md:grid-cols-3 text-base'>
 				<div>
-					<h2 className='font-bold text-neutral-900 mb-3'>What we wash</h2>
+					<h2 className='font-bold text-neutral-900 mb-3'>More from InfinityBox</h2>
 					<ul className='space-y-2'>
 						{services.map((s) => (
 							<li key={s.slug}>

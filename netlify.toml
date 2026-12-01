@@ -50,3 +50,13 @@
   to = "/404.html"
   status = 410
   force = true
+
+[[redirects]]
+  from = "/insights/case-studies/client-m"
+  to = "/insights/case-studies/enterprise-campus-bengaluru"
+  status = 301
+
+[[redirects]]
+  from = "/insights/case-studies/client-c"
+  to = "/insights/case-studies/multi-site-enterprise"
+  status = 301

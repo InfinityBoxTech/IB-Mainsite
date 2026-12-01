@@ -7,9 +7,9 @@ import { Button, Container, Label } from '@/components/home/ui';
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/hygiene' },
-	title: 'Hygiene',
+	title: { absolute: 'Hygiene in Commercial Dishwashing: Quality Checks and Lab Testing | InfinityBox' },
 	description:
-		'Every item InfinityBox washes is inspected before it leaves. Water and swab samples are tested regularly by independent laboratories. Test reports on request.',
+		'Every item InfinityBox washes is inspected before it leaves. Water and swab samples are tested regularly by independent laboratories. Reach out to us to know more.',
 };
 
 // Hygiene, Industrial Editorial. Plan agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
@@ -32,7 +32,7 @@ const proof = [
 		n: '03',
 		t: 'Food-contact material testing',
 		meta: 'Tested in 2022',
-		d: 'In 2022, PP plates and containers were tested after 50 and 200 washes by an NABL-accredited independent laboratory. For the parameters tested, overall migration and heavy-metal migration were below the limit of quantification and met the applicable limits under the Food Safety and Standards Regulations, 2011.',
+		d: 'In 2022, PP plates and containers were tested after 50 and 200 washes by an NABL-accredited laboratory (food-contact material test).',
 	},
 ];
 
@@ -47,7 +47,7 @@ export default function Hygiene() {
 					<Label>Hygiene</Label>
 					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Clean you can check.</h1>
 					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-						Every item is inspected before it leaves us. Independent laboratory testing provides additional evidence of the standards we work to.
+						Hygiene in commercial dishwashing starts with checking. Every item is inspected before it leaves us, and independent laboratory testing provides additional evidence of the standards we work to.
 					</p>
 				</Container>
 			</section>

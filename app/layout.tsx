@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Public_Sans } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
+import SiteNav from "@/components/home/SiteNav";
+import SiteFooter from "@/components/home/SiteFooter";
+import { generalSans, inter, plexMono } from "@/app/fonts";
 import LegacyChrome from "@/components/layout/LegacyChrome";
 
 const publicSans = Public_Sans({
@@ -39,17 +40,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://getinfinitybox.com",
     siteName: "InfinityBox",
-    title: "Commercial Dishwashing as a Service in India | InfinityBox",
-    description:
-      "InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Commercial Dishwashing as a Service in India | InfinityBox",
-    description:
-      "InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.",
   },
   robots: {
     index: true,
@@ -124,11 +118,15 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <LegacyChrome>
-          <Header />
+          <div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+            <SiteNav />
+          </div>
         </LegacyChrome>
         <main>{children}</main>
         <LegacyChrome>
-          <Footer />
+          <div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+            <SiteFooter />
+          </div>
         </LegacyChrome>
       </body>
     </html>

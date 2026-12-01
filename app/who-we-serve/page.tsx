@@ -1,55 +1,82 @@
 import type { Metadata } from 'next';
-import WhoWeServeSection from '@/components/sections/WhoWeServeSection';
+import Link from 'next/link';
+import { generalSans, inter, plexMono } from '@/app/fonts';
+import { Button, Container, Label } from '@/components/home/ui';
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/who-we-serve' },
-	title: 'Who We Serve',
+	title: { absolute: 'Commercial Dishwashing for Cafeterias, Hospitals, Campuses and Caterers | InfinityBox' },
 	description:
-		'InfinityBox works with organisations that operate large, high-volume cafeterias where hygiene, compliance, and reliability are critical.',
+		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, colleges, hospitals, caterers and breweries, onsite or offsite.',
 };
+
+const industries = [
+	{
+		t: 'Corporates and tech parks',
+		d: 'Dishwashing for corporate cafeterias and tech parks: onsite in your kitchen, or offsite at our own facilities with used plates, cutlery and glassware collected and returned clean.',
+		href: '/who-we-serve/corporates',
+	},
+	{
+		t: 'Colleges and campuses',
+		d: 'Dishwashing for college and university cafeterias and hostel kitchens, onsite in your kitchen or offsite at our own facilities.',
+		href: '/who-we-serve/education',
+	},
+	{
+		t: 'Hospitals',
+		d: 'Dishwashing for hospital cafeterias and patient kitchens, onsite in your kitchen or offsite at our own facilities.',
+		href: '/who-we-serve/healthcare',
+	},
+	{
+		t: 'Caterers and food service',
+		d: 'Plates, cutlery, glassware, crates and Cambros washed for catering companies and food service operators, onsite or offsite.',
+		href: '/who-we-serve/hospitality',
+	},
+	{
+		t: 'Breweries and industrial',
+		d: 'Bottle washing and palletization for breweries and beverage companies, and dishwashing for factory and plant cafeterias.',
+		href: '/who-we-serve/industrial',
+	},
+];
 
 export default function WhoWeServe() {
 	return (
-		<main className='bg-neutral-50'>
-			{/* Introduction Section */}
-			<section className='relative bg-gradient-to-br from-neutral-50 via-white to-neutral-100 pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden'>
-				{/* Background Pattern */}
-				<div className='absolute inset-0 opacity-[0.03]'>
-					<div
-						className='absolute inset-0'
-						style={{
-							backgroundImage: `radial-gradient(circle at 2px 2px, #059669 1px, transparent 0)`,
-							backgroundSize: '40px 40px',
-						}}
-					/>
-				</div>
-
-				{/* Gradient Overlay */}
-				<div className='absolute inset-0 bg-gradient-to-b from-transparent via-white/50 to-white' />
-
-				<div className='container mx-auto px-6 sm:px-8 md:px-12 relative z-10'>
-					<div className='max-w-4xl mx-auto text-center'>
-						{/* Who We Serve Heading */}
-						<h1 className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-semibold text-neutral-900 tracking-tight leading-[1.1] mb-8 sm:mb-10 md:mb-12'>
-							Who We{' '}
-							<span className='relative inline-block'>
-								<span className='relative z-10 bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 bg-clip-text text-transparent'>
-									Serve
-								</span>
-								<span className='absolute -bottom-2 sm:-bottom-3 md:-bottom-4 left-0 right-0 h-3 sm:h-4 md:h-5 bg-gradient-to-r from-emerald-400/40 via-teal-400/40 to-cyan-400/40 rounded-full origin-center'></span>
-							</span>
-						</h1>
-
-						{/* Description */}
-						<p className='text-lg sm:text-xl md:text-2xl text-neutral-600 leading-relaxed'>
-							InfinityBox works with organisations that operate large, high-volume cafeterias where hygiene, compliance, and reliability are critical. Our systems are designed to perform consistently across scale, peak demand, and regulatory scrutiny.
-						</p>
-					</div>
-				</div>
+		<div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+			<section className='border-b ib-rule'>
+				<Container className='pt-16 pb-16 md:pt-28 md:pb-24'>
+					<Label>Industries</Label>
+					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px]'>Commercial dishwashing for every kind of cafeteria.</h1>
+					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
+						InfinityBox provides dishwashing as a service to organisations that run large, high-volume kitchens and cafeterias, onsite in six Indian cities and offsite in four.
+					</p>
+				</Container>
 			</section>
-
-			{/* Who We Serve Section Component */}
-			<WhoWeServeSection />
-		</main>
+			<section>
+				<Container className='py-16 md:py-24'>
+					<ul className='divide-y ib-rule border-y ib-rule'>
+						{industries.map((i, n) => (
+							<li key={i.href}>
+								<Link href={i.href} className='grid gap-4 py-8 md:grid-cols-12 md:items-baseline hover:bg-[#10251D]/[0.03]'>
+									<span className='ib-label md:col-span-1 text-[#10251D]/50'>{String(n + 1).padStart(2, '0')}</span>
+									<h2 className='md:col-span-4 text-[28px] md:text-[32px] leading-tight'>{i.t}</h2>
+									<p className='md:col-span-6 text-lg leading-relaxed text-[#10251D]/80'>{i.d}</p>
+									<span className='md:col-span-1 md:text-right font-medium underline underline-offset-[6px]'>Read</span>
+								</Link>
+							</li>
+						))}
+					</ul>
+				</Container>
+			</section>
+			<section className='bg-[#10251D] text-white'>
+				<Container className='py-16 md:py-24'>
+					<h2 className='max-w-3xl text-[34px] md:text-[48px] leading-tight'>Tell us about your kitchen.</h2>
+					<p className='mt-4 max-w-xl text-white/70 text-lg'>Get in touch and we will explain how dishwashing as a service would work for you.</p>
+					<div className='mt-8'>
+						<Button href='/contact' tone='green'>
+							Talk to us
+						</Button>
+					</div>
+				</Container>
+			</section>
+		</div>
 	);
 }

@@ -29,6 +29,20 @@ Head office: Hustlehub Tech Park, HSR Layout, Bengaluru, Karnataka 560102. Email
 - [Chennai (onsite)](https://getinfinitybox.com/dishwashing/chennai)
 - [Pune (onsite)](https://getinfinitybox.com/dishwashing/pune)
 
+## Hygiene and sustainability
+
+- [Hygiene: quality checks and lab testing](https://getinfinitybox.com/hygiene)
+- [Sustainability: water, waste and ESG reporting](https://getinfinitybox.com/sustainability)
+
+## Industries
+
+- [Industries overview](https://getinfinitybox.com/who-we-serve)
+- [Corporates and tech parks](https://getinfinitybox.com/who-we-serve/corporates)
+- [Colleges and campuses](https://getinfinitybox.com/who-we-serve/education)
+- [Hospitals](https://getinfinitybox.com/who-we-serve/healthcare)
+- [Caterers and food service](https://getinfinitybox.com/who-we-serve/hospitality)
+- [Breweries and industrial](https://getinfinitybox.com/who-we-serve/industrial)
+
 ## Guides
 
 - [FAQ](https://getinfinitybox.com/faq)
@@ -38,4 +52,5 @@ Head office: Hustlehub Tech Park, HSR Layout, Bengaluru, Karnataka 560102. Email
 ## Company
 
 - [About InfinityBox](https://getinfinitybox.com/about-us)
+- [Team](https://getinfinitybox.com/about-us/leadership)
 - [Contact](https://getinfinitybox.com/contact)

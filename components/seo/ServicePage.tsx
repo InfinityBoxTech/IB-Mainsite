@@ -4,11 +4,18 @@ import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, 
 
 export function serviceMetadata(slug: string): Metadata {
 	const s = services.find((x) => x.slug === slug)!;
+	const TITLES: Record<string, string> = {
+		'plate-and-cutlery-washing': 'Commercial Plate and Cutlery Washing for Cafeterias',
+		'glassware-washing': 'Commercial Glassware Washing for Cafeterias and Campuses',
+		'crate-washing': 'Commercial Crate and Cambro Washing for Caterers',
+		'bottle-washing-and-palletization': 'Commercial Bottle Washing and Palletization for Breweries',
+	};
+	const t = TITLES[s.slug] ?? s.title;
 	return {
-		title: s.title,
+		title: { absolute: `${t} | InfinityBox` },
 		description: s.description,
 		alternates: { canonical: `${SITE_URL}/${s.slug}` },
-		openGraph: { title: `${s.title} | InfinityBox`, description: s.description, url: `${SITE_URL}/${s.slug}` },
+		openGraph: { title: `${t} | InfinityBox`, description: s.description, url: `${SITE_URL}/${s.slug}` },
 	};
 }
 

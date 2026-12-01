@@ -13,9 +13,9 @@ export type TeamMember = {
 export const team: TeamMember[] = [
 	{
 		name: "Shashwat Gangwal",
-		role: "Co-Founder & CEO",
+		role: "Founder & CEO",
 		image: "/images/team/shashwat.webp",
-		summary: "Leads strategy and client partnerships as Co-Founder and CEO.",
+		summary: "Leads strategy and client partnerships as Founder and CEO.",
 		bio: "Shashwat co-founded InfinityBox after working with global sustainability investors, including Sagana and Circulate Capital, on businesses addressing plastic waste in oceans and landfills. As CEO, he leads strategy and client partnerships, and is accountable for the service delivered to every client.",
 		linkedin: "https://www.linkedin.com/in/shashwat-gangwal-infinitybox/",
 		email: "shashwat@getinfinitybox.com",

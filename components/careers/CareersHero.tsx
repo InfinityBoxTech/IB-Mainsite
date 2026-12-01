@@ -86,7 +86,7 @@ export default function CareersHero() {
 					>
 						{[
 							{ value: '6', label: 'Cities' },
-							{ value: '4L+', label: 'Items Washed a Day' },
+							{ value: '4 lakh+', label: 'Items Washed a Day' },
 						].map((stat, index) => (
 							<div key={index} className='text-center'>
 								<div className='text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1'>

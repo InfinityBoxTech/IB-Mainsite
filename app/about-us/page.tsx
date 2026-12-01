@@ -10,7 +10,7 @@ import { team } from '@/data/team';
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/about-us' },
-	title: 'About Us',
+	title: { absolute: 'About InfinityBox: Commercial Dishwashing as a Service, Bengaluru | InfinityBox' },
 	description:
 		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 };

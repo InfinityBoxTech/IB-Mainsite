@@ -53,7 +53,7 @@ const models = [
 
 const wash = [
 	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: '', href: '/plate-and-cutlery-washing' },
-	{ n: '02', t: 'Glassware', d: 'For cafeterias, campuses and large events.', img: '', href: '/glassware-washing' },
+	{ n: '02', t: 'Glassware', d: 'For cafeterias and campuses.', img: '', href: '/glassware-washing' },
 	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: '', href: '/crate-washing' },
 	{
 		n: '04',
