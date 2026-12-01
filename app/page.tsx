@@ -51,9 +51,9 @@ const models = [
 ];
 
 const wash = [
-	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: '', href: '/plate-and-cutlery-washing' },
+	{ n: '01', t: 'Plates and cutlery', d: 'For corporate cafeterias, tech parks, hospitals and colleges.', img: 'plate-racks', href: '/plate-and-cutlery-washing' },
 	{ n: '02', t: 'Glassware', d: 'For cafeterias and campuses.', img: '', href: '/glassware-washing' },
-	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: '', href: '/crate-washing' },
+	{ n: '03', t: 'Cambros and crates', d: 'For corporate catering companies.', img: 'cambros-rows', href: '/crate-washing' },
 	{
 		n: '04',
 		t: 'Bottles',
@@ -69,23 +69,26 @@ export default function Home() {
 			<SiteNav />
 
 			{/* 02 Hero */}
-			<section>
-				<Container className='grid gap-10 pt-12 pb-16 md:pt-20 md:pb-24 lg:grid-cols-12 lg:items-end'>
+			<section className='relative overflow-hidden bg-[#10251D] text-white'>
+				<div aria-hidden='true' className='pointer-events-none absolute -left-40 -top-40 h-[520px] w-[520px] rounded-full bg-[#4FD618]/15 blur-3xl' />
+				<Container className='relative grid gap-10 pt-12 pb-16 md:pt-20 md:pb-24 lg:grid-cols-12 lg:items-end'>
 					<div className='lg:col-span-7'>
-						<Label>The work behind every meal</Label>
-						<h1 className='mt-6 text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Hygienic dishwashing, handled.</h1>
-						<p className='mt-8 max-w-xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
+						<Label className='text-[#4FD618]'>The work behind every meal</Label>
+						<h1 className='mt-6 text-[48px] leading-[1.0] md:text-[84px] xl:text-[104px]'>
+							Hygienic dishwashing, <span className='text-[#4FD618]'>handled.</span>
+						</h1>
+						<p className='mt-8 max-w-xl text-lg md:text-xl leading-relaxed text-white/80'>
 							InfinityBox runs commercial dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities, offsite
 							in four.
 						</p>
 						<div className='mt-10 flex flex-wrap items-center gap-x-8 gap-y-4'>
-							<Button href='/contact'>Discuss your dishwashing requirements</Button>
-							<TextLink href='#models'>Explore our service models</TextLink>
+							<Button href='/contact' tone='green'>Discuss your dishwashing requirements</Button>
+							<TextLink href='#models' light>Explore our service models</TextLink>
 						</div>
 					</div>
 					<figure className='lg:col-span-5'>
 						<HeroVideo />
-						<figcaption className='mt-3 flex justify-between text-[#10251D]/70'>
+						<figcaption className='mt-3 flex justify-between text-white/70'>
 							<Label>Our own facility</Label>
 							<Label>Washed and ready</Label>
 						</figcaption>
@@ -117,12 +120,12 @@ export default function Home() {
 			</section>
 
 			{/* 03b Scale */}
-			<section className='border-y ib-rule'>
+			<section className='bg-[#4FD618] text-[#10251D]'>
 				<Container className='grid md:grid-cols-3'>
 					{scale.map((f, i) => (
-						<Reveal key={f.l} delay={i * 120} className={`py-8 md:py-10 ${i ? 'border-t md:border-t-0 md:border-l ib-rule md:pl-10' : ''}`}>
-							<p className='ib-display text-[64px] md:text-[96px] leading-none font-semibold tracking-[-0.04em]'>{f.v}</p>
-							<Label className='block mt-4 text-[#10251D]/70'>{f.l}</Label>
+						<Reveal key={f.l} delay={i * 120} className={`py-10 md:py-14 ${i ? 'border-t md:border-t-0 md:border-l border-[#10251D]/25 md:pl-10' : ''}`}>
+							<p className='ib-display text-[72px] md:text-[120px] leading-none font-semibold tracking-[-0.045em]'>{f.v}</p>
+							<Label className='block mt-4 text-[#10251D]/80'>{f.l}</Label>
 						</Reveal>
 					))}
 				</Container>
@@ -130,8 +133,8 @@ export default function Home() {
 
 			{/* 04 Service models */}
 			<section id='models' className='scroll-mt-20'>
-				<Container className='py-24 md:py-32'>
-					<div className='grid gap-6 lg:grid-cols-12 mb-12 md:mb-16'>
+				<Container className='py-16 md:py-24'>
+					<div className='grid gap-6 lg:grid-cols-12 mb-10 md:mb-12'>
 						<Label className='lg:col-span-3 pt-3'>Two service models</Label>
 						<h2 className='lg:col-span-9 text-[34px] md:text-[56px] leading-[1.05]'>Two ways to run your dishwashing.</h2>
 					</div>
@@ -175,7 +178,7 @@ export default function Home() {
 
 			{/* 05 What we wash */}
 			<section className='bg-[#10251D] text-white'>
-				<Container className='py-24 md:py-32'>
+				<Container className='py-16 md:py-24'>
 					<div className='grid gap-6 lg:grid-cols-12 mb-12'>
 						<Label className='lg:col-span-3 pt-3 text-white/60'>What we wash</Label>
 						<h2 className='lg:col-span-9 text-[34px] md:text-[56px] leading-[1.05]'>The items behind every food service operation.</h2>
@@ -191,7 +194,7 @@ export default function Home() {
 									<span className={`col-span-12 text-white/70 leading-relaxed ${w.img ? 'md:col-span-4' : 'md:col-span-7'}`}>{w.d}</span>
 									{w.img && (
 										<span className='hidden md:block md:col-span-3'>
-											<img src={`/images/ops/${w.img}-sm.webp`} alt='' loading='lazy' className='aspect-[3/2] w-full object-cover' />
+											<img src={`/images/ops/${w.img}-sm.webp`} alt='' loading='lazy' className='aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]' />
 										</span>
 									)}
 								</Link>
@@ -218,8 +221,8 @@ export default function Home() {
 			</section>
 
 			{/* 07 Documented results */}
-			<section>
-				<Container className='py-24 md:py-32 grid gap-10 lg:grid-cols-12'>
+			<section className='bg-[#E3F5D3]'>
+				<Container className='py-16 md:py-24 grid gap-10 lg:grid-cols-12'>
 					<div className='lg:col-span-3'>
 						<Label>Documented results</Label>
 						<p className='mt-6'>
@@ -268,10 +271,12 @@ export default function Home() {
 
 			{/* 08 Sustainability teaser */}
 			<section className='border-t ib-rule'>
-				<Container className='py-20 grid gap-6 lg:grid-cols-12'>
+				<Container className='py-16 md:py-20 grid gap-6 lg:grid-cols-12'>
 					<Label className='lg:col-span-3 pt-2'>Sustainability</Label>
 					<div className='lg:col-span-9 grid gap-6 md:grid-cols-2 md:items-end'>
-						<p className='ib-display text-[36px] md:text-[48px] leading-[1.05] font-semibold tracking-[-0.03em]'>Up to 30% water and energy saving.</p>
+						<p className='ib-display text-[40px] md:text-[64px] leading-[1.0] font-semibold tracking-[-0.035em]'>
+							Up to <span className='text-[#2E8F0C]'>30%</span> water and energy saving.
+						</p>
 						<div>
 							<p className='text-[#10251D]/80 leading-relaxed'>
 								Clients can use our sustainability report for their ESG reporting. The numbers come from our internal calculations, using methods certified
