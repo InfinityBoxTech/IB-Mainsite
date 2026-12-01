@@ -5,7 +5,7 @@ export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/about-us/careers' },
 	title: 'Careers',
 	description:
-		'Join the movement. Build the infrastructure of tomorrow. Explore open positions at InfinityBox.',
+		'Careers at InfinityBox, a commercial dishwashing as a service company in Bengaluru. Explore open positions across operations, sales and technology.',
 };
 
 export default function Careers() {

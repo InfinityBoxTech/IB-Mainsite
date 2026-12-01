@@ -14,14 +14,14 @@ export default function ContactInfo() {
 					transition={{ duration: 0.6 }}
 				>
 					<h1 className='text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight'>
-						Speak With an <br />
-						<span className='text-emerald-400'>Operations Specialist</span>
+						Speak with our <br />
+						<span className='text-emerald-400'>dishwashing team</span>
 					</h1>
 					<p className='text-lg text-emerald-50 max-w-md leading-relaxed mb-4'>
-						Our team works with enterprise clients across India to assess cafeteria hygiene, sustainability, and operational requirements. Every conversation is confidential, practical, and focused on understanding your operating environment before proposing solutions.
+						InfinityBox provides commercial dishwashing as a service for cafeterias across India. Our team works with enterprise clients to understand your cafeteria's dishwashing needs. Every conversation is confidential and practical.
 					</p>
 					<p className='text-base text-emerald-100/80 max-w-md leading-relaxed'>
-						Whether you are evaluating a new partner or rethinking existing operations, we are here to help.
+						Whether you are evaluating a new partner or rethinking in-house dishwashing, we are here to help.
 					</p>
 				</motion.div>
 			</div>
@@ -37,8 +37,8 @@ export default function ContactInfo() {
 				/>
 				<ContactCard
 					icon={<MapPin className='w-6 h-6' />}
-					label='Visit HQ'
-					value='Bangalore, Karnataka, India'
+					label='Head office'
+					value='Hustlehub Tech Park, HSR Layout, Bengaluru 560102'
 					delay={0.2}
 				/>
 			</div>

@@ -4,13 +4,27 @@ import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, 
 
 export function serviceMetadata(slug: string): Metadata {
 	const s = services.find((x) => x.slug === slug)!;
+	const TITLES: Record<string, string> = {
+		'plate-and-cutlery-washing': 'Commercial Plate and Cutlery Washing for Cafeterias',
+		'glassware-washing': 'Commercial Glassware Washing for Cafeterias and Campuses',
+		'crate-washing': 'Commercial Crate and Cambro Washing for Caterers',
+		'bottle-washing-and-palletization': 'Commercial Bottle Washing and Palletization for Breweries',
+	};
+	const t = TITLES[s.slug] ?? s.title;
 	return {
-		title: s.title,
+		title: { absolute: `${t} | InfinityBox` },
 		description: s.description,
 		alternates: { canonical: `${SITE_URL}/${s.slug}` },
-		openGraph: { title: `${s.title} | InfinityBox`, description: s.description, url: `${SITE_URL}/${s.slug}` },
+		openGraph: { title: `${t} | InfinityBox`, description: s.description, url: `${SITE_URL}/${s.slug}` },
 	};
 }
+
+
+// Photos from our own facility footage; services without matching footage keep the plain hero.
+const SERVICE_IMAGES: Record<string, string | undefined> = {
+	'plate-and-cutlery-washing': 'plate-racks',
+	'crate-washing': 'cambros-rows',
+};
 
 export default function ServicePage({ slug }: { slug: string }) {
 	const s = services.find((x) => x.slug === slug)!;
@@ -29,7 +43,7 @@ export default function ServicePage({ slug }: { slug: string }) {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: s.name, path: `/${s.slug}` }])} />
-			<PageHero eyebrow='Dishwashing as a service' title={s.h1}>
+			<PageHero eyebrow='Dishwashing as a service' title={s.h1} image={SERVICE_IMAGES[s.slug]}>
 				{s.intro.map((p) => (
 					<p key={p}>{p}</p>
 				))}

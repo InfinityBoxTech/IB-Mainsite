@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/contact' },
-  title: "Contact",
+  title: { absolute: "Contact InfinityBox for Commercial Dishwashing | InfinityBox" },
   description:
-    "Get in touch with InfinityBox to discuss solutions for your operations infrastructure. Sales, partnerships, and careers enquiries.",
+    "Contact InfinityBox to talk about commercial dishwashing as a service for your cafeteria, campus or catering operation. Sales, partnerships and careers enquiries.",
 };
 
 export default function ContactLayout({

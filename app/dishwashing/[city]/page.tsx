@@ -4,6 +4,16 @@ import { notFound } from 'next/navigation';
 import { OFFSITE_CITIES, SITE_URL, cities, listJoin } from '@/data/dishwashing';
 import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, breadcrumbs, provider } from '@/components/seo/InfoPage';
 
+
+const CITY_IMAGES: Record<string, string> = {
+	bangalore: 'cambros-rows',
+	hyderabad: 'cambros-close',
+	mumbai: 'plate-racks',
+	ncr: 'cambros-rows',
+	chennai: 'cambros-close',
+	pune: 'plate-racks',
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -66,6 +76,7 @@ export default async function CityPage({ params }: Props) {
 				])}
 			/>
 			<PageHero
+				image={CITY_IMAGES[c.slug]}
 				eyebrow={`Dishwashing as a service in ${c.name}`}
 				title={`Commercial dishwashing services in ${searchWord}`}
 			>
@@ -75,7 +86,7 @@ export default async function CityPage({ params }: Props) {
 				</p>
 				{c.offsite ? (
 					<p>
-						Our offsite service collects used plates, cutlery and glassware, washes them at our own facilities in {c.name}{' '}
+						Our offsite service collects used plates, cutlery and glassware, washes them at our own {c.name === 'Bengaluru' ? 'facilities' : 'facility'} in {c.name}{' '}
 						and returns them clean. Our onsite service runs dishwashing inside your kitchen.
 					</p>
 				) : (

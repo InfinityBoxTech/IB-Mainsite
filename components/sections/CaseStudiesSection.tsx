@@ -21,7 +21,7 @@ import Badge from '@/components/ui/Badge';
 
 const caseStudies = [
 	{
-		title: 'Client M',
+		title: 'Enterprise campus, Bengaluru',
 		industry: 'Global Technology / Services',
 		location: 'Bangalore',
 		serviceModel: 'Offsite Centralized',
@@ -40,7 +40,7 @@ const caseStudies = [
 			},
 			{
 				label: 'Water Saved',
-				value: '900K',
+				value: '9 lakh',
 				subValue: 'litres annually',
 				icon: Droplet,
 				color: 'from-blue-500 to-cyan-500',
@@ -58,14 +58,14 @@ const caseStudies = [
 			},
 		],
 		description:
-			'Offsite dishwashing for a Bengaluru campus: 30% lower dishwashing cost and 900,000 litres of water saved a year.',
-		href: '/insights/case-studies/client-m',
+			'Offsite dishwashing for a Bengaluru campus: 30% lower dishwashing cost and 9 lakh litres of water saved a year.',
+		href: '/insights/case-studies/enterprise-campus-bengaluru',
 		gradient: 'from-emerald-500 via-teal-500 to-cyan-500',
 		accentColor: 'emerald',
 		cardTheme: 'emerald',
 	},
 	{
-		title: 'Client C',
+		title: 'Multi-site enterprise, 13 locations',
 		industry: 'Global Technology & Services',
 		location: '13 locations',
 		serviceModel: '13 Locations',
@@ -84,7 +84,7 @@ const caseStudies = [
 			},
 			{
 				label: 'Water Saved',
-				value: '1.5M',
+				value: '15 lakh',
 				subValue: 'litres annually',
 				icon: Droplet,
 				color: 'from-blue-500 to-cyan-500',
@@ -102,7 +102,7 @@ const caseStudies = [
 		},
 		description:
 			'Offsite dishwashing across 13 locations, reducing costs and water use.',
-		href: '/insights/case-studies/client-c',
+		href: '/insights/case-studies/multi-site-enterprise',
 		gradient: 'from-blue-500 via-indigo-500 to-purple-500',
 		accentColor: 'blue',
 		cardTheme: 'blue',
@@ -445,7 +445,7 @@ function CaseStudyCard({ study, index }: { study: typeof caseStudies[0]; index: 
 								</div>
 							)}
 
-							{/* Operational Scale (for Client C) */}
+							{/* Operational Scale (multi-site enterprise) */}
 							{study.operationalScale && (
 								<div className='space-y-3'>
 									<div className='text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3 flex items-center gap-2'>

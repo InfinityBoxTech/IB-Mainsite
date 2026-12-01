@@ -24,7 +24,7 @@ const footerLinks = {
 	company: [
 		{ name: 'About Us', href: '/about-us' },
 		{ name: 'Our Philosophy', href: '/about-us/philosophy' },
-		{ name: 'Sustainability', href: '/about-us/sustainability' },
+		{ name: 'Sustainability', href: '/sustainability' },
 		{ name: 'Leadership', href: '/about-us/leadership' },
 		{ name: 'Careers', href: '/about-us/careers' },
 	],
@@ -49,7 +49,7 @@ const contactInfo = [
 
 export default function Footer() {
 	return (
-		<footer className='relative bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-900 text-neutral-300 overflow-hidden'>
+		<footer id='site-footer' className='relative bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-900 text-neutral-300 overflow-hidden'>
 			{/* Background Grid Pattern */}
 			<div className='absolute inset-0 opacity-5'>
 				<div

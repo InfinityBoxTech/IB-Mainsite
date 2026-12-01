@@ -116,13 +116,15 @@ export default function JobListings() {
 					</div>
 				) : error ? (
 					<div className='flex flex-col items-center justify-center py-20 text-neutral-500'>
-						<p className='text-red-500 mb-4'>{error}</p>
-						<button
-							onClick={() => window.location.reload()}
-							className='px-6 py-3 bg-neutral-100 hover:bg-neutral-200 rounded-xl font-medium transition-colors'
+						<p className='text-neutral-700 mb-4 text-center'>Our open roles are listed on LinkedIn.</p>
+						<a
+							href='https://www.linkedin.com/company/infinitybox/jobs/'
+							target='_blank'
+							rel='noopener noreferrer'
+							className='px-7 py-3 bg-neutral-900 text-white hover:bg-neutral-700 rounded-xl font-medium transition-colors'
 						>
-							Try again
-						</button>
+							See open roles on LinkedIn
+						</a>
 					</div>
 				) : (
 					<>

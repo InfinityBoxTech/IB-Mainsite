@@ -58,16 +58,16 @@ export const services: Service[] = [
 		shortName: 'Glassware',
 		title: 'Glassware Washing Service',
 		description:
-			'Outsourced glassware washing for corporate cafeterias, campuses and large events. Onsite in six cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
+			'Outsourced glassware washing for corporate cafeterias and campuses. Onsite in six cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 		h1: 'Glassware washing',
 		intro: [
-			'InfinityBox washes glasses and glassware for corporate cafeterias, campuses and large events, as part of our dishwashing as a service.',
+			'InfinityBox washes glasses and glassware for corporate cafeterias and campuses, as part of our dishwashing as a service.',
 			'We wash onsite at your site, or offsite at our own facilities, and bring everything back clean.',
 		],
 		listHeading: 'Why companies choose us',
 		points: [
 			'One accountable partner runs your glass washing, so you don’t manage a washing team',
-			'One partner for daily cafeterias and high-volume events',
+			'One partner for daily cafeterias and high-volume campuses',
 			'Up to 30% water and energy saving',
 		],
 		proof: 'For one large tech client, we wash 50,000 glasses a day.',
@@ -127,7 +127,7 @@ export const cities: City[] = [
 		searchName: 'Bangalore (Bengaluru)',
 		offsite: true,
 		proof:
-			'An enterprise cafeteria client in Bengaluru recorded a 30% reduction in dishwashing costs, 900,000 litres of water saved a year and 41,000 kg less waste after moving to InfinityBox.',
+			'An enterprise cafeteria client in Bengaluru recorded a 30% reduction in dishwashing costs, 9 lakh litres of water saved a year and 41,000 kg less waste after moving to InfinityBox.',
 	},
 	{ slug: 'hyderabad', name: 'Hyderabad', searchName: 'Hyderabad', offsite: true },
 	{ slug: 'mumbai', name: 'Mumbai', searchName: 'Mumbai', offsite: true },

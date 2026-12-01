@@ -27,7 +27,7 @@ export default function DishwashingCities() {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: 'Dishwashing by city', path: '/dishwashing' }])} />
-			<PageHero eyebrow='Dishwashing as a service' title='Commercial dishwashing services by city'>
+			<PageHero eyebrow='Dishwashing as a service' title='Commercial dishwashing services by city' image='cambros-rows'>
 				<p>
 					InfinityBox runs onsite dishwashing in six cities in India, and offsite dishwashing at our own facilities in four
 					of them.

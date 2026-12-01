@@ -18,7 +18,7 @@ const costs = [
 	['Water and power', 'Paid for every wash cycle, every day'],
 	['Detergents', 'Buying and stocking cleaning supplies'],
 	['Space', 'A wash area inside your kitchen or cafeteria'],
-	['Hygiene and compliance', 'Checks, audits and fixing issues when they come up'],
+	['Hygiene checks', 'Quality checks and fixing issues when they come up'],
 ];
 
 export default function InHouseVsOutsourced() {
@@ -38,7 +38,7 @@ export default function InHouseVsOutsourced() {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: 'In-house vs outsourced dishwashing', path: '/in-house-vs-outsourced-dishwashing' }])} />
-			<PageHero eyebrow='Cost guide' title='In-house vs outsourced dishwashing: what it really costs'>
+			<PageHero eyebrow='Cost guide' title='In-house vs outsourced dishwashing: what it really costs' image='plate-racks'>
 				<p>A dishwashing machine is only one part of the cost of washing in-house. These are the costs most sites carry.</p>
 			</PageHero>
 			<Section title='The costs of washing in-house'>
@@ -60,6 +60,7 @@ export default function InHouseVsOutsourced() {
 						</tbody>
 					</table>
 				</div>
+				<p className='mt-4 text-sm text-neutral-600'>Your food business stays responsible for its own FSSAI compliance. Our service supports your hygiene requirements.</p>
 			</Section>
 			<Section title='What changes with dishwashing as a service'>
 				<CheckList
