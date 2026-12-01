@@ -28,8 +28,7 @@ const scale = [
 
 const proof = [
 	{ t: 'Every item checked before it leaves', d: 'A dedicated quality check', href: '/hygiene#inspection' },
-	{ t: 'Water and swab tests by independent labs', d: 'Tested regularly', href: '/hygiene#independent-testing' },
-	{ t: 'PP plates and containers tested after 50 and 200 washes', d: 'NABL-accredited food-contact material test, 2022', href: '/hygiene#material-testing' },
+	{ t: 'Hygiene tests certified by TÜV', d: 'Anti-microbial, migration and water testing, among others', href: '/hygiene#independent-testing' },
 ];
 
 const models = [

@@ -9,11 +9,11 @@ export const metadata: Metadata = {
 	alternates: { canonical: 'https://getinfinitybox.com/hygiene' },
 	title: { absolute: 'Hygiene in Commercial Dishwashing: Quality Checks and Lab Testing | InfinityBox' },
 	description:
-		'Every item InfinityBox washes is inspected before it leaves. Water and swab samples are tested regularly by independent laboratories. Reach out to us to know more.',
+		'Every item InfinityBox washes is inspected before it leaves. Our hygiene tests are certified by TÜV, including anti-microbial, migration and water testing. Reach out to us to know more.',
 };
 
 // Hygiene, Industrial Editorial. Plan agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
-// Keep the three kinds of evidence distinct: internal inspection, independent hygiene testing, food-contact material testing.
+// Two kinds of evidence: internal inspection and TÜV-certified hygiene testing (anti-microbial, migration, water, among others).
 const proof = [
 	{
 		id: 'inspection',
@@ -24,15 +24,8 @@ const proof = [
 	{
 		id: 'independent-testing',
 		n: '02',
-		t: 'Independent testing',
-		d: 'Water and swab samples are tested regularly by independent laboratories, providing an additional check on hygiene standards.',
-	},
-	{
-		id: 'material-testing',
-		n: '03',
-		t: 'Food-contact material testing',
-		meta: 'Tested in 2022',
-		d: 'In 2022, PP plates and containers were tested after 50 and 200 washes by an NABL-accredited laboratory (food-contact material test).',
+		t: 'TÜV-certified testing',
+		d: 'Our hygiene tests are certified by TÜV, including anti-microbial testing, migration testing and water testing, among others.',
 	},
 ];
 
@@ -47,12 +40,12 @@ export default function Hygiene() {
 					<Label>Hygiene</Label>
 					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Clean you can check.</h1>
 					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-						Hygiene in commercial dishwashing starts with checking. Every item is inspected before it leaves us, and independent laboratory testing provides additional evidence of the standards we work to.
+						Hygiene in commercial dishwashing starts with checking. Every item is inspected before it leaves us, and TÜV-certified hygiene testing provides additional evidence of the standards we work to.
 					</p>
 				</Container>
 			</section>
 
-			{/* 02 Three kinds of evidence */}
+			{/* 02 Two kinds of evidence */}
 			<section>
 				<Container className='py-24 md:py-32'>
 					<Label>The evidence</Label>
@@ -63,7 +56,6 @@ export default function Hygiene() {
 									<p className='ib-label lg:col-span-2 pt-2 text-[#10251D]/60'>{p.n}</p>
 									<div className='lg:col-span-4'>
 										<h2 className='text-[30px] md:text-[40px] leading-[1.05]'>{p.t}</h2>
-										{p.meta && <p className='ib-label mt-3 inline-block bg-[#10251D] px-2 py-1 text-white'>{p.meta}</p>}
 									</div>
 									<p className='lg:col-span-6 text-lg leading-relaxed text-[#10251D]/85'>{p.d}</p>
 								</Reveal>
