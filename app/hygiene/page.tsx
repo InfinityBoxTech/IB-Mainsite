@@ -40,7 +40,7 @@ export default function Hygiene() {
 					<Label>Hygiene</Label>
 					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Clean you can check.</h1>
 					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-						Hygiene in commercial dishwashing starts with checking. Every item is inspected before it leaves us, and TÜV-certified hygiene testing provides additional evidence of the standards we work to.
+						Hygiene in commercial dishwashing starts with checking. Every item is inspected before it leaves us, and TÜV-certified testing provides additional evidence of the standards we work to.
 					</p>
 				</Container>
 			</section>
