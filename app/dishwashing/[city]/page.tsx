@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { OFFSITE_CITIES, SITE_URL, cities, listJoin } from '@/data/dishwashing';
-import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, breadcrumbs, provider } from '@/components/seo/InfoPage';
+import { CheckList, ContactCTA, JsonLd, PageHero, PhotoBreak, Proof, RelatedLinks, Section, breadcrumbs, provider } from '@/components/seo/InfoPage';
 
 
 const CITY_IMAGES: Record<string, string> = {
@@ -140,6 +140,7 @@ export default async function CityPage({ params }: Props) {
 				</p>
 				{c.proof && <Proof text={c.proof} />}
 			</Section>
+			<PhotoBreak img='lids-wide' alt='Washed Cambro lids at one of our facilities' title='Every item checked before it leaves.' text='A dedicated quality check.' />
 			<RelatedLinks />
 			<ContactCTA text={`Tell us about your site in ${c.name} and we will come back with the right model for you.`} />
 		</div>
