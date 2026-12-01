@@ -194,7 +194,7 @@ export default function Home() {
 									<span className={`col-span-12 text-white/70 leading-relaxed ${w.img ? 'md:col-span-4' : 'md:col-span-7'}`}>{w.d}</span>
 									{w.img && (
 										<span className='hidden md:block md:col-span-3'>
-											<img src={`/images/ops/${w.img}-sm.webp`} alt='' loading='lazy' className='aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]' />
+											<img src={`/images/ops/${w.img}-sm.webp`} alt='' loading='lazy' className='aspect-[3/2] w-full object-cover object-left transition-transform duration-500 group-hover:scale-[1.03]' />
 										</span>
 									)}
 								</Link>
