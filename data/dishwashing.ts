@@ -47,7 +47,7 @@ export const services: Service[] = [
 			'One accountable partner runs your dishwashing, so you don’t manage a washing team',
 			'One partner for dishwashing across your sites in our service cities',
 			'Up to 30% water and energy saving',
-			'4 lakh+ items a day across six cities',
+			'4 lakh+ items a day',
 		],
 		proof:
 			'For one large tech client with 13 locations and 25,000+ employees, we wash 14,000 plates and 50,000 glasses a day.',

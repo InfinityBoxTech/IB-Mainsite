@@ -80,7 +80,7 @@ export default function RootLayout({
               foundingDate: "2019",
               email: "admin@getinfinitybox.com",
               description:
-                "InfinityBox Private Limited is a Bengaluru-headquartered commercial dishwashing service provider founded in 2019. It provides outsourced onsite and offsite dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies, washing 4 lakh+ items a day across Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune. Services include plate and cutlery washing, glassware washing, crate and Cambro washing, and bottle washing and palletization.",
+                "InfinityBox Private Limited is a Bengaluru-headquartered commercial dishwashing service provider founded in 2019. It provides outsourced onsite and offsite dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and catering companies, washing 4 lakh+ items a day, with onsite dishwashing in Bengaluru, Hyderabad, Mumbai, Delhi NCR, Chennai and Pune, and offsite dishwashing in Bengaluru, Hyderabad, Mumbai and Delhi NCR. Services include plate and cutlery washing, glassware washing, crate and Cambro washing, and bottle washing and palletization.",
               address: {
                 "@type": "PostalAddress",
                 streetAddress:

@@ -28,8 +28,7 @@ export default function DishwashingAsAService() {
 				</p>
 				<p>
 					Our onsite service manages dishwashing inside your kitchen. Our offsite service collects used plates, cutlery and
-					glassware, washes them at our own facilities and returns them clean. We handle 4 lakh+ items a day across six
-					Indian cities.
+					glassware, washes them at our own facilities and returns them clean. We handle 4 lakh+ items a day.
 				</p>
 			</PageHero>
 			<Section title='Onsite or offsite: which model fits you?'>
@@ -82,7 +81,7 @@ export default function DishwashingAsAService() {
 						'One accountable partner runs your dishwashing, so you don’t manage a washing team',
 						'One partner for dishwashing across your sites in our service cities',
 						'Up to 30% water and energy saving',
-						'4 lakh+ items a day across six cities',
+						'4 lakh+ items a day',
 					]}
 				/>
 				<p className='text-base text-neutral-600'>

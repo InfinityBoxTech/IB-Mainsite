@@ -164,8 +164,12 @@ export default function JobListings() {
 									No open positions right now
 								</h3>
 								<p className='text-neutral-600 max-w-md mx-auto'>
-									We&apos;re always looking for exceptional talent. Drop us your
-									resume and we&apos;ll reach out when something opens up.
+									We&apos;re always looking for exceptional talent. Send your
+									resume to{' '}
+									<a href='mailto:hiring@getinfinitybox.com' className='text-emerald-700 hover:underline'>
+										hiring@getinfinitybox.com
+									</a>{' '}
+									and we&apos;ll reach out when something opens up.
 								</p>
 							</div>
 						)}
