@@ -1,5 +1,6 @@
 'use client';
 
+import ApplyForm from './ApplyForm';
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
@@ -293,34 +294,30 @@ export default function JobDetailPanel({ job, onClose }: JobDetailPanelProps) {
 											</ul>
 										</div>
 									)}
+
+									{/* Application form */}
+									<div className='mb-4'>
+										<ApplyForm roleTitle={jobDetail.title} roleLocation={jobDetail.location || ''} roleSlug={jobDetail.slug} />
+									</div>
 								</>
 							) : null}
 						</div>
 
-						{/* Footer Note */}
-						<div className='flex-shrink-0 border-t border-neutral-200 px-6 sm:px-8 py-6 bg-neutral-50'>
-							<div className='text-center'>
-								<p className='text-neutral-900 font-medium text-sm sm:text-base mb-1'>
-									Email your CV with &ldquo;{job.title} – {(job.location || '').split(/[,(]/)[0].trim()}&rdquo; in the subject line
+						{/* Footer */}
+						<div className='flex-shrink-0 border-t border-neutral-200 px-6 sm:px-8 py-4 bg-neutral-50'>
+							<div className='flex flex-col sm:flex-row items-center justify-between gap-3'>
+								<p className='text-neutral-600 text-xs sm:text-sm text-center sm:text-left'>
+									Or email your CV to{' '}
+									<a href='mailto:hiring@getinfinitybox.com' className='text-emerald-600 font-medium underline'>hiring@getinfinitybox.com</a>
+									{' '}with the role in the subject line.
 								</p>
-								<p className='text-neutral-600 text-sm sm:text-base'>
-									<a
-										href={`mailto:hiring@getinfinitybox.com?cc=sunita@getinfinitybox.com&subject=${encodeURIComponent(`Application: ${job.title} – ${(job.location || '').split(/[,(]/)[0].trim()}`)}`}
-										className='text-emerald-600 hover:text-emerald-700 font-medium underline'
-									>
-										hiring@getinfinitybox.com
-									</a>{' '}
-									or{' '}
-									<a
-										href={`mailto:sunita@getinfinitybox.com?subject=${encodeURIComponent(`Application: ${job.title} – ${(job.location || '').split(/[,(]/)[0].trim()}`)}`}
-										className='text-emerald-600 hover:text-emerald-700 font-medium underline'
-									>
-										sunita@getinfinitybox.com
-									</a>
-								</p>
-								<p className='text-neutral-500 text-xs sm:text-sm mt-2'>
-									Add one paragraph on the hardest thing you have owned end to end.
-								</p>
+								<button
+									type='button'
+									onClick={() => document.getElementById('apply')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+									className='w-full sm:w-auto rounded-xl bg-emerald-600 px-6 py-3 font-semibold text-white hover:bg-emerald-700'
+								>
+									Apply now
+								</button>
 							</div>
 						</div>
 					</motion.div>
