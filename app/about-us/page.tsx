@@ -15,8 +15,9 @@ export const metadata: Metadata = {
 		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 };
 
-// Investors named on the About page. Publicly reported backers; confirmed by Shashwat before going live.
-const investors = ['Rainmatter', 'WEH Ventures', 'Capital-A', 'AAR EM Ventures', 'Kolte Patil Family Office'];
+// Investors named on the About page, as listed by Shashwat on 3 Dec 2026.
+const investors = ['Rainmatter', 'Capital A', 'WEH Ventures', 'Spectrum Impact', 'EIC, Japan'];
+const angels = ['Dhyanesh Shah (Mosaic)', 'Sachin Oswal'];
 
 // About, Industrial Editorial. Spec agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
 export default function AboutUs() {
@@ -129,6 +130,12 @@ export default function AboutUs() {
 								{name}
 							</li>
 						))}
+						<li className='pt-8'>
+							<Label>Angel investors</Label>
+							<p className='mt-3 text-xl md:text-2xl leading-snug' style={{ fontFamily: 'var(--font-gs)' }}>
+								{angels.join(', ')}
+							</p>
+						</li>
 					</ul>
 				</Container>
 			</section>
