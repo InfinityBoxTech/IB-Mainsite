@@ -1,10 +1,11 @@
 import { MetadataRoute } from "next";
 import { caseStudies } from "@/data/caseStudies";
 import { cities, services } from "@/data/dishwashing";
+import { contentPages } from "@/data/contentPages";
 
 export const dynamic = "force-static";
 
-const LAST_UPDATED = new Date("2026-11-28");
+const LAST_UPDATED = new Date("2026-12-04");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://getinfinitybox.com";
@@ -35,12 +36,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/who-we-serve/healthcare",
     "/who-we-serve/education",
     "/who-we-serve/industrial",
+    ...contentPages.filter((p) => p.kind === "audience").map((p) => p.path),
     "/about-us",
     "/about-us/philosophy",
     "/sustainability",
     "/hygiene",
     "/about-us/leadership",
     "/about-us/careers",
+    "/insights/blogs",
+    ...contentPages.filter((p) => p.kind === "blog").map((p) => p.path),
     "/insights/case-studies",
     ...caseStudies.map((c) => `/insights/case-studies/${c.slug}`),
     "/contact",

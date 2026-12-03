@@ -175,6 +175,21 @@ export function RelatedLinks() {
 								Dishwashing as a service: offsite and onsite
 							</Link>
 						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/insights/tax-free-meal-limit-200-cost-per-plate'>
+								The ₹200 tax-free meal limit and cost per plate
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/insights/pune-water-cut-canteen-dishwashing'>
+								Pune&apos;s water cut and dishwashing water
+							</Link>
+						</li>
+						<li>
+							<Link className='text-emerald-700 hover:underline' href='/insights/food-prices-canteen-costs-around-the-plate'>
+								Food prices and the costs around the plate
+							</Link>
+						</li>
 					</ul>
 				</div>
 			</div>
