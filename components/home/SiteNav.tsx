@@ -10,6 +10,7 @@ const links = [
 	{ name: 'Industries', href: '/who-we-serve' },
 	{ name: 'About', href: '/about-us' },
 	{ name: 'Insights', href: '/insights' },
+	{ name: 'Careers', href: '/about-us/careers' },
 ];
 
 // Ink navigation bar, sticky, not oversized.
@@ -21,7 +22,7 @@ export default function SiteNav() {
 				<Link href='/' aria-label='InfinityBox home' className='shrink-0'>
 					<img src='/brand/infinitybox-logo-white.png' alt='InfinityBox' className='h-8 w-auto' />
 				</Link>
-				<nav className='hidden md:flex items-center gap-10 text-[15px]' aria-label='Main'>
+				<nav className='hidden md:flex items-center gap-5 lg:gap-10 text-[14px] lg:text-[15px]' aria-label='Main'>
 					{links.map((l) => (
 						<Link key={l.href} href={l.href} className='text-white/80 hover:text-white'>
 							{l.name}
