@@ -24,7 +24,7 @@ const investors: { name: string; logo?: string; tall?: boolean }[] = [
 	{ name: 'Enrission India Capital', logo: '/images/investors/enrission-india-capital.png', tall: true },
 	{ name: 'AAR EM Ventures' },
 ];
-const angels = ['Dhyanesh Shah (Mosaic)', 'Sachin Oswal'];
+const angels = ['Dhyanesh Shah (Mosaic Wellness)', 'Sachin Oswal'];
 
 // About, Industrial Editorial. Spec agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
 export default function AboutUs() {
@@ -148,7 +148,7 @@ export default function AboutUs() {
 					</ul>
 					<p className='mt-8 text-lg text-[#10251D]/80'>
 						<span className='font-semibold text-[#10251D]'>Angel investors: </span>
-						{angels.join(', ')}
+						{angels.join(', ')} and many others
 					</p>
 				</Container>
 			</section>
