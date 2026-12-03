@@ -21,13 +21,13 @@ export default function JobListings() {
 		setIsLoading(true);
 		setError(null);
 		
-		// Debug logging
-		console.log('JobListings: Starting to fetch jobs...');
-		
 		fetchJobs({ limit: 100 })
 			.then((result) => {
-				console.log('JobListings: Successfully fetched jobs:', result.jobs.length);
 				setJobs(result.jobs);
+				// Open a role directly from a shared link: /about-us/careers?role=<slug>
+				const role = new URLSearchParams(window.location.search).get('role');
+				const match = role ? result.jobs.find((j) => j.slug === role) : undefined;
+				if (match) setSelectedJob(match);
 			})
 			.catch((err) => {
 				console.error('JobListings: Error fetching jobs:', err);
@@ -72,7 +72,7 @@ export default function JobListings() {
 	const handleSelectJob = (job: JobListing) => {
 		setSelectedJob(job);
 		// Update URL without page reload (for shareable links)
-		window.history.pushState({}, '', `/about-us/careers/${job.slug}`);
+		window.history.pushState({}, '', `/about-us/careers?role=${job.slug}`);
 	};
 
 	const handleClosePanel = () => {

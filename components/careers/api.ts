@@ -1,23 +1,8 @@
-import { JobsApiResponse, JobDetailApiResponse, JobListing, JobDetail } from './types';
+import { JobsApiResponse, JobListing, JobDetail } from './types';
+import { careerJobs } from '@/data/careers';
 
-// Get API base URL from environment variable at module level (so Next.js can replace it at build time)
-// Next.js replaces process.env.NEXT_PUBLIC_* variables at build time for static exports
-const API_BASE_URL = (process.env.NEXT_PUBLIC_API_URL || '').replace(/\/$/, '');
-
-if (!API_BASE_URL) {
-	console.error('NEXT_PUBLIC_API_URL is not set in environment variables');
-	// Don't throw at module level, but log the error
-}
-
-// Helper function to build API endpoint URLs
-const buildApiUrl = (endpoint: string): string => {
-	if (!API_BASE_URL) {
-		throw new Error('API URL is not configured. Please set NEXT_PUBLIC_API_URL in your environment variables.');
-	}
-	// Ensure endpoint starts with / to avoid double slashes
-	const normalizedEndpoint = endpoint.startsWith('/') ? endpoint : `/${endpoint}`;
-	return `${API_BASE_URL}${normalizedEndpoint}`;
-};
+// Open roles now live in data/careers.ts (static, versioned with the site).
+// The functions keep their old async signatures so the components are unchanged.
 
 export async function fetchJobs(params?: {
 	page?: number;
@@ -25,103 +10,31 @@ export async function fetchJobs(params?: {
 	department?: string;
 	search?: string;
 }): Promise<{ jobs: JobListing[]; pagination: JobsApiResponse['data']['pagination'] }> {
-	const searchParams = new URLSearchParams();
-	searchParams.set('is_active', 'true');
-
-	if (params?.page) searchParams.set('page', params.page.toString());
-	if (params?.limit) searchParams.set('limit', params.limit.toString());
+	let jobs: JobListing[] = careerJobs.filter((j) => j.is_active);
 	if (params?.department && params.department !== 'All') {
-		searchParams.set('department', params.department);
+		jobs = jobs.filter((j) => j.department === params.department);
 	}
-	if (params?.search) searchParams.set('search', params.search);
-
-	const url = buildApiUrl(`/career/opportunities?${searchParams.toString()}`);
-	
-	try {
-		const response = await fetch(url, {
-			method: 'GET',
-			headers: {
-				'Content-Type': 'application/json',
-			},
-			// Add credentials for CORS if needed
-			credentials: 'omit',
-		});
-
-		if (!response.ok) {
-			const errorText = await response.text();
-			console.error('API Error:', response.status, errorText);
-			throw new Error(`Failed to fetch jobs: ${response.status} ${response.statusText}`);
-		}
-
-		const data: JobsApiResponse = await response.json();
-		return {
-			jobs: data.data.jobs,
-			pagination: data.data.pagination,
-		};
-	} catch (error) {
-		console.error('Fetch error:', error);
-		// Re-throw with more context
-		if (error instanceof Error) {
-			throw error;
-		}
-		throw new Error('Network error while fetching jobs');
+	if (params?.search) {
+		const q = params.search.toLowerCase();
+		jobs = jobs.filter((j) => `${j.title} ${j.location} ${j.department}`.toLowerCase().includes(q));
 	}
+	const limit = params?.limit ?? 100;
+	const page = params?.page ?? 1;
+	const total = jobs.length;
+	return {
+		jobs: jobs.slice((page - 1) * limit, page * limit),
+		pagination: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
+	};
 }
 
 export async function fetchJobById(id: number): Promise<JobDetail> {
-	const url = buildApiUrl(`/career/opportunities/${id}`);
-	
-	try {
-		const response = await fetch(url, {
-			method: 'GET',
-			headers: {
-				'Content-Type': 'application/json',
-			},
-			credentials: 'omit',
-		});
-
-		if (!response.ok) {
-			const errorText = await response.text();
-			console.error('API Error:', response.status, errorText);
-			throw new Error(`Failed to fetch job details: ${response.status} ${response.statusText}`);
-		}
-
-		const data: JobDetailApiResponse = await response.json();
-		return data.data;
-	} catch (error) {
-		console.error('Fetch error:', error);
-		if (error instanceof Error) {
-			throw error;
-		}
-		throw new Error('Network error while fetching job details');
-	}
+	const job = careerJobs.find((j) => j.id === id);
+	if (!job) throw new Error('Job not found');
+	return job;
 }
 
 export async function fetchJobBySlug(slug: string): Promise<JobDetail> {
-	const url = buildApiUrl(`/career/opportunities/slug/${slug}`);
-	
-	try {
-		const response = await fetch(url, {
-			method: 'GET',
-			headers: {
-				'Content-Type': 'application/json',
-			},
-			credentials: 'omit',
-		});
-
-		if (!response.ok) {
-			const errorText = await response.text();
-			console.error('API Error:', response.status, errorText);
-			throw new Error(`Failed to fetch job details: ${response.status} ${response.statusText}`);
-		}
-
-		const data: JobDetailApiResponse = await response.json();
-		return data.data;
-	} catch (error) {
-		console.error('Fetch error:', error);
-		if (error instanceof Error) {
-			throw error;
-		}
-		throw new Error('Network error while fetching job details');
-	}
+	const job = careerJobs.find((j) => j.slug === slug);
+	if (!job) throw new Error('Job not found');
+	return job;
 }
