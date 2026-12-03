@@ -16,12 +16,12 @@ export const metadata: Metadata = {
 };
 
 // Investors named on the About page, as listed by Shashwat on 3 Dec 2026 (logos used with permission).
-const investors: { name: string; logo?: string }[] = [
+const investors: { name: string; logo?: string; tall?: boolean }[] = [
 	{ name: 'Rainmatter', logo: '/images/investors/rainmatter.svg' },
 	{ name: 'Capital A', logo: '/images/investors/capital-a.png' },
 	{ name: 'WEH Ventures', logo: '/images/investors/weh-ventures.png' },
 	{ name: 'Spectrum Impact', logo: '/images/investors/spectrum-impact.svg' },
-	{ name: 'Enrission India Capital', logo: '/images/investors/enrission-india-capital.png' },
+	{ name: 'Enrission India Capital', logo: '/images/investors/enrission-india-capital.png', tall: true },
 	{ name: 'AAR EM Ventures' },
 ];
 const angels = ['Dhyanesh Shah (Mosaic)', 'Sachin Oswal'];
@@ -137,7 +137,7 @@ export default function AboutUs() {
 						{investors.map((inv) => (
 							<li key={inv.name} className='bg-white flex items-center justify-center h-32 md:h-40 px-6'>
 								{inv.logo ? (
-									<img src={inv.logo} alt={inv.name} loading='lazy' className='max-h-12 md:max-h-16 max-w-full w-auto object-contain' />
+									<img src={inv.logo} alt={inv.name} loading='lazy' className={`${inv.tall ? 'max-h-20 md:max-h-24' : 'max-h-12 md:max-h-16'} max-w-full w-auto object-contain`} />
 								) : (
 									<span className='text-xl md:text-2xl font-semibold tracking-[-0.01em] text-[#10251D]' style={{ fontFamily: 'var(--font-gs)' }}>
 										{inv.name}
