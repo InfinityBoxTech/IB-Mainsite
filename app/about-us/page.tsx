@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 // Investors named on the About page, as listed by Shashwat on 3 Dec 2026.
-const investors = ['Rainmatter', 'Capital A', 'WEH Ventures', 'Spectrum Impact', 'EIC, Japan'];
+const investors = ['Rainmatter', 'Capital A', 'WEH Ventures', 'Spectrum Impact', 'Enrission India Capital'];
 const angels = ['Dhyanesh Shah (Mosaic)', 'Sachin Oswal'];
 
 // About, Industrial Editorial. Spec agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
