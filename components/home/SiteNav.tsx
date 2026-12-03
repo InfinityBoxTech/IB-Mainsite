@@ -10,7 +10,7 @@ const links = [
 	{ name: 'Industries', href: '/who-we-serve' },
 	{ name: 'About', href: '/about-us' },
 	{ name: 'Insights', href: '/insights' },
-	{ name: 'Careers', href: '/careers' },
+	{ name: 'Careers', href: '/about-us/careers' },
 ];
 
 // Ink navigation bar, sticky, not oversized.
