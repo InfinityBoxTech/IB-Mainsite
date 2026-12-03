@@ -313,7 +313,11 @@ export default function JobDetailPanel({ job, onClose }: JobDetailPanelProps) {
 								</p>
 								<button
 									type='button'
-									onClick={() => document.getElementById('apply')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+									onClick={() => {
+										const el = document.getElementById('apply');
+										const sc = el?.closest('.overflow-y-auto') as HTMLElement | null;
+										if (el && sc) sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().top - sc.getBoundingClientRect().top - 16, behavior: 'smooth' });
+									}}
 									className='w-full sm:w-auto rounded-xl bg-emerald-600 px-6 py-3 font-semibold text-white hover:bg-emerald-700'
 								>
 									Apply now
