@@ -38,6 +38,24 @@ const industries = [
 	},
 ];
 
+const situations = [
+	{
+		t: 'New cafeterias',
+		d: 'Opening a new office cafeteria? Plan dishwashing before the first lunch, onsite in your kitchen or offsite at our own facilities.',
+		href: '/who-we-serve/new-cafeterias',
+	},
+	{
+		t: 'Fast-growing offices',
+		d: 'More people at lunch means more plates to wash. Dishwashing as a service that grows with your office.',
+		href: '/who-we-serve/growing-offices',
+	},
+	{
+		t: 'Cafeterias moving off disposables',
+		d: 'Move from disposable plates, cups and cutlery to reusable ones, with the dishwashing taken care of.',
+		href: '/who-we-serve/moving-off-disposables',
+	},
+];
+
 export default function WhoWeServe() {
 	return (
 		<div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
@@ -58,6 +76,24 @@ export default function WhoWeServe() {
 								<Link href={i.href} className='grid gap-4 py-8 md:grid-cols-12 md:items-baseline hover:bg-[#10251D]/[0.03]'>
 									<span className='ib-label md:col-span-1 text-[#10251D]/50'>{String(n + 1).padStart(2, '0')}</span>
 									<h2 className='md:col-span-4 text-[28px] md:text-[32px] leading-tight'>{i.t}</h2>
+									<p className='md:col-span-6 text-lg leading-relaxed text-[#10251D]/80'>{i.d}</p>
+									<span className='md:col-span-1 md:text-right font-medium underline underline-offset-[6px]'>Read</span>
+								</Link>
+							</li>
+						))}
+					</ul>
+				</Container>
+			</section>
+			<section className='border-t ib-rule'>
+				<Container className='py-16 md:py-24'>
+					<Label>By situation</Label>
+					<h2 className='mt-6 max-w-3xl text-[34px] md:text-[48px] leading-tight'>Where is your cafeteria right now?</h2>
+					<ul className='mt-10 divide-y ib-rule border-y ib-rule'>
+						{situations.map((i, n) => (
+							<li key={i.href}>
+								<Link href={i.href} className='grid gap-4 py-8 md:grid-cols-12 md:items-baseline hover:bg-[#10251D]/[0.03]'>
+									<span className='ib-label md:col-span-1 text-[#10251D]/50'>{String(n + 1).padStart(2, '0')}</span>
+									<h3 className='md:col-span-4 text-[28px] md:text-[32px] leading-tight'>{i.t}</h3>
 									<p className='md:col-span-6 text-lg leading-relaxed text-[#10251D]/80'>{i.d}</p>
 									<span className='md:col-span-1 md:text-right font-medium underline underline-offset-[6px]'>Read</span>
 								</Link>

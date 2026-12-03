@@ -28,6 +28,39 @@ const blogPosts = [
     gradient: "from-blue-500 to-cyan-500",
     featured: false,
   },
+  {
+    title: "The tax-free meal limit is now ₹200. Can your canteen show its cost per plate?",
+    excerpt:
+      "The tax-free limit on employer meals rose from ₹50 to ₹200 on 1 April 2026. Here is how a canteen can show what each plate really costs.",
+    href: "/insights/tax-free-meal-limit-200-cost-per-plate",
+    date: "2026-12-04",
+    category: "Cost",
+    readTime: "3 min read",
+    gradient: "from-emerald-500 to-teal-500",
+    featured: false,
+  },
+  {
+    title: "Pune's Thursday water cut: how much water does dishwashing use?",
+    excerpt:
+      "Pune shuts tap water every Thursday to save its dam stock. Here is how office and hospital kitchens can measure and cut dishwashing water.",
+    href: "/insights/pune-water-cut-canteen-dishwashing",
+    date: "2026-12-04",
+    category: "Water",
+    readTime: "3 min read",
+    gradient: "from-blue-500 to-cyan-500",
+    featured: false,
+  },
+  {
+    title: "Food prices are up. Control the costs around the plate.",
+    excerpt:
+      "Food inflation reached 8.94% in October 2026. A canteen cannot negotiate the food bill, but it can cut the cost of the wash, water, power and gas.",
+    href: "/insights/food-prices-canteen-costs-around-the-plate",
+    date: "2026-12-04",
+    category: "Cost",
+    readTime: "3 min read",
+    gradient: "from-teal-500 to-emerald-600",
+    featured: false,
+  },
 ];
 
 export default function Blogs() {
@@ -190,7 +223,7 @@ export default function Blogs() {
             className="mb-12"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">Latest Articles</h2>
-            <p className="text-lg text-neutral-600">Expert insights and actionable strategies for modern operations.</p>
+            <p className="text-lg text-neutral-600">Practical reads for facility, admin and catering teams.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
