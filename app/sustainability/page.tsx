@@ -31,27 +31,37 @@ export default function Sustainability() {
 			<SiteNav />
 
 			{/* 01 Hero, typographic */}
-			<section className='border-b ib-rule'>
-				<Container className='pt-16 pb-20 md:pt-28 md:pb-32'>
-					<Label>Sustainability</Label>
-					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>Less water. Less energy. Less waste.</h1>
-					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-						Commercial dishwashing as a service from InfinityBox has the potential to reduce water and energy use compared with washing in-house, and clients can use our sustainability report for their ESG reporting.
-					</p>
+			<section className='relative overflow-hidden bg-[#10251D] text-white'>
+				<div aria-hidden='true' className='pointer-events-none absolute -left-40 -top-40 h-[480px] w-[480px] rounded-full bg-[#4FD618]/15 blur-3xl' />
+				<Container className='relative grid gap-10 pt-16 pb-16 md:pt-24 md:pb-24 lg:grid-cols-12 lg:items-center'>
+					<div className='lg:col-span-7'>
+						<Label className='text-[#4FD618]'>Sustainability</Label>
+						<h1 className='mt-6 text-[44px] leading-[1.0] md:text-[76px] xl:text-[92px]'>
+							Less water. Less energy. <span className='text-[#4FD618]'>Less waste.</span>
+						</h1>
+						<p className='mt-8 max-w-xl text-lg md:text-xl leading-relaxed text-white/80'>
+							Commercial dishwashing as a service from InfinityBox has the potential to reduce water and energy use compared with washing in-house, and clients can use our sustainability report for their ESG reporting.
+						</p>
+					</div>
+					<figure className='lg:col-span-5'>
+						<div className='aspect-[4/5] overflow-hidden'>
+							<img src='/images/ops/plate-racks.webp' alt='Plates racked in a wash tank' className='h-full w-full object-cover object-left' />
+						</div>
+					</figure>
 				</Container>
 			</section>
 
 			{/* 02 Headline saving */}
-			<section>
-				<Container className='py-24 md:py-32'>
-					<p className='max-w-5xl ib-display text-[56px] md:text-[96px] leading-[0.95] font-semibold tracking-[-0.04em]'>
+			<section className='bg-[#4FD618] text-[#10251D]'>
+				<Container className='py-20 md:py-28'>
+					<p className='max-w-5xl ib-display text-[56px] md:text-[104px] leading-[0.95] font-semibold tracking-[-0.045em]'>
 						Up to 30% water and energy saving.
 					</p>
 				</Container>
 			</section>
 
 			{/* 03 Client results */}
-			<section className='border-t ib-rule'>
+			<section className='bg-[#E3F5D3]'>
 				<Container className='py-24 md:py-32'>
 					<Label>Client results</Label>
 					<div className='mt-10 grid gap-12 md:grid-cols-2 md:gap-10'>
