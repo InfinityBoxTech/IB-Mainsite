@@ -15,6 +15,17 @@ export const metadata: Metadata = {
 		'InfinityBox provides commercial dishwashing as a service for corporate cafeterias, campuses, hospitals and caterers. Onsite in six Indian cities; offsite in Bengaluru, Hyderabad, Mumbai and Delhi NCR.',
 };
 
+// Investors named on the About page, as listed by Shashwat on 3 Dec 2026 (logos used with permission).
+const investors: { name: string; logo?: string; tall?: boolean }[] = [
+	{ name: 'Rainmatter', logo: '/images/investors/rainmatter.svg' },
+	{ name: 'Capital A', logo: '/images/investors/capital-a.png' },
+	{ name: 'WEH Ventures', logo: '/images/investors/weh-ventures.png' },
+	{ name: 'Spectrum Impact', logo: '/images/investors/spectrum-impact.svg' },
+	{ name: 'Enrission India Capital', logo: '/images/investors/enrission-india-capital.png', tall: true },
+	{ name: 'AAR EM Ventures' },
+];
+const angels = ['Dhyanesh Shah (Mosaic Wellness)', 'Sachin Oswal'];
+
 // About, Industrial Editorial. Spec agreed with ChatGPT on 30 Nov 2026 (docs/design/design-system-and-assets.md).
 export default function AboutUs() {
 	return (
@@ -107,6 +118,38 @@ export default function AboutUs() {
 							<p className='mt-3 text-white/75 leading-relaxed'>Offsite dishwashing runs at our own facilities in Bengaluru, Hyderabad, Mumbai and Delhi NCR.</p>
 						</div>
 					</div>
+				</Container>
+			</section>
+
+			{/* 05b Investors */}
+			<section className='border-b ib-rule'>
+				<Container className='py-24 md:py-32'>
+					<div className='grid gap-6 lg:grid-cols-12 lg:items-end'>
+						<div className='lg:col-span-7'>
+							<Label>Our investors</Label>
+							<h2 className='mt-6 text-[34px] md:text-[56px] leading-[1.05]'>Backed by investors for the long term.</h2>
+						</div>
+						<p className='lg:col-span-4 lg:col-start-9 text-lg leading-relaxed text-[#10251D]/80'>
+							InfinityBox is a venture-backed company. Our investors back us to build dishwashing infrastructure that clients can rely on for years.
+						</p>
+					</div>
+					<ul className='mt-12 grid grid-cols-2 md:grid-cols-3 gap-px bg-[#10251D]/15 border ib-rule'>
+						{investors.map((inv) => (
+							<li key={inv.name} className='bg-white flex items-center justify-center h-32 md:h-40 px-6'>
+								{inv.logo ? (
+									<img src={inv.logo} alt={inv.name} loading='lazy' className={`${inv.tall ? 'max-h-20 md:max-h-24' : 'max-h-12 md:max-h-16'} max-w-full w-auto object-contain`} />
+								) : (
+									<span className='text-xl md:text-2xl font-semibold tracking-[-0.01em] text-[#10251D]' style={{ fontFamily: 'var(--font-gs)' }}>
+										{inv.name}
+									</span>
+								)}
+							</li>
+						))}
+					</ul>
+					<p className='mt-8 text-lg text-[#10251D]/80'>
+						<span className='font-semibold text-[#10251D]'>Angel investors: </span>
+						{angels.join(', ')} and many others
+					</p>
 				</Container>
 			</section>
 
