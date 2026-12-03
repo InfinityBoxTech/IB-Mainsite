@@ -11,7 +11,7 @@ const CITY_IMAGES: Record<string, string> = {
 	mumbai: 'plate-racks-clean',
 	ncr: 'cambros-rows',
 	chennai: 'cambros-close',
-	pune: 'plate-racks',
+	pune: 'plate-racks-clean',
 };
 
 export const dynamicParams = false;
