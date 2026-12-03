@@ -300,14 +300,26 @@ export default function JobDetailPanel({ job, onClose }: JobDetailPanelProps) {
 						{/* Footer Note */}
 						<div className='flex-shrink-0 border-t border-neutral-200 px-6 sm:px-8 py-6 bg-neutral-50'>
 							<div className='text-center'>
+								<p className='text-neutral-900 font-medium text-sm sm:text-base mb-1'>
+									Email your CV with &ldquo;{job.title} – {(job.location || '').split(/[,(]/)[0].trim()}&rdquo; in the subject line
+								</p>
 								<p className='text-neutral-600 text-sm sm:text-base'>
-									Please apply with your CV to{' '}
 									<a
-										href='mailto:hiring@getinfinitybox.com'
+										href={`mailto:hiring@getinfinitybox.com?cc=sunita@getinfinitybox.com&subject=${encodeURIComponent(`Application: ${job.title} – ${(job.location || '').split(/[,(]/)[0].trim()}`)}`}
 										className='text-emerald-600 hover:text-emerald-700 font-medium underline'
 									>
 										hiring@getinfinitybox.com
+									</a>{' '}
+									or{' '}
+									<a
+										href={`mailto:sunita@getinfinitybox.com?subject=${encodeURIComponent(`Application: ${job.title} – ${(job.location || '').split(/[,(]/)[0].trim()}`)}`}
+										className='text-emerald-600 hover:text-emerald-700 font-medium underline'
+									>
+										sunita@getinfinitybox.com
 									</a>
+								</p>
+								<p className='text-neutral-500 text-xs sm:text-sm mt-2'>
+									Add one paragraph on the hardest thing you have owned end to end.
 								</p>
 							</div>
 						</div>
