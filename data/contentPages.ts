@@ -21,7 +21,7 @@ export const audiencePages: ContentPageData[] = [
 		h1: 'Dishwashing for your new cafeteria, handled from day one',
 		answer:
 			'InfinityBox provides commercial dishwashing as a service for new corporate cafeterias. Our team runs dishwashing in your kitchen, or we collect used plates, cutlery and glassware, wash them at our own facilities and bring them back clean.',
-		image: 'clean-plates-stack',
+		image: 'cambros-rows',
 		published: PUBLISHED,
 		blocks: [
 			{
@@ -75,7 +75,7 @@ export const audiencePages: ContentPageData[] = [
 		h1: 'Dishwashing that keeps up as your office grows',
 		answer:
 			'InfinityBox provides commercial dishwashing as a service for growing offices. As more people eat in your cafeteria, we wash more plates, cutlery and glassware, in your kitchen or at our own facilities.',
-		image: 'plate-racks',
+		image: 'plate-racks-clean',
 		published: PUBLISHED,
 		blocks: [
 			{
@@ -134,7 +134,7 @@ export const audiencePages: ContentPageData[] = [
 		h1: 'Move off disposables, without the dishwashing headache',
 		answer:
 			'InfinityBox helps cafeterias move from disposable plates, cups and cutlery to reusable ones by taking over the dishwashing, onsite in your kitchen or offsite at our own facilities.',
-		image: 'tray-finish',
+		image: 'cambros-close',
 		published: PUBLISHED,
 		blocks: [
 			{
@@ -188,7 +188,7 @@ export const blogPages: ContentPageData[] = [
 		h1: 'The tax-free meal limit is now ₹200. Can your canteen show its cost per plate?',
 		answer:
 			'Since 1 April 2026, a meal an employer provides is tax-free up to ₹200, up from ₹50. Canteen meals and meal cards get the same limit, so tax alone no longer decides between them. The canteen that can show its full cost per plate will win the budget argument.',
-		image: 'clean-plates-stack-2',
+		image: 'lids-wide-clean',
 		published: PUBLISHED,
 		blocks: [
 			{
@@ -257,7 +257,7 @@ export const blogPages: ContentPageData[] = [
 		h1: "Pune's Thursday water cut: does your kitchen know how much water dishwashing uses?",
 		answer:
 			'Since 15 October 2026, the Pune Municipal Corporation (PMC) has shut tap water across the city every Thursday. No canteen gets to skip lunch, so every kitchen now needs two numbers: how much water it has left on a no-water day, and how much its dishwashing takes.',
-		image: 'plates-lift',
+		image: 'plate-racks-clean',
 		published: PUBLISHED,
 		blocks: [
 			{
@@ -325,7 +325,7 @@ export const blogPages: ContentPageData[] = [
 		h1: 'Food prices are up. Control the costs around the plate.',
 		answer:
 			'In October 2026, food in India cost 8.94% more than a year earlier, and prices at restaurants and hotels rose 10.06%. A canteen cannot negotiate its food bill down. It can control the costs around the plate: the wash, the water, the power and the gas.',
-		image: 'lids-wide',
+		image: 'cambros-rows',
 		published: PUBLISHED,
 		blocks: [
 			{
