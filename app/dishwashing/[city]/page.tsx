@@ -8,10 +8,10 @@ import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, 
 const CITY_IMAGES: Record<string, string> = {
 	bangalore: 'cambros-rows',
 	hyderabad: 'cambros-close',
-	mumbai: 'plate-racks',
+	mumbai: 'plate-racks-clean',
 	ncr: 'cambros-rows',
 	chennai: 'cambros-close',
-	pune: 'plate-racks',
+	pune: 'plate-racks-clean',
 };
 
 export const dynamicParams = false;

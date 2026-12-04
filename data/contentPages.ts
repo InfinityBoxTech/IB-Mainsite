@@ -75,7 +75,7 @@ export const audiencePages: ContentPageData[] = [
 		h1: 'Dishwashing that keeps up as your office grows',
 		answer:
 			'InfinityBox provides commercial dishwashing as a service for growing offices. As more people eat in your cafeteria, we wash more plates, cutlery and glassware, in your kitchen or at our own facilities.',
-		image: 'plate-racks',
+		image: 'plate-racks-clean',
 		published: PUBLISHED,
 		blocks: [
 			{
@@ -325,7 +325,7 @@ export const blogPages: ContentPageData[] = [
 		h1: 'Food prices are up. Control the costs around the plate.',
 		answer:
 			'In October 2026, food in India cost 8.94% more than a year earlier, and prices at restaurants and hotels rose 10.06%. A canteen cannot negotiate its food bill down. It can control the costs around the plate: the wash, the water, the power and the gas.',
-		image: 'lids-wide',
+		image: 'lids-wide-clean',
 		published: PUBLISHED,
 		blocks: [
 			{

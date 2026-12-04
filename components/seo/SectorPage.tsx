@@ -13,9 +13,9 @@ export type Sector = {
 
 
 const SECTOR_IMAGES: Record<string, string> = {
-	corporates: 'plate-racks',
+	corporates: 'plate-racks-clean',
 	education: 'cambros-close',
-	healthcare: 'plate-racks',
+	healthcare: 'plate-racks-clean',
 	hospitality: 'cambros-rows',
 	industrial: 'cambros-close',
 };
