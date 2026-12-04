@@ -22,7 +22,7 @@ export function serviceMetadata(slug: string): Metadata {
 
 // Photos from our own facility footage; services without matching footage keep the plain hero.
 const SERVICE_IMAGES: Record<string, string | undefined> = {
-	'plate-and-cutlery-washing': 'plate-racks',
+	'plate-and-cutlery-washing': 'plate-racks-clean',
 	'crate-washing': 'cambros-rows',
 };
 
