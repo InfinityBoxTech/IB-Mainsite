@@ -59,33 +59,13 @@ export default function ContactForm() {
 		setFormState('loading');
 
 		try {
-			// Build email content HTML - properly formatted for email clients
-			const interestsText = interests.length > 0 ? interests.join(', ') : 'None selected';
-			// Escape HTML in user input to prevent XSS
-			const escapeHtml = (text: string) => {
-				const map: { [key: string]: string } = {
-					'&': '&amp;',
-					'<': '&lt;',
-					'>': '&gt;',
-					'"': '&quot;',
-					"'": '&#039;',
-				};
-				return text.replace(/[&<>"']/g, (m) => map[m]);
-			};
-
-			const emailContent = '<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"></head><body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 20px; background-color: #ffffff;"><h2 style="color: #10b981; margin-top: 0;">New Lead - Contact Form Submission</h2><div style="background-color: #f9fafb; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #10b981;"><p style="margin: 8px 0;"><strong>Name:</strong> ' + escapeHtml(formData.name) + '</p><p style="margin: 8px 0;"><strong>Work Email:</strong> ' + escapeHtml(formData.email) + '</p><p style="margin: 8px 0;"><strong>Company:</strong> ' + escapeHtml(formData.company || 'Not provided') + '</p><p style="margin: 8px 0;"><strong>Phone:</strong> ' + escapeHtml(formData.phone || 'Not provided') + '</p><p style="margin: 8px 0;"><strong>Interests:</strong> ' + escapeHtml(interestsText) + '</p></div><div style="margin-top: 20px;"><h3 style="color: #10b981; margin-top: 0;">Message:</h3><p style="white-space: pre-wrap; background-color: #f9fafb; padding: 15px; border-radius: 8px;">' + escapeHtml(formData.message) + '</p></div></body></html>';
-
-			const response = await fetch(buildApiUrl('/email/send'), {
+			// Only the form fields go to the server. Sender, recipients and email layout are fixed there.
+			const response = await fetch(buildApiUrl('/email/website-contact'), {
 				method: 'POST',
 				headers: {
 					'Content-Type': 'application/json',
 				},
-				body: JSON.stringify({
-					from: 'admin@getinfinitybox.com',
-					to: '',
-					subject: 'New Lead Received - Contact Form Submission',
-					content: emailContent,
-				}),
+				body: JSON.stringify({ ...formData, interests }),
 			});
 
 			if (!response.ok) {
