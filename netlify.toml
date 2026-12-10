@@ -35,6 +35,11 @@
   to = "/insights"
   status = 301
 
+[[redirects]]
+  from = "/insights/blogs/kitchen-optimization-downtime"
+  to = "/insights/blogs"
+  status = 301
+
 # No catch-all rule: the old "/* -> /index.html 200" served the homepage for every unknown URL.
 # Netlify now serves out/404.html with a real 404 status for anything that doesn't exist.
 
