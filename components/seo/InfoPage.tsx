@@ -62,6 +62,20 @@ export function PageHero({
 	);
 }
 
+// Full-bleed photo break (people-free facility photos only) with one short line.
+export function PhotoBreak({ img, alt, title, text }: { img: string; alt: string; title: string; text?: string }) {
+	return (
+		<section className='relative isolate my-6 flex min-h-[50vh] items-end overflow-hidden bg-neutral-900'>
+			<img src={`/images/ops/${img}.webp`} alt={alt} loading='lazy' className='absolute inset-0 -z-10 h-full w-full object-cover' />
+			<div className='absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/35 to-transparent' />
+			<div className='container-inner w-full max-w-5xl pb-10 pt-24 md:pb-14 text-white'>
+				<h2 className='max-w-2xl text-3xl md:text-5xl font-bold tracking-tight leading-tight'>{title}</h2>
+				{text && <p className='mt-3 max-w-xl text-lg text-neutral-200'>{text}</p>}
+			</div>
+		</section>
+	);
+}
+
 export function Section({ title, children }: { title?: string; children: React.ReactNode }) {
 	return (
 		<section className='container-inner py-10 md:py-12 max-w-5xl'>
@@ -75,7 +89,7 @@ export function CheckList({ items }: { items: string[] }) {
 	return (
 		<ul className='grid gap-3 sm:grid-cols-2'>
 			{items.map((item) => (
-				<li key={item} className='flex gap-3 rounded-2xl bg-white p-5 ring-1 ring-neutral-200'>
+				<li key={item} className='flex gap-3 rounded-2xl border-t-4 border-emerald-500 bg-white p-5 shadow-sm ring-1 ring-neutral-200'>
 					<span className='mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-500' />
 					<span>{item}</span>
 				</li>
@@ -86,7 +100,7 @@ export function CheckList({ items }: { items: string[] }) {
 
 export function Proof({ text }: { text: string }) {
 	return (
-		<p className='rounded-2xl bg-emerald-50 p-6 text-emerald-900 ring-1 ring-emerald-100'>
+		<p className='rounded-2xl bg-emerald-100 p-6 text-lg text-emerald-950 ring-1 ring-emerald-200'>
 			<strong>Proof: </strong>
 			{text}
 		</p>

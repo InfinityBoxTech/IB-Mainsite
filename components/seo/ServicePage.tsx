@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { CITY_NAMES, SITE_URL, services } from '@/data/dishwashing';
-import { CheckList, ContactCTA, JsonLd, PageHero, Proof, RelatedLinks, Section, breadcrumbs, provider } from './InfoPage';
+import { CheckList, ContactCTA, JsonLd, PageHero, PhotoBreak, Proof, RelatedLinks, Section, breadcrumbs, provider } from './InfoPage';
 
 export function serviceMetadata(slug: string): Metadata {
 	const s = services.find((x) => x.slug === slug)!;
@@ -24,6 +24,14 @@ export function serviceMetadata(slug: string): Metadata {
 const SERVICE_IMAGES: Record<string, string | undefined> = {
 	'plate-and-cutlery-washing': 'plate-racks-clean',
 	'crate-washing': 'cambros-rows',
+	'glassware-washing': 'cambros-close',
+	'bottle-washing-and-palletization': 'lids-wide',
+};
+const BREAK_IMAGES: Record<string, string> = {
+	'plate-and-cutlery-washing': 'cambros-close',
+	'crate-washing': 'lids-wide',
+	'glassware-washing': 'plate-racks',
+	'bottle-washing-and-palletization': 'cambros-rows',
 };
 
 export default function ServicePage({ slug }: { slug: string }) {
@@ -52,6 +60,12 @@ export default function ServicePage({ slug }: { slug: string }) {
 				<CheckList items={s.points} />
 				{s.proof && <Proof text={s.proof} />}
 			</Section>
+			<PhotoBreak
+				img={BREAK_IMAGES[s.slug] ?? 'cambros-rows'}
+				alt='Washed items at one of our own facilities'
+				title='Every item checked before it leaves.'
+				text='A dedicated quality check.'
+			/>
 			<RelatedLinks />
 			<ContactCTA />
 		</div>

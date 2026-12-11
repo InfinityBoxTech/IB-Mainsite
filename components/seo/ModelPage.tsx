@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CITY_NAMES, OFFSITE_CITIES, SITE_URL, cities, listJoin } from '@/data/dishwashing';
-import { CheckList, ContactCTA, JsonLd, PageHero, RelatedLinks, Section, breadcrumbs, provider } from './InfoPage';
+import { CheckList, ContactCTA, JsonLd, PageHero, PhotoBreak, RelatedLinks, Section, breadcrumbs, provider } from './InfoPage';
 
 type Model = {
 	slug: string;
@@ -121,6 +121,7 @@ export default function ModelPage({ model }: { model: 'offsite' | 'onsite' }) {
 					.
 				</p>
 			</Section>
+			<PhotoBreak img='lids-wide' alt='Washed Cambro lids at one of our facilities' title='Every item checked before it leaves.' text='A dedicated quality check.' />
 			<RelatedLinks />
 			<ContactCTA />
 		</div>

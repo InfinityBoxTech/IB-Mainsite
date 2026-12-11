@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { SITE_URL, cities } from '@/data/dishwashing';
-import { CheckList, ContactCTA, JsonLd, PageHero, RelatedLinks, Section, breadcrumbs, provider } from '@/components/seo/InfoPage';
+import { CheckList, ContactCTA, JsonLd, PageHero, PhotoBreak, RelatedLinks, Section, breadcrumbs, provider } from '@/components/seo/InfoPage';
 
 export type Sector = {
 	slug: string;
@@ -62,6 +62,7 @@ export default function SectorPage({ sector }: { sector: Sector }) {
 					))}
 				</ul>
 			</Section>
+			<PhotoBreak img='lids-wide' alt='Washed Cambro lids at one of our facilities' title='Every item checked before it leaves.' text='A dedicated quality check.' />
 			<RelatedLinks />
 			<ContactCTA />
 		</div>

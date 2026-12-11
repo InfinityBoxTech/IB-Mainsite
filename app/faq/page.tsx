@@ -24,7 +24,7 @@ export default function FAQ() {
 				}}
 			/>
 			<JsonLd data={breadcrumbs([{ name: 'FAQ', path: '/faq' }])} />
-			<PageHero eyebrow='FAQ' title='Dishwashing as a service: your questions answered'>
+			<PageHero eyebrow='FAQ' title='Dishwashing as a service: your questions answered' image='cambros-close'>
 				<p>The questions facility, admin and catering teams ask us most often.</p>
 			</PageHero>
 			<Section>
