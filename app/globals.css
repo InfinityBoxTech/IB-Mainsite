@@ -231,3 +231,25 @@ h6 {
 .ib-btn-green:hover { background: #63e030; }
 .ib-v2 a:focus-visible, .ib-v2 button:focus-visible { outline: 2px solid #4FD618; outline-offset: 3px; }
 .ib-rule { border-color: rgba(16, 37, 29, 0.15); }
+
+/* ---- Home v3: dark cinematic home (concept approved 19 Dec 2026) ---- */
+.ib-v2.ib-home { background: #0A0B0A; color: #F2F4F0; }
+.ib-home .ib-rule-d { border-color: rgba(242, 244, 240, 0.16); }
+.ib-ripple { position: absolute; width: 240px; height: 240px; margin: -120px 0 0 -120px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.55); box-shadow: 0 0 0 14px rgba(255,255,255,.06), inset 0 0 30px rgba(255,255,255,.12); backdrop-filter: blur(1.2px) brightness(1.12); opacity: 0; }
+.ib-ripple-a { animation: ib-ripple-a 1.6s cubic-bezier(.2,.7,.3,1); }
+.ib-ripple-b { animation: ib-ripple-b 1.6s cubic-bezier(.2,.7,.3,1); }
+@keyframes ib-ripple-a { from { transform: scale(.08); opacity: .9; } to { transform: scale(1); opacity: 0; } }
+@keyframes ib-ripple-b { from { transform: scale(.08); opacity: .9; } to { transform: scale(1); opacity: 0; } }
+.ib-story { view-timeline-name: --ib-story; }
+.ib-story-fill { transform-origin: top; }
+@supports (animation-timeline: view()) {
+	.ib-story-fill { animation: ib-rise linear both; animation-timeline: --ib-story; animation-range: entry 40% exit 60%; }
+	.ib-story-step { animation: ib-up linear both; animation-timeline: view(); animation-range: entry 0% cover 25%; }
+}
+@keyframes ib-rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes ib-up { from { opacity: 0; transform: translateY(48px); } to { opacity: 1; transform: none; } }
+.ib-trow:hover .ib-ttl { color: #4FD618; }
+.ib-trow:hover .ib-arrow { transform: translateX(8px); color: #4FD618; }
+@media (prefers-reduced-motion: reduce) {
+	.ib-ripple, .ib-story-fill, .ib-story-step { animation: none !important; }
+}
