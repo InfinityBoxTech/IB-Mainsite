@@ -50,7 +50,7 @@ export default function RippleHero() {
 	);
 
 	return (
-		<section onPointerMove={onMove} className='relative isolate h-[calc(100svh-64px)] min-h-[620px] max-h-[960px] overflow-hidden bg-[#0A0B0A] text-[#F2F4F0]'>
+		<section onPointerMove={onMove} className='relative isolate flex min-h-[calc(100svh-64px)] flex-col overflow-hidden bg-[#0A0B0A] text-[#F2F4F0]'>
 			<img src='/images/home/hero-poster.webp' alt='' className='absolute inset-0 -z-20 h-full w-full object-cover' />
 			{motion && (
 				<video
@@ -76,9 +76,9 @@ export default function RippleHero() {
 				</div>
 			)}
 
-			<div className='mx-auto flex h-full w-full max-w-[1440px] flex-col justify-end px-4 pb-14 md:px-8 md:pb-20 lg:px-12'>
+			<div className='mx-auto flex w-full max-w-[1440px] flex-1 flex-col justify-end px-4 pt-24 pb-14 md:px-8 md:pt-28 md:pb-20 lg:px-12'>
 				<span className='ib-label text-[#4FD618]'>Commercial dishwashing as a service · India</span>
-				<h1 className='mt-6 max-w-[1100px] text-[52px] leading-[0.95] md:text-[96px] xl:text-[124px] !tracking-[-0.045em]'>Commercial dishwashing, handled.</h1>
+				<h1 className='mt-6 max-w-[1100px] text-[clamp(48px,min(8vw,13svh),124px)] leading-[0.95] !tracking-[-0.045em]'>Commercial dishwashing, handled.</h1>
 				<div className='mt-10 flex flex-wrap items-end justify-between gap-8'>
 					<p className='max-w-xl text-lg leading-relaxed text-[#D4D9D2] md:text-xl'>
 						Offsite and onsite warewashing for corporate cafeterias, campuses, hospitals and caterers across India.

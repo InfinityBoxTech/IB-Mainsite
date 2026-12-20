@@ -24,10 +24,10 @@ export const metadata: Metadata = {
 // Rules: no client names, no pricing/SLAs/process detail, no addresses, no ops-staff portraits; only our own facility film.
 
 const scale = [
-	{ v: '4,00,000+', l: 'items washed every day' },
+	{ v: '4 lakh+', l: 'items washed every day' },
 	{ v: '100+', l: 'clients' },
 	{ v: '6', l: 'Indian cities' },
-	{ v: '30%', l: 'lower dishwashing cost at an enterprise campus in Bengaluru', green: true },
+	{ v: '30%', l: 'lower dishwashing cost at an enterprise campus in Bengaluru', green: true, href: '/insights/case-studies' },
 ];
 
 const models = [
@@ -47,31 +47,38 @@ const models = [
 	},
 ];
 
+const wash = [
+	{ t: 'Plates and cutlery', href: '/plate-and-cutlery-washing' },
+	{ t: 'Glassware', href: '/glassware-washing' },
+	{ t: 'Cambros and crates', href: '/crate-washing' },
+	{ t: 'Bottles', href: '/bottle-washing-and-palletization' },
+];
+
 const hygiene = [
-	{ t: 'Every item checked', d: 'Nothing goes back to your cafeteria without a check.', href: '/hygiene#inspection' },
+	{ t: 'Every batch checked', d: 'Nothing goes back to your cafeteria without a quality check.', href: '/hygiene#inspection' },
 	{ t: 'Hygiene tests certified by TÜV', d: 'Including anti-microbial, migration and water testing, among others.', href: '/hygiene#independent-testing' },
 	{ t: 'Lab-tested regularly', d: 'Testing is part of how we run, not a one-time certificate.', href: '/hygiene' },
 ];
 
 const triggers = [
-	{ t: 'Moving into a new campus or new floors', d: 'Plan the dish area before the fit-out locks it in.' },
-	{ t: 'Changing your caterer', d: 'Keep dishwashing steady while the kitchen changes hands.' },
-	{ t: 'A hygiene audit flagged the dish area', d: 'Move to a service where every item is checked.' },
-	{ t: 'A water or ESG target to hit', d: 'Cut kitchen water use, and get a number for your report.' },
-	{ t: 'Dishwashing staff keep leaving', d: 'Hand the shift, the staffing and the backups to us.' },
+	{ t: 'Moving into a new office or campus', d: 'Plan the dish area before the fit-out locks it in.' },
+	{ t: 'Your dishwasher has broken down', d: 'Keep the cafeteria serving while the machine is repaired or replaced.' },
+	{ t: 'Renovating the kitchen', d: 'Keep meals running while the dish area is out of action.' },
+	{ t: 'A hygiene audit flagged the dish area', d: 'Move to a service where every batch is checked.' },
+	{ t: 'Changing your caterer', d: 'Dishwashing that works with whichever caterer you choose.' },
 ];
 
 const trip = [
 	{ t: 'Collected', d: 'We pick up used ware from your cafeteria on our own vehicles.', img: 'collected', alt: 'Used food containers being loaded into an InfinityBox vehicle' },
-	{ t: 'Washed', d: 'Washed and sanitised at our own facility, using a fraction of the water of an open-tap kitchen.', img: 'washed', alt: 'Freshly washed red and blue food containers' },
-	{ t: 'Checked', d: 'Every item is checked before it is packed.', img: 'checked', alt: 'Gloved hands checking a clean plate' },
+	{ t: 'Washed', d: 'Washed at our own facility, using a fraction of the water of an open-tap kitchen.', img: 'washed', alt: 'Freshly washed red and blue food containers' },
+	{ t: 'Checked', d: 'Every batch is checked before it is packed.', img: 'checked', alt: 'Gloved hands checking a clean plate' },
 	{ t: 'Returned', d: 'Back at your cafeteria, ready for the next service.', img: 'returned', alt: 'Clean containers stacked and ready to load for return' },
 ];
 
 const journey = [
 	{ k: 'Where we started', t: 'Onsite dishwashing', d: 'Trained teams running dish areas inside client kitchens.' },
 	{ k: 'Today', t: 'Offsite warewashing', d: 'Our own central facilities in four cities, washing 4 lakh+ items a day.' },
-	{ k: 'New', t: 'Bottle washing', d: 'Glass bottles washed and returned for reuse, for breweries.', green: true },
+	{ k: 'New', t: 'Bottle washing', d: 'Glass bottles washed and returned for reuse, for breweries.', green: true, href: '/bottle-washing-and-palletization' },
 ];
 
 // Investors as listed by Shashwat on 3 Dec 2026 (logos used with permission). Logos are shown white on the dark page.
@@ -104,12 +111,21 @@ export default function Home() {
 								{scale.map((s) => (
 									<div key={s.v} className='pt-9'>
 										<p className={`ib-display text-[56px] leading-none font-semibold tracking-[-0.04em] md:text-[80px] ${s.green ? 'text-[#4FD618]' : ''}`}>{s.v}</p>
-										<p className='mt-4 max-w-[260px] leading-relaxed text-[#AEB5AC]'>{s.l}</p>
+										<p className='mt-4 max-w-[260px] leading-relaxed text-[#AEB5AC]'>
+											{s.href ? (
+												<Link href={s.href} className='underline decoration-white/30 underline-offset-4 hover:text-white'>
+													{s.l}
+												</Link>
+											) : (
+												s.l
+											)}
+										</p>
 									</div>
 								))}
 							</div>
 							<p className='mt-14 max-w-3xl text-sm leading-relaxed text-[#8E978C]'>
-								Cost and water figures come from our internal calculations, using methods certified by EMC.{' '}
+								Clients and daily volume are our own operating figures for December 2026. Cost and water figures come from our internal calculations, using
+								methods certified by EMC.{' '}
 								<Link href='/insights/case-studies' className='underline underline-offset-4 hover:text-white'>
 									Read the case studies
 								</Link>
@@ -120,12 +136,13 @@ export default function Home() {
 					{/* Two service models */}
 					<section id='models' className='scroll-mt-20'>
 						<Container className='pb-28 md:pb-32'>
-							<Label className='text-[#8E978C]'>02 — Two ways to work with us</Label>
-							<div className='mt-10 grid gap-px border ib-rule-d bg-[rgba(242,244,240,.16)] md:grid-cols-2'>
+							<Label className='text-[#8E978C]'>02 — Services</Label>
+							<h2 className={`mt-6 ${H2}`}>Two ways to work with us</h2>
+							<div className='mt-12 grid gap-px border ib-rule-d bg-[rgba(242,244,240,.16)] md:grid-cols-2'>
 								{models.map((m) => (
 									<Link key={m.t} href={m.href} className='ib-trow flex flex-col gap-5 bg-[#0A0B0A] p-8 md:p-12'>
 										<Label className='text-[#4FD618]'>{m.k}</Label>
-										<h2 className='ib-ttl text-[52px] leading-none !tracking-[-0.04em] transition-colors md:text-[64px]'>{m.t}</h2>
+										<h3 className='ib-ttl text-[52px] leading-none !tracking-[-0.04em] transition-colors md:text-[64px]'>{m.t}</h3>
 										<p className='max-w-md text-lg leading-relaxed text-[#C3C9C1]'>{m.d}</p>
 										<p className='text-[15px] text-[#8E978C]'>{m.a}</p>
 										<span aria-hidden='true' className='ib-arrow text-2xl transition-transform'>
@@ -134,6 +151,19 @@ export default function Home() {
 									</Link>
 								))}
 							</div>
+							<h3 className='ib-label mt-16 text-[#8E978C]'>What we wash</h3>
+							<ul className='mt-6 grid border-t ib-rule-d sm:grid-cols-2 lg:grid-cols-4'>
+								{wash.map((w) => (
+									<li key={w.t} className='border-b ib-rule-d'>
+										<Link href={w.href} className='ib-trow flex items-baseline justify-between gap-4 py-6 pr-6'>
+											<span className='ib-ttl ib-display text-[22px] font-semibold tracking-[-0.015em] transition-colors'>{w.t}</span>
+											<span aria-hidden='true' className='ib-arrow text-xl transition-transform'>
+												→
+											</span>
+										</Link>
+									</li>
+								))}
+							</ul>
 						</Container>
 					</section>
 
@@ -199,7 +229,7 @@ export default function Home() {
 					<section className='ib-story' aria-label='How offsite dishwashing works'>
 						<Container className='pt-10 pb-32'>
 							<Label className='text-[#8E978C]'>05 — From your cafeteria and back</Label>
-							<h2 className={`mt-6 mb-20 max-w-4xl ${H2}`}>Every day, 4 lakh items make this trip.</h2>
+							<h2 className={`mt-6 mb-20 max-w-4xl ${H2}`}>Every day, 4 lakh+ items make this trip.</h2>
 							<div className='flex gap-6 md:gap-12'>
 								<div aria-hidden='true' className='relative w-1 shrink-0 rounded bg-white/10'>
 									<div className='ib-story-fill absolute inset-0 rounded bg-[#4FD618]' />
@@ -218,7 +248,7 @@ export default function Home() {
 									<div className='flex flex-wrap items-baseline gap-x-16 gap-y-6 border-t ib-rule-d pt-12'>
 										<p className='ib-display text-[56px] leading-none font-semibold tracking-[-0.04em] text-[#4FD618] md:text-[84px]'>9 lakh litres</p>
 										<p className='flex-[1_1_340px] text-lg leading-relaxed text-[#C3C9C1]'>
-											of water saved in a year at one Bengaluru campus. Up to 30% water and energy saving, and a sustainability report clients use for their ESG
+											of water saved in a year at one Bengaluru campus (<Link href='/insights/case-studies' className='text-white underline underline-offset-4'>case study</Link>). Up to 30% water and energy saving, and a sustainability report clients use for their ESG
 											reporting.{' '}
 											<Link href='/sustainability' className='text-white underline underline-offset-4'>
 												Sustainability
@@ -239,7 +269,13 @@ export default function Home() {
 								{journey.map((j) => (
 									<div key={j.t}>
 										<Label className={j.green ? 'text-[#4FD618]' : 'text-[#8E978C]'}>{j.k}</Label>
-										<p className='ib-display mt-4 text-[24px] font-semibold tracking-[-0.015em] md:text-[26px]'>{j.t}</p>
+										{j.href ? (
+											<Link href={j.href} className='ib-display mt-4 block text-[24px] font-semibold tracking-[-0.015em] underline decoration-[#4FD618] underline-offset-[6px] hover:text-[#4FD618] md:text-[26px]'>
+												{j.t} →
+											</Link>
+										) : (
+											<p className='ib-display mt-4 text-[24px] font-semibold tracking-[-0.015em] md:text-[26px]'>{j.t}</p>
+										)}
 										<p className='mt-2 leading-relaxed text-[#AEB5AC]'>{j.d}</p>
 									</div>
 								))}

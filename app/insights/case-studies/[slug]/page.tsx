@@ -33,7 +33,7 @@ export default async function CaseStudyDetail({
   }
 
   return (
-    <main className="bg-white pt-20">
+    <main className="bg-white">
       {/* Hero Section */}
       <section className={`relative py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br ${study.gradient || 'from-neutral-900 to-neutral-800'} overflow-hidden`}>
         {/* Background Pattern */}
