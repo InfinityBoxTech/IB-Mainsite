@@ -42,7 +42,7 @@ export default function Leadership() {
 					<Label>Team</Label>
 					<h1 className='mt-6 max-w-5xl text-[44px] leading-[1.02] md:text-[76px] xl:text-[92px]'>The people behind the service.</h1>
 					<p className='mt-8 max-w-2xl text-lg md:text-xl leading-relaxed text-[#10251D]/80'>
-						InfinityBox is led by its two co-founders, alongside leaders responsible for its teams, operations and associated businesses.
+						InfinityBox is run by operators. Founder Shashwat Gangwal worked at McKinsey and in impact investing before starting the company with co-founder Keshav Godala, who came from Société Générale. The leaders who run our sales, sites, bottle line and technology bring experience from Compass Group, Amazon and ANZ, and between them they keep onsite and offsite dishwashing running in six cities, every day.
 					</p>
 				</Container>
 			</section>

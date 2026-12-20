@@ -301,7 +301,10 @@ export default function Home() {
 									Meet the team
 								</Link>
 							</div>
-							<ul className='mt-9 grid grid-cols-2 gap-x-5 gap-y-9 sm:grid-cols-4 lg:grid-cols-7'>
+							<p className='mt-6 max-w-3xl text-lg leading-relaxed text-[#C3C9C1]'>
+								InfinityBox is run by operators. Founder Shashwat Gangwal worked at McKinsey and in impact investing before starting the company with co-founder Keshav Godala, who came from Société Générale. The leaders who run our sales, sites, bottle line and technology bring experience from Compass Group, Amazon and ANZ, and between them they keep onsite and offsite dishwashing running in six cities, every day.
+							</p>
+							<ul className='mt-10 grid grid-cols-2 gap-x-5 gap-y-9 sm:grid-cols-4 lg:grid-cols-7'>
 								{team.map((m) => (
 									<li key={m.name}>
 										<img src={m.image} alt={m.name} loading='lazy' className='aspect-[4/5] w-full rounded object-cover grayscale contrast-105' />
