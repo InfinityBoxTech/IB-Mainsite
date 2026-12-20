@@ -7,7 +7,7 @@ import Link from "next/link";
 const caseStudies = [
   {
     title: "Enterprise campus, Bengaluru",
-    industry: "Global Technology / Services, Bengaluru",
+    industry: "Global Technology & Services, Bengaluru",
     solution: "Offsite Dishwashing",
     description:
       "Moved to centralised offsite dishwashing with InfinityBox, cutting dishwashing operating cost by 30% and saving 9 lakh litres of water a year.",
@@ -26,17 +26,17 @@ const caseStudies = [
   {
     title: "Multi-site enterprise, 13 locations",
     industry: "Global Technology & Services, 13 locations",
-    solution: "Offsite Dishwashing, 13 Locations",
+    solution: "Offsite Dishwashing",
     description:
       "Standardised offsite dishwashing across 13 locations and 25,000+ employees, cutting cost by 15% and saving 15 lakh litres of water a year.",
-    challenge: "Keeping hygiene and sustainability standards consistent across 13 locations with high water use and waste.",
-    approach: "One dishwashing partner across 13 locations, with service arrangements agreed for each site.",
+    challenge: "Keeping hygiene and sustainability standards consistent across many sites, with high water use and waste.",
+    approach: "InfinityBox took over dishwashing at every site as one partner, with service arrangements agreed site by site.",
     results: [
       { metric: "15%", label: "Lower Dishwashing Cost", icon: TrendingUp },
       { metric: "15 lakh", label: "Litres of Water Saved a Year", icon: Target },
       { metric: "13", label: "Locations Standardised", icon: Building2 },
     ],
-    impact: "One dishwashing partner across 13 locations, with lower cost and water use.",
+    impact: "Lower cost and water use, and one consistent hygiene standard instead of a different vendor at each site.",
     href: "/insights/case-studies/multi-site-enterprise",
     gradient: "from-blue-600 to-indigo-600",
     bgColor: "from-blue-950 via-indigo-900 to-blue-950",

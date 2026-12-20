@@ -22,7 +22,7 @@ import Badge from '@/components/ui/Badge';
 const caseStudies = [
 	{
 		title: 'Enterprise campus, Bengaluru',
-		industry: 'Global Technology / Services',
+		industry: 'Global Technology & Services',
 		location: 'Bangalore',
 		serviceModel: 'Offsite Centralized',
 		challenge: 'High dishwashing costs and water use from running dishwashing in-house',
