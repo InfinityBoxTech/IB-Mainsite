@@ -10,6 +10,9 @@ const SLOTS = 8;
 export default function RippleHero() {
 	const ref = useRef<HTMLVideoElement>(null);
 	const [motion, setMotion] = useState(false);
+	// Set when the browser refuses to autoplay (e.g. iPhone Low Power Mode). We then show the still frame only,
+	// so the browser's own play button never appears over the hero.
+	const [blocked, setBlocked] = useState(false);
 	const [rings, setRings] = useState<(Ring | null)[]>(() => Array(SLOTS).fill(null));
 	const n = useRef(0);
 	const last = useRef(0);
@@ -26,7 +29,7 @@ export default function RippleHero() {
 	useEffect(() => {
 		const v = ref.current;
 		if (!v) return;
-		if (motion) v.play().catch(() => {});
+		if (motion) v.play().catch(() => setBlocked(true));
 		else v.pause();
 	}, [motion]);
 
@@ -52,7 +55,7 @@ export default function RippleHero() {
 	return (
 		<section onPointerMove={onMove} className='relative isolate flex min-h-[calc(100svh-64px)] flex-col overflow-hidden bg-[#0A0B0A] text-[#F2F4F0]'>
 			<img src='/images/home/hero-poster.webp' alt='' className='absolute inset-0 -z-20 h-full w-full object-cover' />
-			{motion && (
+			{motion && !blocked && (
 				<video
 					ref={ref}
 					className='absolute inset-0 -z-20 h-full w-full object-cover'
@@ -63,6 +66,11 @@ export default function RippleHero() {
 					preload='auto'
 					poster='/images/home/hero-poster.webp'
 					aria-hidden='true'
+					tabIndex={-1}
+					disablePictureInPicture
+					disableRemotePlayback
+					controls={false}
+					onError={() => setBlocked(true)}
 				>
 					<source src='/images/ops/cambro-loop.mp4' type='video/mp4' />
 				</video>

@@ -253,3 +253,8 @@ h6 {
 @media (prefers-reduced-motion: reduce) {
 	.ib-ripple, .ib-story-fill, .ib-story-step { animation: none !important; }
 }
+
+/* Never show the browser's own play button over the background film (iOS shows one when autoplay is blocked). */
+.ib-home video::-webkit-media-controls,
+.ib-home video::-webkit-media-controls-start-playback-button,
+.ib-home video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }
