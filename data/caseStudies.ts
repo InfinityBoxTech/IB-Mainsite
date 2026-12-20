@@ -38,7 +38,7 @@ export const caseStudies: CaseStudy[] = [
     id: 'enterprise-campus-bengaluru',
     slug: 'enterprise-campus-bengaluru',
     title: 'Enterprise campus, Bengaluru',
-    industry: 'Global Technology / Services',
+    industry: 'Global Technology & Services',
     location: 'Bangalore',
     solution: 'Offsite Centralized Dishwashing',
     description: 'Offsite dishwashing for a Bengaluru campus: 30% lower dishwashing cost and 9 lakh litres of water saved a year.',

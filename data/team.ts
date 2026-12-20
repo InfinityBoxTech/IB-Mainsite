@@ -52,6 +52,16 @@ export const team: TeamMember[] = [
 		founder: false,
 	},
 	{
+		name: "Piyush Kumar Khan",
+		role: "Bottle Operations Head",
+		image: "/images/team/piyush.webp",
+		summary: "Runs our bottle washing line, after five years in planning and risk roles at Amazon.",
+		bio: "Piyush leads InfinityBox's bottle washing and palletization line for breweries. He joined from Amazon, where he spent five years across capacity and labour planning for delivery stations and buyer-risk operations, after nearly a decade in production planning and operations in manufacturing.",
+		linkedin: "https://www.linkedin.com/in/piyush-k-11803934/",
+		email: "",
+		founder: false,
+	},
+	{
 		name: "Shreyas Ananth",
 		role: "Head of Technology",
 		image: "/images/team/shreyas.webp",

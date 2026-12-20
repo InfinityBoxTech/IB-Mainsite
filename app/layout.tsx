@@ -118,7 +118,7 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <LegacyChrome>
-          <div className={`ib-v2 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
+          <div className={`ib-v2 sticky top-0 z-50 ${generalSans.variable} ${inter.variable} ${plexMono.variable}`}>
             <SiteNav />
           </div>
         </LegacyChrome>

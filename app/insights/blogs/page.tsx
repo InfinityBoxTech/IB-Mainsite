@@ -68,7 +68,7 @@ export default function Blogs() {
   const regularPosts = blogPosts.filter(post => !post.featured);
 
   return (
-    <main className="bg-white pt-20">
+    <main className="bg-white">
       {/* Hero Section */}
       <section className="section-padding pt-10 xl:pt-14 pb-10 xl:pb-14 bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-900 relative overflow-hidden">
         {/* Animated Grid Background */}
