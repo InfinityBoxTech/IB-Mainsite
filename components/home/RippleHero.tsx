@@ -86,10 +86,11 @@ export default function RippleHero() {
 
 			<div className='mx-auto flex w-full max-w-[1440px] flex-1 flex-col justify-end px-4 pt-24 pb-14 md:px-8 md:pt-28 md:pb-20 lg:px-12'>
 				<span className='ib-label text-[#4FD618]'>Commercial dishwashing as a service · India</span>
-				<h1 className='mt-6 max-w-[1100px] text-[clamp(48px,min(8vw,13svh),124px)] leading-[0.95] !tracking-[-0.045em]'>Commercial dishwashing, handled.</h1>
+				<h1 className='mt-6 max-w-[1150px] text-[clamp(44px,min(7vw,11svh),108px)] leading-[0.96] !tracking-[-0.045em]'>Hygienic, sustainable commercial dishwashing.</h1>
 				<div className='mt-10 flex flex-wrap items-end justify-between gap-8'>
-					<p className='max-w-xl text-lg leading-relaxed text-[#D4D9D2] md:text-xl'>
-						Offsite and onsite warewashing for corporate cafeterias, campuses, hospitals and caterers across India.
+					<p className='max-w-2xl text-lg leading-relaxed text-[#D4D9D2] md:text-xl'>
+						Every batch checked, TÜV-certified hygiene tests, and up to 30% less water and energy. 4 lakh+ plates, glasses and cutlery back in reuse every day,
+						across six cities.
 					</p>
 					<div className='flex flex-wrap gap-3'>
 						<Link href='/contact' className='ib-btn ib-btn-green px-7'>
