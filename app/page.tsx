@@ -10,12 +10,12 @@ import { team } from '@/data/team';
 export const metadata: Metadata = {
 	title: { absolute: 'Commercial Dishwashing as a Service in India | InfinityBox' },
 	description:
-		'InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.',
+		'Hygienic, sustainable commercial dishwashing as a service in six Indian cities. Every batch checked, TÜV-certified hygiene tests, up to 30% less water.',
 	alternates: { canonical: 'https://getinfinitybox.com' },
 	openGraph: {
 		title: 'Dishwashing as a Service in India',
 		description:
-			'InfinityBox provides outsourced commercial dishwashing as a service for corporate cafeterias, tech parks, hospitals, colleges and caterers across six Indian cities. Onsite and offsite.',
+			'Hygienic, sustainable commercial dishwashing as a service in six Indian cities. Every batch checked, TÜV-certified hygiene tests, up to 30% less water.',
 	},
 };
 
